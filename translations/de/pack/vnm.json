@@ -1,5 +1,6 @@
 [
 	{
+		"back_link": "20001b",
 		"code": "20001a",
 		"name": "Venom",
 		"text": "Du kannst 1 zusätzliches Upgrade mit dem Schlüsselwort Eingeschränkt kontrollieren.\n <i>Symbiotische Verbindung</i> - <b>Ressource</b>: Nimm 1 Schaden → erzeuge eine [wild]-Ressource. (Nur ein Mal pro Phase.)",
@@ -8,140 +9,172 @@
 	{
 		"code": "20001b",
 		"name": "Flash Thompson",
-		"text": "Du kannst 1 zusätzliches Upgrade mit dem Schlüsselwort Eingeschränkt kontrollieren.\n <i>Bewaffnet und bereit</i> - <b>Spielaufbau</b>: Lege Karten von deinem Deck ab, bis du ein [[Waffe]]-Upgrade ablegst. Nimm dann das Upgrade auf deine Hand.",
+		"text": "Du kannst 1 zusätzliches Upgrade mit dem Schlüsselwort Eingeschränkt kontrollieren.\n<i>Bewaffnet und bereit</i> — <b>Spielaufbau</b>: Lege Karten von deinem Deck ab, bis du ein [[Waffe]]-Upgrade ablegst. Nimm dann das Upgrade auf deine Hand.",
 		"traits": "Soldat."
 	},
 	{
 		"code": "20002",
-		"flavor": "\"Jawohl, Sir, ich verstehe. Das Land steht an erster Stelle.\" -- Venom",
+		"flavor": "\"Jawohl, Sir, ich verstehe. Das Land steht an erster Stelle.\" — Venom",
 		"name": "Hinter feindlichen Linien",
-		"text": "<b>Held Aktion:</b> (Widerstand): Entferne 3 Bedrohung von einem Plan. Falls du für diese Karte nur mit [mental]-Ressourcen bezahlt hast, verwirre einen Gegner.",
+		"text": "<b>Held — Aktion</b> <i>(Widerstand)</i>: Entferne 3 Bedrohung von einem Plan. Falls du für diese Karte nur mit [mental]-Ressourcen bezahlt hast, verwirre einen Gegner.",
 		"traits": "Widerstand."
 	},
 	{
 		"code": "20003",
 		"name": "Greifende Tentakel",
-		"text": "<b>Hero Unterbrechung</b> (Verteidigung): Sobald der Schurke einen Angriff gegen dich einleitet, verhindere den Angriff. Falls du für diese Karte nur mit [physical]-Ressourcen bezahlt hast, betäube den Schurken.",
+		"text": "<b>Held — Unterbrechung</b> <i>(Verteidigung)</i>: Sobald der Schurke einen Angriff gegen dich einleitet, verhindere den Angriff. Falls du für diese Karte nur mit [physical]-Ressourcen bezahlt hast, betäube den Schurken.",
 		"traits": "Verteidigung."
 	},
 	{
 		"code": "20004",
-		"flavor": "\"Darauf habe ich nur gewartet!\" -- Venom",
+		"flavor": "\"Darauf habe ich nur gewartet!\" — Venom",
 		"name": "Geladen und entsichert",
-		"text": "<b>Aktion</b> Durchsuche dein Deck nach einem [[Waffe]]-Upgrade und nimm es auf deine Hand. Mische dein Deck.",
-		"traits": ""
+		"text": "<b>Aktion</b>: Durchsuche dein Deck nach einem [[Waffe]]-Upgrade und nimm es auf deine Hand. Mische dein Deck."
 	},
 	{
 		"code": "20005",
-		"flavor": "\"So viel zu einer einfachen Lösung.\"",
+		"flavor": "\"So viel zu einer einfachen Lösung.\" — Venom",
 		"name": "Rennen und Schiessen",
-		"text": "<b>Held Aktion</b>: Mache Venom und jedes [[Waffe]]-Upgrade unter deiner Kontrolle spielbereit.",
+		"text": "<b>Held — Aktion</b>: Mache Venom und jedes [[Waffe]]-Upgrade unter deiner Kontrolle spielbereit.",
 		"traits": "Fertigkeit."
 	},
 	{
 		"code": "20006",
-		"flavor": "Die Wut nährt meinen Symbionten. Die Wut macht ihn stark.\" -- Flash Thompson",
+		"flavor": "\"Die Wut nährt meinen Symbionten. Die Wut macht ihn stark.\" — Flash Thompson",
 		"name": "Wilder Angriff",
-		"text": "<b>Held Aktion</b> <i>(Angriff)</i>: Füge einem Gegner 5 Schaden zu. Falls du für diese Karte nur mit [energy]-Ressourcen bezahlt hast, erhält der Angriff Overkill.",
+		"text": "<b>Held — Aktion</b> <i>(Angriff)</i>: Füge einem Gegner 5 Schaden zu. Falls du für diese Karte nur mit [energy]-Ressourcen bezahlt hast, erhält der Angriff Overkill.",
 		"traits": "Angriff."
 	},
 	{
 		"code": "20007",
-		"flavor": "\"Das zweite Supersoldaten-Projekt der US-Regierung, das talentierte Veteranen mit Symbionten verschmilzt.\"",
+		"flavor": "Das zweite Supersoldaten-Projekt der US-Regierung, das talentierte Veteranen mit Symbionten verschmilzt.",
 		"name": "Projekt Wiedergeburt 2.0",
-		"text": "<b>Alter-Ego Aktion</b>: Erschöpfe Projekt Wiedergeburt 2.0 → wähle: Ziehe entweder 1 Karte oder heile 3 Schaden von Flash Thompson.",
-		"traits": ""
+		"text": "<b>Alter Ego — Aktion</b>: Erschöpfe Projekt Wiedergeburt 2.0 → wähle: Ziehe entweder 1 Karte oder heile 3 Schaden von Flash Thompson."
 	},
 	{
 		"code": "20008",
 		"name": "Multi-Gun",
-		"text": "Eingeschränkt.\n <b>Held Aktion</b>: Erschöpfe Multi-Gun → wähle eines:\n Füge einem Gegner 2 Schaden zu.\n Wähle einen Spieler. Füge jedem Schergen im Kampf mit dem Spieler 1 Schaden zu.\n Entferne 2 Bedrohung von einem Plan.",
+		"text": "Eingeschränkt.\n<b>Held — Aktion</b>: Erschöpfe Multi-Gun → wähle eines:\n• Füge einem Gegner 2 Schaden zu.\n• Wähle einen Spieler. Füge jedem Schergen im Kampf mit dem Spieler 1 Schaden zu.\n• Entferne 2 Bedrohung von einem Plan.",
 		"traits": "Tech. Waffe."
 	},
 	{
 		"code": "20009",
-		"flavor": "Ich fühle mich ... als ob etwas klingelt.\" -- Venom",
+		"flavor": "\"Ich fühle mich ... als ob etwas klingelt.\" — Venom",
 		"name": "Spinnensinn",
-		"text": "<b>Held Unterbrechung</b>: Sobald der Schurke einen Angriff gegen dich einleitet, ziehe 1 Karte.",
+		"text": "<b>Held — Unterbrechung</b>: Sobald der Schurke einen Angriff gegen dich einleitet, ziehe 1 Karte.",
 		"traits": "Superkraft."
 	},
 	{
 		"code": "20010",
 		"name": "Venoms Pistole",
-		"text": "Eingeschränkt. (Max. 2 eingeschränkte Karten pro Spieler.)\n <b>Hero Unterbrechung</b>: Sobald du eine Basiskraft von Venom verwendest, erschöpfe Venoms Pistole → Venom bekommt für diese Verwendung +1 auf die Kraft.",
+		"text": "Eingeschränkt. <i>(Max. 2 eingeschränkte Karten pro Spieler.)</i>\n<b>Held — Unterbrechung</b>: Sobald du eine Basiskraft von Venom verwendest, erschöpfe Venoms Pistole → Venom bekommt für diese Verwendung +1 auf die Kraft.",
 		"traits": "Tech. Waffe."
 	},
 	{
 		"code": "20011",
-		"flavor": "",
 		"name": "Jack Flag",
-		"text": "<b>Reaktion:</b> Nachdem Jack Flag Widerstand geleistet hat, platziere 1 Munitionsmarker auf ihm.\n <b>Held Aktion</b>: Erschöpfe Jack Flag und entferne 1 Munitionsmarker von ihm → füge einem Gegner 2 Schaden zu.",
+		"subname": "Jack Harrison",
+		"text": "<b>Reaktion:</b> Nachdem Jack Flag Widerstand geleistet hat, platziere 1 Munitionsmarker auf ihm.\n<b>Held — Aktion</b>: Erschöpfe Jack Flag und entferne 1 Munitionsmarker von ihm → füge einem Gegner 2 Schaden zu.",
 		"traits": "Guardian."
 	},
 	{
 		"code": "20012",
 		"flavor": "\"Buh!\"",
 		"name": "Abschreckungstaktik",
-		"text": "<b>Held Aktion:</b> (Angriff): Füge einem verwirrten Gegner 3 Schaden zu.",
+		"text": "<b>Held — Aktion</b> <i>(Angriff)</i>: Füge einem verwirrten Gegner 3 Schaden zu.",
 		"traits": "Angriff."
 	},
 	{
 		"code": "20013",
-		"flavor": "",
 		"name": "Grosser Auftritt",
-		"text": "<b>Hero Interrupt:</b> Sobald dein Held mit seiner Basiskraft Widerstand leistet, bekommt er dafür +2 WID. Nachdem das Widerstandleisten beendet ist und falls dein Held auf diese Weise alle Bedrohung von einem Plan entfernt hat, heile 2 Schaden von deinem Helden.",
+		"text": "<b>Held — Unterbrechung</b>: Sobald dein Held mit seiner Basiskraft Widerstand leistet, bekommt er dafür +2 WID. Nachdem das Widerstandleisten beendet ist und falls dein Held auf diese Weise alle Bedrohung von einem Plan entfernt hat, heile 2 Schaden von deinem Helden.",
 		"traits": "Fertigkeit."
+	},
+	{
+		"code": "20014",
+		"duplicate_of": "01062",
+		"pack_code": "vnm",
+		"position": 14,
+		"quantity": 2
 	},
 	{
 		"code": "20015",
 		"name": "Schallgewehr",
-		"text": "Eingeschränkt. Anwendungen (2 Ladungsmarker).\n <b>Held Aktion</b>: Erschöpfe Schallgewehr and entferne 1 Ladungsmarker von ihm → verwirre einen Gegner (füge ihm stattdessen 3 Schaden zu, falls er bereits verwirrt ist).",
+		"text": "Eingeschränkt.\nAnwendungen (2 Ladungsmarker).\n<b>Held — Aktion</b>: Erschöpfe Schallgewehr und entferne 1 Ladungsmarker von hier → verwirre einen Gegner (füge ihm stattdessen 3 Schaden zu, falls er bereits verwirrt ist).",
 		"traits": "Tech. Waffe."
 	},
 	{
 		"code": "20016",
-		"flavor": "Wer nicht wagt, der nicht gewinnt.",
+		"flavor": "\"Wer nicht wagt, der nicht gewinnt.\"",
 		"name": "Star-Lord",
+		"subname": "Peter Quill",
 		"text": "[star] Star-Lords Angriffe erhalten Fernkampf.\n <b>Erzwungene Reaktion</b>: Nachdem Star-Lord unter deiner Kontrolle ins Spiel gekommen ist, teile dir selbst 1 verdeckte Begegnungskarte zu.",
 		"traits": "Guardian."
 	},
 	{
+		"code": "20017",
+		"duplicate_of": "01088",
+		"pack_code": "vnm",
+		"position": 17,
+		"quantity": 1
+	},
+	{
+		"code": "20018",
+		"duplicate_of": "01089",
+		"pack_code": "vnm",
+		"position": 18,
+		"quantity": 1
+	},
+	{
+		"code": "20019",
+		"duplicate_of": "01090",
+		"pack_code": "vnm",
+		"position": 19,
+		"quantity": 1
+	},
+	{
+		"code": "20020",
+		"duplicate_of": "10032",
+		"pack_code": "vnm",
+		"position": 20,
+		"quantity": 3
+	},
+	{
 		"code": "20021",
 		"name": "Pistolenholster",
-		"text": "Spiele diese Karte unter die Kontrolle eines beliebigen Spielers.\n  Max. 1 pro Spieler.\n Du kannst 1 zusätzliches [[Waffe]]-Upgrade mit dem Schlüsselwort Eingeschränkt kontrollieren.",
+		"text": "Spiele diese Karte unter die Kontrolle eines beliebigen Spielers. Max. 1 pro Spieler.\nDu kannst 1 zusätzliches [[Waffe]]-Upgrade mit dem Schlüsselwort Eingeschränkt kontrollieren.",
 		"traits": "Gegenstand."
 	},
 	{
 		"code": "20022",
 		"name": "Plasma-Pistole",
-		"text": "Eingeschränkt. (Max. 2 eingeschränkte Karten pro Spieler.)\n Anwendungen (3 Ladungsmarker).\n <b>Held Aktion</b>: Erschöpfe Plasma-Pistole und entferne 1 Ladungsmarker von ihr → füge einem Gegner 1 Schaden zu.",
+		"text": "Eingeschränkt. <i>(Max. 2 eingeschränkte Karten pro Spieler.)</i>\nAnwendungen (3 Ladungsmarker).\n<b>Held — Aktion</b>: Erschöpfe Plasma-Pistole und entferne 1 Ladungsmarker von ihr → füge einem Gegner 1 Schaden zu.",
 		"traits": "Tech. Waffe."
 	},
 	{
 		"code": "20026",
 		"flavor": "\"Gib mir was, auf das ich schießen kann.\"",
 		"name": "Salve",
-		"text": "<b>Held Aktion</b> (Angriff): Erschöpfe ein [[Waffe]]-Upgrade unter deiner Kontrolle → füge einem Gegner 5 Schaden zu.",
+		"text": "<b>Held — Aktion</b> <i>(Angriff)</i>: Erschöpfe ein [[Waffe]]-Upgrade unter deiner Kontrolle → füge einem Gegner 5 Schaden zu.",
 		"traits": "Angriff."
 	},
 	{
 		"code": "20027",
-		"flavor": "\"Guardians, sammeln? Gruppieren? Ach Mann, keine Ahnung.\" - Peter Quill",
+		"flavor": "\"Guardians, sammeln? Gruppieren? Ach Mann, keine Ahnung.\" — Peter Quill",
 		"name": "\"Willkommen an Bord\"",
-		"text": "Spiele diese Karte nur, falls deine Identität das Merkmal [[Guardian]] hat. Max. 1 pro Runde.\n <b>Held Aktion</b>: Senke die Ressourcenkosten des nächsten Verbündeten, der in dieser Phase gespielt wird, um 2."
+		"text": "Spiele diese Karte nur, falls deine Identität das Merkmal [[Guardian]] hat. Max. 1 pro Runde.\n<b>Held — Aktion</b>: Senke die Ressourcenkosten des nächsten Verbündeten, der in dieser Phase gespielt wird, um 2."
 	},
 	{
 		"code": "20028",
-		"flavor": "\"Groot, Kumpel, ich weiß, dass du nachwachsen kannst und so, aber du solltest wirklich vorsichtiger sein.\" - Rocket Raccoon",
+		"flavor": "\"Groot, Kumpel, ich weiß, dass du nachwachsen kannst und so, aber du solltest wirklich vorsichtiger sein.\" — Rocket Raccoon",
 		"name": "Abhärten",
-		"text": "<b>Held Reaktion</b>: Nachdem ein [[Guardian]]-Charakter eine beliebige Menge an Schaden durch einen Angriff genommen hat, gib dem Charakter eine Zäh-Statuskarte.",
+		"text": "<b>Held — Reaktion</b>: Nachdem ein [[Guardian]]-Charakter eine beliebige Menge an Schaden durch einen Angriff genommen hat, gib dem Charakter eine Zäh-Statuskarte.",
 		"traits": "Fertigkeit."
 	},
 	{
 		"code": "20029",
-		"flavor": "",
 		"name": "Mannschaftsquartier",
-		"text": "Spiele diese Karte unter die Kontrolle eines beliebigen Spielers. Max. 1 pro Spieler.\n <b>Alter-Ego Aktion</b>: Erschöpfe Mannschaftsquartier → heile 1 Schaden von einem Alter Ego.",
+		"text": "Spiele diese Karte unter die Kontrolle eines beliebigen Spielers. Max. 1 pro Spieler.\n<b>Alter Ego — Aktion</b>: Erschöpfe Mannschaftsquartier → heile 1 Schaden von einem Alter Ego.",
 		"traits": "Ort."
 	}
 ]

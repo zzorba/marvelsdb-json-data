@@ -1,68 +1,1013 @@
 [
-    {
-        "code": "45025",
-        "name": "Die Zukunft fürchten",
-        "text": "<b><i>Gib dies dem Spieler von Lucas Bishop.</i></b>\nDu darfst deine Identität auf deine Alter-Ego-Seite umdrehen. Wähle eines :\n- Erschöpfe Lucas Bishop → entferne Die Zukunft fürchten aus dem Spiel.\n- Lege diese Karte und jede Ressourcenkarte von deiner Hand ab. Falls auf diese Weise keine Ressourcenkarten abgelegt wurden, erhält diese Karte Nachrüsten."
-    },
-    {
-        "code": "45026",
-        "name": "Trevor Fitzroy",
-        "text": "Erstschlag.\n<b>Erzwungene Reaktion</b> : Nachdem Trevor Fitzroy einen Verbündeten angegriffen und besiegt hat und falls der Nebenplan Portal durch die Zeit im Spiel ist, platziere 2 Bedrohung darauf. Ansonsten finde den Nebenplan und decke ihn auf.\n<i>(Bishops Erzfeind-Scherge.)</i>",
-        "traits": "Elite. Temporal."
-    },
-    {
-        "code": "45027",
-        "flavor": "Trevor Fitzroy nutzt seine Zeitportale, um Verbrechen zu begehen und seiner gerechten Strafe zu entkommen.",
-        "name": "Portal durch die Zeit",
-        "text": "<b>Erzwungene Unterbrechung</b> : Sobald eine [[TEMPORAL]]-Karte aufgedeckt wird, erhält sie Nachrüsten. (Nur ein Mal pro Phase.)"
-    },
-    {
-        "code": "45028",
-        "flavor": "\"Zeit zu gehen, Trevor.\"",
-        "name": "Bantam",
-        "text": "<b>Sobald aufgedeckt</b> : Falls der Nebenplan Portal durch die Zeit im Spiel ist, platziere 2 Bedrohung darauf. Ansonsten finde den Nebenplan und decke ihn auf",
-        "traits": "Temporal."
-    },
-    {
-        "code": "45029",
-        "flavor": "\"Darum liebe ich Zeitreisen: Egal wie oft ich diese Bank überfalle, sie sind immer überrascht.\" — Trevor Fitzroy",
-        "name": "Temporale Trickserei",
-        "text": "<b>Sobald aufgedeckt</b> : Lege 1 deiner Handkarten mit den meisten aufgedruckten Ressourcensymbolen ab. Platziere für jedes Ressourcensymbol auf der Karte 1 Bedrohung auf jedem Plan.",
-        "traits": "Temporal."
-    },
-    {
-        "code": "45053",
-        "name": "Darkchilde",
-        "text": "<b><i>Gib dies dem Spieler von Illyana Rasputin.</i></b>\nDu darfst deine Identität auf deine Alter-Ego-Seite umdrehen. Wähle :\n- Erschöpfe Illyana Rasputin → entferne Darkchilde aus dem Spiel.\n- Füge jedem Charakter unter deiner Kontrolle 1 Schaden zu. Lege diese Verpflichtung ab."
-    },
-    {
-        "code": "45054",
-        "name": "Belasco",
-        "text": "Schurkisch.\n[star] <b>Erzwungene Reaktion</b> : Nachdem Belasco gegen dich aktiviert worden ist, lege die obersten 3 Karten deines Decks ab. Falls der Nebenplan Herrscher des Limbo im Spiel ist, hänge die Karten verdeckt daran an.\n<i>(Magiks Erzfeind-Scherge.)</i>",
-        "traits": "Elite. Limbo."
-    },
-    {
-        "code": "45055",
-        "name": "Herrscher des Limbo",
-        "text": "Solange Belasco im Spiel ist, kann von diesem Plan keine Bedrohung entfernt werden.\n<b>Sobald aufgedeckt</b> : Der Spieler von Illyana Rasputin muss den Vorteil \"Limbo\" finden und ihn verdeckt hier anhängen. Sobald dieser Plan besiegt wird, bringe \"Limbo\" unter der Kontrolle seines Besitzers ins Spiel. "
-    },
-    {
-        "code": "45056",
-        "flavor": "\"Der Boss sagt, er hat endgültig genug von dir !\"",
-        "name": "S'ym",
-        "text": "Wache.\n<b>Sobald aufgedeckt</b> : Falls Der Nebenplan Herrscher des Limbo im Spiel ist, platziere 2 Bedrohung darauf. Platziere ansonsten 2 Bedrohung auf dem Hauptplan.",
-        "traits": "Limbo"
-    },
-    {
-        "code": "45057",
-        "flavor": "\"Der Limbo ist mein Geburtsrecht !\"",
-        "name": "Witchfire",
-        "text": "Erstschlag.\n<b>Erzwungene Reaktion</b> : Nachdem Witchfire einen Verbündeten angegriffen und besiegt hat, platziere 1 Bedrohung auf dem Nebenplan Herrscher des Limbo. Platziere ansonsten 1 Bedrohung auf dem Hauptplan.",
-        "traits": "Limbo."
-    },
-    {
-        "code": "45058",
-        "name": "Kampf um Den Limbo",
-        "text": "<b>Sobald aufgedeckt</b> : Jeder [[LIMBO]]Scherge im Spiel wird gegen den Spieler aktiviert, mit dem er im Kampf ist. Falls auf diese Weise kein [[LIMBO]]- Scherge aktiviert wurde, erhält diese Karte Nachrüsten.\n<hr />\n[star] <b>Boost</b> : Falls Herrscher des Limbo im Spiel ist, platziere 2 Bedrohung darauf."
-    }
+	{
+		"code": "45025",
+		"name": "Die Zukunft fürchten",
+		"text": "<b><i>Gib dies dem Spieler von Lucas Bishop.</i></b>\nDu darfst deine Identität auf deine Alter-Ego-Seite umdrehen. Wähle eines:\n- Erschöpfe Lucas Bishop → entferne Die Zukunft fürchten aus dem Spiel.\n- Lege diese Karte und jede Ressourcenkarte von deiner Hand ab. Falls auf diese Weise keine Ressourcenkarten abgelegt wurden, erhält diese Karte Nachrüsten."
+	},
+	{
+		"code": "45026",
+		"name": "Trevor Fitzroy",
+		"text": "Erstschlag.\n<b>Erzwungene Reaktion</b>: Nachdem Trevor Fitzroy einen Verbündeten angegriffen und besiegt hat und falls der Nebenplan Portal durch die Zeit im Spiel ist, platziere 2 Bedrohung darauf. Ansonsten finde den Nebenplan und decke ihn auf.\n<i>(Bishops Erzfeind-Scherge.)</i>",
+		"traits": "Elite. Temporal."
+	},
+	{
+		"code": "45027",
+		"flavor": "Trevor Fitzroy nutzt seine Zeitportale, um Verbrechen zu begehen und seiner gerechten Strafe zu entkommen.",
+		"name": "Portal durch die Zeit",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald eine [[TEMPORAL]]-Karte aufgedeckt wird, erhält sie Nachrüsten. (Nur ein Mal pro Phase.)"
+	},
+	{
+		"code": "45028",
+		"flavor": "\"Zeit zu gehen, Trevor.\"",
+		"name": "Bantam",
+		"text": "<b>Sobald aufgedeckt</b>: Falls der Nebenplan Portal durch die Zeit im Spiel ist, platziere 2 Bedrohung darauf. Ansonsten finde den Nebenplan und decke ihn auf.",
+		"traits": "Temporal."
+	},
+	{
+		"code": "45029",
+		"flavor": "\"Darum liebe ich Zeitreisen: Egal wie oft ich diese Bank überfalle, sie sind immer überrascht.\" — Trevor Fitzroy",
+		"name": "Temporale Trickserei",
+		"text": "<b>Sobald aufgedeckt</b>: Lege 1 deiner Handkarten mit den meisten aufgedruckten Ressourcensymbolen ab. Platziere für jedes Ressourcensymbol auf der Karte 1 Bedrohung auf jedem Plan.",
+		"traits": "Temporal."
+	},
+	{
+		"code": "45053",
+		"name": "Darkchilde",
+		"text": "<b><i>Gib dies dem Spieler von Illyana Rasputin.</i></b>\nDu darfst deine Identität auf deine Alter-Ego-Seite umdrehen. Wähle:\n• Erschöpfe Illyana Rasputin → entferne Darkchilde aus dem Spiel.\n• Füge jedem Charakter unter deiner Kontrolle 1 Schaden zu. Lege diese Verpflichtung ab."
+	},
+	{
+		"code": "45054",
+		"name": "Belasco",
+		"text": "Schurkisch.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Belasco gegen dich aktiviert worden ist, lege die obersten 3 Karten deines Decks ab. Falls der Nebenplan Herrscher des Limbo im Spiel ist, hänge die Karten verdeckt daran an.\n<i>(Magiks Erzfeind-Scherge.)</i>",
+		"traits": "Elite. Limbo."
+	},
+	{
+		"code": "45055",
+		"name": "Herrscher des Limbo",
+		"text": "Solange Belasco im Spiel ist, kann von diesem Plan keine Bedrohung entfernt werden.\n<b>Sobald aufgedeckt</b>: Der Spieler von Illyana Rasputin muss den Vorteil Limbo finden und ihn verdeckt hier anhängen. Sobald dieser Plan besiegt wird, bringe Limbo unter der Kontrolle seines Besitzers ins Spiel."
+	},
+	{
+		"code": "45056",
+		"flavor": "\"Der Boss sagt, er hat endgültig genug von dir!\"",
+		"name": "S'ym",
+		"text": "Wache.\n<b>Sobald aufgedeckt</b>: Falls Der Nebenplan Herrscher des Limbo im Spiel ist, platziere 2 Bedrohung darauf. Platziere ansonsten 2 Bedrohung auf dem Hauptplan.",
+		"traits": "Limbo."
+	},
+	{
+		"code": "45057",
+		"flavor": "\"Der Limbo ist mein Geburtsrecht!\"",
+		"name": "Witchfire",
+		"text": "Erstschlag.\n<b>Erzwungene Reaktion</b>: Nachdem Witchfire einen Verbündeten angegriffen und besiegt hat, platziere 1 Bedrohung auf dem Nebenplan Herrscher des Limbo. Platziere ansonsten 1 Bedrohung auf dem Hauptplan.",
+		"traits": "Limbo."
+	},
+	{
+		"code": "45058",
+		"name": "Kampf um den Limbo",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder [[Limbo]]-Scherge im Spiel wird gegen den Spieler aktiviert, mit dem er im Kampf ist. Falls auf diese Weise kein [[Limbo]]-Scherge aktiviert wurde, erhält diese Karte Nachrüsten.\n<hr />\n[star] <b>Boost</b>: Falls Herrscher des Limbo im Spiel ist, platziere 2 Bedrohung darauf."
+	},
+	{
+		"code": "45059",
+		"name": "Unus",
+		"text": "Zähigkeit.\nFalls auf dem Nebenplan Genpool mindestens so viel Bedrohung liegt:\n- 3 — Unus erhält Vergeltung 1.\n- 6 — Unus erhält außerdem Gestählt.\n- 9 — Unus erhält außerdem ein [amplify]-Symbol.",
+		"traits": "Prälat."
+	},
+	{
+		"code": "45060",
+		"name": "Unus",
+		"text": "Zähigkeit.\nFalls auf dem Nebenplan Genpool mindestens so viel Bedrohung liegt:\n• 3 — Unus erhält Vergeltung 1.\n• 6 — Unus erhält außerdem Gestählt.\n• 9 — Unus erhält außerdem ein [amplify]-Symbol.",
+		"traits": "Prälat."
+	},
+	{
+		"code": "45061",
+		"name": "Unus",
+		"text": "Zähigkeit.\nFalls auf dem Nebenplan Genpool mindestens so viel Bedrohung liegt:\n• 3 — Unus erhält Vergeltung 1.\n• 6 — Unus erhält außerdem Gestählt.\n• 9 — Unus erhält außerdem ein [amplify]-Symbol.",
+		"traits": "Prälat."
+	},
+	{
+		"back_link": "45062b",
+		"code": "45062a",
+		"name": "Jagd nach den Gen-Verrätern",
+		"text": "<b>Inhalt</b>: Unus (I) und (II) <i>(Unus (II) und (III) im Expertenmodus)</i>. Unus-, Infinites- und Standard-Set. Ein modulares Set <i>(Dystopischer Albtraum)</i>.\n<b>Spielaufbau</b>: Decke den Nebenplan Genpool auf. Teile im Expertenmodus jedem Spieler eine verdeckte Begegnungskarte zu."
+	},
+	{
+		"code": "45062b",
+		"flavor": "Prälat Unus durchkämmt mit einem Trupp Infinites die Ruinen der X-Mansion nach den Feinden von Apocalypse.",
+		"name": "Jagd nach den Gen-Verrätern",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Schritt 1 der Schurkenphase abgehandelt worden ist, platziere 1 Bedrohung auf dem Nebenplan Genpool.\n<b>Falls dieser Plan vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"code": "45063",
+		"name": "Prälaten-Pistole",
+		"text": "Hänge diese Karte an Unus an.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Unus einen Verbündeten angegriffen und besiegt hat, platziere 1 Bedrohung auf dem Nebenplan Genpool.\n<b>Held — Reaktion</b>: Nachdem du einen Basisangriff gegen Unus durchgeführt hast, gib [energy] [physical]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Waffe."
+	},
+	{
+		"code": "45064",
+		"name": "Prälaten-Rüstung",
+		"text": "Hänge diese Karte an Unus an.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Unus den Plan vorangetrieben hat, gib ihm eine Zäh-Statuskarte.\n<b>Held — Reaktion</b>: Nachdem du einen Basisangriff gegen Unus durchgeführt hast, gib [mental][physical]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Rüstung."
+	},
+	{
+		"code": "45065",
+		"name": "Infinite-Jäger",
+		"text": "<b>Sobald aufgedeckt</b>: Füge einem Verbündeten unter deiner Kontrolle 3 Schaden zu.\n<hr />\n[star] <b>Boost</b>: Wähle: Platziere entweder 2 Bedrohung auf Genpool oder der aktivierende Gegner bekommt für diese Aktivierung +2 PLA und +2 ANG.",
+		"traits": "Infinite."
+	},
+	{
+		"code": "45066",
+		"name": "Genetische Experimente",
+		"text": "Hänge diese Karte an einen [[Infinite]]-Schergen an. Ansonsten erhält diese Karte Nachrüsten.\nDer Scherge mit diesem Anhang bekommt +2 Lebenspunkte.\n<b>Erzwungene Unterbrechung</b>: Sobald der Scherge mit diesem Anhang besiegt wird, platziere 2 Bedrohung auf Genpool.\n<hr/>\n[star] <b>Boost</b>: Hänge diese Karte an einen [[Infinite]]-Schergen an.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "45067",
+		"name": "Infinite-Prälat",
+		"text": "<b>Sobald aufgedeckt</b>: Unus wird gegen dich aktiviert. Falls auf Genpool mindestens so viel Bedrohung liegt:\n• 3 — Gib Unus eine Zäh-Statuskarte.\n• 6 — Heile außerdem 3 Schaden von Unus.\n• 9 — Gib Unus für diese Aktivierung außerdem eine zusätzliche Boost-Karte."
+	},
+	{
+		"code": "45068",
+		"flavor": "Die Infinites machen ihrem Namen alle Ehre: Egal wie viele ihr besiegt, es werden immer mehr erschaffen.",
+		"name": "Endlose Wellen",
+		"text": "<b>Sobald besiegt</b>: Platziere 3 Bedrohung auf dem Nebenplan Genpool."
+	},
+	{
+		"code": "45069",
+		"name": "Infinite-Soldat",
+		"text": "Wache.\nFalls auf dem Nebenplan Genpool mindestens so viel Bedrohung liegt:\n• 3 — Dieser Scherge erhält Erstschlag.\n• 6 — Dieser Scherge erhält außerdem Nachrüsten.\n• 9 — Dieser Scherge bekommt außerdem +3 Lebenspunkte.",
+		"traits": "Infinite."
+	},
+	{
+		"code": "45070",
+		"flavor": "Die Infinites wurden geschaffen, um den Willen von Apocalypse auszuführen: Die Schwachen müssen vernichtet werden.",
+		"name": "Ausmerzen der Schwachen",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere 4 Bedrohung auf Genpool.\n<hr />\n[star] <b>Boost</b>: Platziere 2 Bedrohung auf Genpool."
+	},
+	{
+		"code": "45071",
+		"flavor": "Aus dem genetischen Rohmaterial seiner Opfer erschafft Apocalypse die Infinites.",
+		"name": "Genpool",
+		"text": "Dauerhaft. Spielaufbau.\n<b>Erzwungene Reaktion</b>: Nachdem ein Verbündeter durch etwas anderes als Folgeschaden besiegt worden ist, platziere hier 3 Bedrohung."
+	},
+	{
+		"code": "45072",
+		"name": "Gejagt",
+		"text": "<b>Alter Ego — Aktion</b>: Lege eine Karte von deiner Hand ab → lege diese Karte ab."
+	},
+	{
+		"code": "45073",
+		"name": "Kriegsmüde",
+		"text": "<b>Sobald aufgedeckt</b>: Du wirst betäubt. Falls du bereits betäubt bist, nimm stattdessen 2 Schaden.\n<hr />\n[star] <b>Boost</b>: Du wirst betäubt. Falls du bereits betäubt bist, nimm stattdessen 2 Schaden."
+	},
+	{
+		"code": "45074",
+		"flavor": "Die Infinites machen Jagd auf diejenigen, die ihr Meister für unwürdig erachtet.",
+		"name": "Zur Vernichtung bestimmt",
+		"text": "<b>Sobald besiegt</b>: Der Spieler, der diesen Plan besiegt hat, muss seine Identität verwirren."
+	},
+	{
+		"back_link": "45075b",
+		"code": "45075a",
+		"name": "Von der Vergangenheit verfolgt",
+		"text": "Dauerhaft. Spielaufbau.\n<b>Erzwungene Reaktion</b>: Nachdem du hier einen Verfolgungsmarker platziert hast und falls die Anzahl an Markern hier um mindestens 3 größer ist als die Anzahl der Spieler, entferne alle Marker von dieser Karte → falls dein Erzfeind-Scherge im Spiel ist, wird er gegen dich aktiviert. Ansonsten drehe diese Karte um."
+	},
+	{
+		"code": "45075b",
+		"name": "Von der Vergangenheit verfolgt",
+		"text": "Dauerhaft.\n<b>Erzwungene Reaktion</b>: Nachdem du diese Karte auf diese Seite umgedreht hast, finde deinen Erzfeind-Schergen und decke ihn auf. Durchsuche die beiseitegelegten Karten nach deinem Erzfeind-Nebenplan und decke ihn auf. Mische den Rest deines beiseitegelegten Erzfeind-Sets in das Begegnungsdeck. Drehe diese Karte um."
+	},
+	{
+		"code": "45076",
+		"name": "Dunkles Vorhaben",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere 1 Verfolgungsmarker auf Von der Vergangenheit verfolgt. Falls dann mindestens 1 Marker darauf liegt, treibt der Schurke den Plan voran.\n[star] <b>Boost</b>: Nachdem diese Aktivierung abgehandelt worden ist, platziere 1 Verfolgungsmarker auf Von der Vergangenheit verfolgt."
+	},
+	{
+		"code": "45077",
+		"name": "Dunkler Vorstoß",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Platziere 1 Verfolgungsmarker auf Von der Vergangenheit verfolgt. Falls dann mindestens 1 Marker darauf liegt, erhält diese Karte Nachrüsten.\n<b>Sobald aufgedeckt (Held)</b>: Platziere 1 Verfolgungsmarker auf Von der Vergangenheit verfolgt. Falls dann mindestens 1 Marker darauf liegt, greift der Schurke dich an."
+	},
+	{
+		"code": "45078",
+		"name": "Allianz des Bösen",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Erzfeind-Scherge im Spiel wird gegen dich aktiviert. Falls auf diese Weise keine Schergen aktiviert wurden, platziere 3 Verfolgungsmarker auf Von der Vergangenheit verfolgt.\n<hr />\n[star] <b>Boost</b>: Nachdem diese Aktivierung abgehandelt worden ist, platziere 1 Verfolgungsmarker auf Von der Vergangenheit verfolgt."
+	},
+	{
+		"code": "45079",
+		"name": "Nirgends ist es sicher",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere 1 Verfolgungsmarker auf Von der Vergangenheit verfolgt. Falls dann mindestens 1 Marker darauf liegt, lege ein Upgrade oder einen Vorteil unter deiner Kontrolle ab.\n<hr />\n[star] <b>Boost</b>: Nachdem diese Aktivierung abgehandelt worden ist, platziere 1 Verfolgungsmarker auf Von der Vergangenheit verfolgt."
+	},
+	{
+		"code": "45080",
+		"name": "Das Böse rückt näher",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem dein Zug begonnen hat, lege die oberste Karte deines Decks ab. Platziere für jedes aufgedruckte Ressourcensymbol auf der Karte 1 Verfolgungsmarker auf Von der Vergangenheit verfolgt.\n<b>Alter Ego — Aktion</b>: Lege eine identitätsspezifische Karte von deiner Hand ab → lege diese Karte ab."
+	},
+	{
+		"back_link": "45081b",
+		"code": "45081a",
+		"name": "Krieg",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Krieg dich angegriffen hat und falls er mindestens 1 Lebenspunkt hat, lege ein Upgrade oder einen Vorteil unter deiner Kontrolle ab.\n<b>Krieg kann nicht besiegt werden, solange ein anderer Schurke mindestens 1 Lebenspunkt hat.</b>",
+		"traits": "Reiter."
+	},
+	{
+		"code": "45081b",
+		"name": "Krieg",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Krieg dich angegriffen hat und falls er mindestens 1 Lebenspunkt hat, lege ein Upgrade oder einen Vorteil unter deiner Kontrolle ab.\n<b>Krieg kann nicht besiegt werden, solange ein anderer Schurke mindestens 1 Lebenspunkt hat.</b>",
+		"traits": "Reiter."
+	},
+	{
+		"back_link": "45082b",
+		"code": "45082a",
+		"name": "Hunger",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Hunger dich angegriffen hat und falls sie mindestens 1 Lebenspunkt hat, lege die obersten 10 Karten deines Decks ab.\n<b>Hunger kann nicht besiegt werden, solange ein anderer Schurke mindestens 1 Lebenspunkt hat.</b>",
+		"traits": "Reiter."
+	},
+	{
+		"code": "45082b",
+		"name": "Hunger",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Hunger dich angegriffen hat und falls sie mindestens 1 Lebenspunkt hat, lege die obersten 10 Karten deines Decks ab.\n<b>Hunger kann nicht besiegt werden, solange ein anderer Schurke mindestens 1 Lebenspunkt hat.</b>",
+		"traits": "Reiter."
+	},
+	{
+		"back_link": "45083b",
+		"code": "45083a",
+		"name": "Pestilenz",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Pestilenz dich angegriffen hat und falls sie mindestens 1 Lebenspunkt hat, behandle das Textfeld deiner Identität bis zum Beginn der nächsten Schurkenphase, als ob es leer wäre <i>(mit Ausnahme von [[MERKMALEN]])</i>.\n<b>Pestilenz kann nicht besiegt werden, solange ein anderer Schurke mindestens 1 Lebenspunkt hat.</b>",
+		"traits": "Reiter."
+	},
+	{
+		"code": "45083b",
+		"name": "Pestilenz",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Pestilenz dich angegriffen hat und falls sie mindestens 1 Lebenspunkt hat, behandle das Textfeld deiner Identität bis zum Beginn der nächsten Schurkenphase, als ob es leer wäre <i>(mit Ausnahme von [[MERKMALEN]])</i>.\n<b>Pestilenz kann nicht besiegt werden, solange ein anderer Schurke mindestens 1 Lebenspunkt hat.</b>",
+		"traits": "Reiter."
+	},
+	{
+		"back_link": "45084b",
+		"code": "45084a",
+		"name": "Tod",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Tod dich angegriffen hat und falls er mindestens 1 Lebenspunkt hat, füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.\n<b>Tod kann nicht besiegt werden, solange ein anderer Schurke mindestens 1 Lebenspunkt hat.</b>",
+		"traits": "Fliegend. Reiter."
+	},
+	{
+		"code": "45084b",
+		"name": "Tod",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Tod dich angegriffen hat und falls er mindestens 1 Lebenspunkt hat, füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.\n<b>Tod kann nicht besiegt werden, solange ein anderer Schurke mindestens 1 Lebenspunkt hat.</b>",
+		"traits": "Fliegend. Reiter."
+	},
+	{
+		"back_link": "45085b",
+		"code": "45085a",
+		"name": "Die Reiter des Apocalypse",
+		"text": "<b>Inhalt</b>: Krieg (A), Hunger (A), Pestilenz (A), Tod (A). \"Die Vier Reiter\"- und Standard-Set. Zwei modulare Sets <i>(Dystopischer Albtraum und Hounds)</i>.\n<b>Spielaufbau</b>: Mische die 4 [[Reiter]]-Schurken, dann decke sie in einer Reihe von links nach rechts auf. Platziere den Aktivmarker auf dem Schurken ganz links (siehe Regelheft). Jeder Spieler deckt einen zufälligen Nebenplan aus dem Begegnungsset Die Vier Reiter auf."
+	},
+	{
+		"code": "45085b",
+		"flavor": "Die Vier Reiter sind die brutalsten Diener von Apocalypse. Sie schlagen nacheinander zu und nutzen ihre Kräfte als Team.",
+		"name": "Die Reiter des Apocalypse",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem ein Schurke aktiviert worden ist, verschiebe den Aktivmarker auf den nächsten Schurken.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"code": "45086",
+		"flavor": "Krieg erzeugt Schockwellen mit seinen Armen, um seine Gegner aus dem Gleichgewicht zu bringen.",
+		"name": "Die Verheerungen des Krieges",
+		"text": "<b>Sobald besiegt</b>: Der Spieler, der diesen Plan besiegt hat, legt ein Upgrade oder einen Vorteil unter seiner Kontrolle ab."
+	},
+	{
+		"code": "45087",
+		"flavor": "Hunger kann mit einer kleinen Berührung selbst dem stärksten Mutanten seine Kräfte entziehen.",
+		"name": "Eine Zeit des Hungers",
+		"text": "<b>Sobald besiegt</b>: Der Spieler, der diesen Plan besiegt hat, legt die obersten 10 Karten seines Decks ab.\n[acceleration]"
+	},
+	{
+		"code": "45088",
+		"flavor": "Pestilenz nutzt ihre Kräfte, um ihre Feinde krank und hilflos zu machen.",
+		"name": "Krankheit und Pestilenz",
+		"text": "<b>Sobald besiegt</b>: Der Spieler, der diesen Plan besiegt hat, behandelt das Textfeld seiner Identität bis zum Beginn der nächsten Schurkenphase, als ob es leer wäre (mit Ausnahme von [[MERKMALEN]])."
+	},
+	{
+		"code": "45089",
+		"flavor": "Des Todes Schatten treibt die Angst in die Herzen jener, die er jagt.",
+		"name": "Das Gespenst des Todes",
+		"text": "<b>Sobald besiegt</b>: Der Spieler, der diesen Plan besiegt hat, fügt jedem Charakter unter seiner Kontrolle 1 Schaden zu."
+	},
+	{
+		"code": "45090",
+		"name": "Goldenes Pferd",
+		"text": "Hänge diese Karte an den Schurken mit den wenigsten Lebenspunkten und ohne das Merkmal [[Fliegend]] an.\nDer Schurke mit diesem Anhang erhält das Merkmal [[Fliegend]] und wird behandelt, als ob er mindestens 1 Lebenspunkt hätte.\n<b>Held — Reaktion</b>: Nachdem du den Schurken mit diesem Anhang angegriffen hast, handle seine \"<b>Erzwungene Reaktion</b>\" ab, als ob er dich gerade angegriffen hätte → lege diese Karte ab.",
+		"traits": "Gegenstand. Tech."
+	},
+	{
+		"code": "45091",
+		"name": "Metallflügel",
+		"text": "Hänge diese Karte an Tod an und verschiebe den Aktivmarker auf ihn.\nTod erhält Vergeltung 1 und wird behandelt, als ob er mindestens 1 Lebenspunkt hätte.\n<b>Held — Reaktion</b>: Nachdem du Tod angegriffen hast, handle seine \"<b>Erzwungene Reaktion</b>\" ab, als ob er dich gerade angegriffen hätte → lege diese Karte ab.",
+		"traits": "Gegenstand. Tech."
+	},
+	{
+		"code": "45092",
+		"name": "Reiter des Krieges",
+		"text": "<b>Sobald aufgedeckt</b>: Heile 2 Schaden von Krieg und gib ihm eine Zäh-Statuskarte. Er wird gegen dich aktiviert.\n<hr />\n[star] <b>Boost</b>: Nach dieser Aktivierung wird Krieg gegen dich aktiviert. Gib Krieg für die Aktivierung keine Boost-Karte."
+	},
+	{
+		"code": "45093",
+		"name": "Reiter des Hungers",
+		"text": "<b>Sobald aufgedeckt</b>: Heile 2 Schaden von Hunger und gib ihr eine Zäh-Statuskarte. Sie wird gegen dich aktiviert.\n<hr />\n[star] <b>Boost</b>: Nach dieser Aktivierung wird Hunger gegen dich aktiviert. Gib Hunger für die Aktivierung keine Boost-Karte."
+	},
+	{
+		"code": "45094",
+		"name": "Reiter der Pestilenz",
+		"text": "<b>Sobald aufgedeckt</b>: Heile 2 Schaden von Pestilenz und gib ihr eine Zäh-Statuskarte. Sie wird gegen dich aktiviert.\n<hr/>\n[star] <b>Boost</b>: Nach dieser Aktivierung wird Pestilenz gegen dich aktiviert. Gib Pestilenz für die Aktivierung keine Boost-Karte."
+	},
+	{
+		"code": "45095",
+		"name": "Reiter des Todes",
+		"text": "<b>Sobald aufgedeckt</b>: Heile 2 Schaden von Tod und gib ihm eine Zäh-Statuskarte. Er wird gegen dich aktiviert.\n<hr />\n[star] <b>Boost</b>: Nach dieser Aktivierung wird Tod gegen dich aktiviert. Gib Tod für die Aktivierung keine Boost-Karte."
+	},
+	{
+		"code": "45096",
+		"name": "Wilde Reiter",
+		"text": "<b>Sobald aufgedeckt</b>: Handle die \"<b>Erzwungene Reaktion</b>\" auf dem aktiven Schurken ab, als ob er dich gerade mit mindestens 1 Lebenspunkt angegriffen hätte. Verschiebe den Aktivmarker auf den nächsten Schurken und handle seine \"<b>Erzwungene Reaktion</b>\" auf dieselbe Weise ab."
+	},
+	{
+		"code": "45097",
+		"flavor": "\"Du kannst dich vor mir nicht verstecken, Mutant.\"",
+		"name": "Ahab",
+		"text": "Zähigkeit.\n<b>Sobald aufgedeckt</b>: Falls Die Hunde loslassen im Spiel ist, platziere 3 Bedrohung darauf. Ansonsten finde den Nebenplan Die Hunde loslassen und decke ihn auf.",
+		"traits": "Cyborg. Fährtenleser."
+	},
+	{
+		"code": "45098",
+		"flavor": "Ahabs Hounds sind Mutanten, die ihres freien Willens beraubt wurden und nun gezwungen sind, ihre eigenen Artgenossen zu jagen.",
+		"name": "Hound",
+		"text": "Wache.\n<b>Sobald aufgedeckt</b>: Falls du in Heldengestalt bist, greift Hound dich an. Ansonsten wechsle in deine Heldengestalt.",
+		"traits": "Fährtenleser."
+	},
+	{
+		"code": "45099",
+		"name": "Ahabs Energiespeer",
+		"text": "Hänge diese Karte an Ahab an. Ansonsten hänge sie an den Schurken an.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald der Gegner mit diesem Anhang dich angreift, erhält der Angriff Durchdringend und Overkill. Lege Ahabs Energiespeer am Ende des Angriffs ab.",
+		"traits": "Waffe."
+	},
+	{
+		"code": "45100",
+		"flavor": "Ahab genießt es, mithilfe seiner Hounds Mutanten zu jagen.",
+		"name": "Die Hunde loslassen",
+		"text": "Das erste Exemplar von Hound, das in jeder Phase aufgedeckt wird, erhält Nachrüsten.\n<b>Sobald besiegt</b>: Der Spieler, der diesen Plan besiegt hat, durchsucht das Begegnungsdeck und den Ablagestapel nach einem Exemplar von Hound und teilt ihn sich selbst als verdeckte Begegnungskarte zu."
+	},
+	{
+		"back_link": "45101b",
+		"code": "45101a",
+		"flavor": "\"Fordere mich heraus und verstehe, warum Apocalypse unangefochten an der Spitze steht.\"",
+		"name": "Apocalypse",
+		"text": "Zähigkeit.\n<b>Erzwungene Unterbrechung</b>: Sobald der Hauptplan vollendet ist, entferne alle Bedrohung von ihm <i>(ignoriere dabei alle Krisensymbole ([crisis]))</i>. Drehe diese Karte um und decke Apocalypse (II) auf.",
+		"traits": "Mutant."
+	},
+	{
+		"code": "45101b",
+		"flavor": "\"Du bist töricht, dich mir zu widersetzen.\"",
+		"name": "Apocalypse",
+		"text": "Standhaft. Zähigkeit.\n<b>Erzwungene Unterbrechung</b>: Sobald der Hauptplan vollendet ist, entferne alle Bedrohung von ihm <i>(ignoriere dabei alle Krisensymbole ([crisis]))</i>. Entferne diese Karte aus dem Spiel und decke Apocalypse (III) auf.",
+		"traits": "Mutant."
+	},
+	{
+		"back_link": "45102b",
+		"code": "45102a",
+		"flavor": "\"Die Welt gehört mir und jenen, die ich für würdig erachte.\"",
+		"name": "Apocalypse",
+		"text": "Standhaft. Zähigkeit.\n<b>Erzwungene Unterbrechung</b>: Sobald der Hauptplan vollendet ist, entferne alle Bedrohung von ihm <i>(ignoriere dabei alle Krisensymbole ([crisis]))</i>. Drehe diese Karte um und decke Apocalypse (IV) auf.",
+		"traits": "Mutant."
+	},
+	{
+		"code": "45102b",
+		"flavor": "\"Ich werde diese Welt mit Feuer reinigen. Nur die Starken werden überleben.\"",
+		"name": "Apocalypse",
+		"text": "Gestählt. Zähigkeit.\n[star] Apocalypses Angriffe erhalten Overkill.\n<b>Erzwungene Unterbrechung</b>: Sobald der Hauptplan vollendet ist, verlieren die Spieler das Spiel.",
+		"traits": "Mutant."
+	},
+	{
+		"back_link": "45103b",
+		"code": "45103a",
+		"name": "Die Zeit der Apokalypse",
+		"text": "<b>Inhalt</b>: Apocalypse (II) und (III). <i>(Nur mit Apocalypse (III) im Expertenmodus.)</i> Apocalypse-, Prälaten- und Standard-Set. Zwei modulare Sets <i>(Dark Riders und Infinites)</i>.\n<b>Spielaufbau</b>: Lege jede nicht verwendete Schurkenkarte, jeden [[PRÄLAT]]-Schergen und den Nebenplan Der Thron des Tyrannen beiseite. Decke den Nebenplan Das Herz des Reiches auf. Der Startspieler deckt einen zufälligen beiseitegelegten [[PRÄLAT]]-Schergen auf."
+	},
+	{
+		"code": "45103b",
+		"flavor": "Die Zeit ist gekommen für einen direkten Angriff auf Apocalypse in seiner gewaltigen Zitadelle.",
+		"name": "Die Zeit der Apokalypse",
+		"text": "X entspricht dem aufgedruckten Lebenspunktewert von Apocalypse.\n<b>Erzwungene Unterbrechung</b>: Sobald Apocalypse besiegt werden würde, lege stattdessen jeden Anhang von ihm ab und heile allen Schaden von ihm. Entferne X Bedrohung von diesem Plan <i>(ignoriere dabei alle Krisensymbole ([crisis]))</i>."
+	},
+	{
+		"back_link": "45105b",
+		"code": "45104a",
+		"flavor": "Bevor ihr Apocalypse herausfordern könnt, müsst ihr euch den Weg durch seinen Turm freikämpfen.",
+		"name": "Das Herz des Reiches",
+		"text": "Von diesem Plan kann keine Bedrohung entfernt werden, solange ein [[Prälat]]-Scherge im Spiel ist.\n<b>Sobald besiegt</b>: Der Startspieler deckt einen zufälligen beiseitegelegten [[Prälat]]-Schergen auf. Teile jedem anderen Spieler eine Begegnungskarte zu. Drehe diese Karte um."
+	},
+	{
+		"code": "45104b",
+		"name": "Die gewaltige Zitadelle",
+		"text": "Von diesem Plan kann keine Bedrohung entfernt werden, solange ein [[Prälat]]-Scherge im Spiel ist.\n<b>Sobald besiegt</b>: Der Startspieler deckt einen zufälligen beiseitegelegten [[Prälat]]-Schergen auf. Teile jedem anderen Spieler eine Begegnungskarte zu. Decke den Nebenplan Der Thron des Tyrannen auf und entferne diese Karte aus dem Spiel."
+	},
+	{
+		"back_link": "45105b",
+		"code": "45105a",
+		"name": "Der Thron des Tyrannen",
+		"text": "Von diesem Plan kann keine Bedrohung entfernt werden, solange ein [[PRÄLAT]]-Scherge im Spiel ist.\n<b>Sobald besiegt</b>: Der Startspieler deckt einen zufälligen beiseitegelegten [[PRÄLAT]]-Schergen auf. Teile jedem anderen Spieler eine Begegnungskarte zu. Drehe diese Karte um und decke Nicht länger würdig auf."
+	},
+	{
+		"code": "45105b",
+		"name": "Nicht länger würdig",
+		"text": "Hänge diese Karte an Apocalypse an und heile 5[per_hero] Schaden von ihm. Er kann keinen Schaden nehmen, solange ein [[Prälat]]-Scherge im Spiel ist.\nIgnoriere die \"<b>Erzwungene Unterbrechung</b>\" auf dem Hauptplan.\n<b>Erzwungene Unterbrechung</b>: Sobald Apocalypse besiegt wird, gewinnen die Spieler das Spiel.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "45106",
+		"name": "Cyberpathie",
+		"text": "Hänge diese Karte an Apocalypse an.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Apocalypse den Plan vorangetrieben hat, platziere 1 Bedrohung auf jedem Nebenplan.\n<hr />\n[star] <b>Boost</b>: Hänge diese Karte an Apocalypse an.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "45107",
+		"name": "Biomorphose",
+		"text": "Hänge diese Karte an Apocalypse an.\n[star] Apocalypses Angriffe erhalten Overkill.\n<hr />\n[star] <b>Boost</b>: Hänge diese Karte an Apocalypse an.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "45108",
+		"flavor": "Apocalypses Fähigkeit, jedes Molekül in seinem Körper zu kontrollieren, macht ihn zu einem unberechenbaren Gegner.",
+		"name": "Molekulare Kontrolle",
+		"text": "Hänge diese Karte an Apocalypse an.\nApocalypse erhält Vergeltung 1 und Gestählt.\n<hr />\n[star] <b>Boost</b>: Hänge diese Karte an Apocalypse an.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "45109",
+		"flavor": "Apocalypse befördert nur die stärksten und grausamsten Mutanten in den Rang eines Prälaten.",
+		"name": "Die Stärksten",
+		"text": "Hänge diese Karte an den Schergen mit den höchsten aufgedruckten Lebenspunkten an und gib ihm eine Zäh-Statuskarte. Ansonsten erhält diese Karte Nachrüsten.\nDer Gegner mit diesem Anhang bekommt +5 Lebenspunkte.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "45110",
+		"name": "Wolf im Schafspelz",
+		"text": "<b>Sobald aufgedeckt</b>: Der [[Prälat]]-Scherge wird gegen dich aktiviert. Ansonsten wird Apocalypse gegen dich aktiviert.\n<hr />\n[star] <b>Boost</b>: Gib dem [[Prälat]]-Schergen eine Zäh-Statuskarte. Ansonsten gib Apocalypse eine Zäh-Statuskarte."
+	},
+	{
+		"code": "45111",
+		"flavor": "Apocalypse würde eher sein Reich niederbrennen, als auf seine Herrschaft zu verzichten.",
+		"name": "Die Apocalypse-Lösung",
+		"text": "<b>Sobald besiegt</b>: Lege die obersten X Karten des Begegnungsdecks ab. X entspricht dem aufgedruckten Lebenspunktewert von Apocalypse."
+	},
+	{
+		"code": "45112",
+		"flavor": "\"Du willst jemanden loswerden? Dann heuerst du die Dark Riders an.\"",
+		"name": "Gauntlet",
+		"text": "Zusammenarbeit ([[DARK RIDERS]]).\n[star] <b>Erzwungene Reaktion</b>: Nachdem Gauntlet dich angegriffen hat, lege ein Upgrade unter deiner Kontrolle ab.",
+		"traits": "Dark Riders."
+	},
+	{
+		"code": "45113",
+		"flavor": "\"Achtet auf sein Sperrfeuer! Barrage ist bei seinen Zielen nicht wählerisch.\" — Cyclops",
+		"name": "Barrage",
+		"text": "Zusammenarbeit ([[Dark Riders]]).\n[star] <b>Erzwungene Reaktion</b>: Nachdem Barrage dich angegriffen hat, füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.",
+		"traits": "Dark Riders."
+	},
+	{
+		"code": "45114",
+		"flavor": "\"Scanvorgang beendet. Bereit zum Sprung.\"",
+		"name": "Hard-Drive",
+		"text": "Zusammenarbeit ([[Dark Riders]]).\n[star] <b>Erzwungene Reaktion</b>: Nachdem Hard-Drive dich angegriffen hat, platziere 1 Bedrohung auf jedem Plan.",
+		"traits": "Dark Riders."
+	},
+	{
+		"code": "45115",
+		"name": "Tusk",
+		"text": "Zusammenarbeit ([[Dark Riders]]).\n[star] <b>Erzwungene Reaktion</b>: Nachdem Tusk dich angegriffen hat, wirst du betäubt.\n<hr />\n[star] <b>Boost</b>: Du wirst betäubt.",
+		"traits": "Dark Riders."
+	},
+	{
+		"code": "45116",
+		"name": "Psynapse",
+		"text": "Zusammenarbeit ([[DARK RIDERS]]).\n[star] <b>Erzwungene Reaktion</b>: Nachdem Psynapse dich angegriffen hat, wirst du verwirrt.\n<hr />\n[star] <b>Boost</b>: Du wirst verwirrt.",
+		"traits": "Dark Riders."
+	},
+	{
+		"code": "45117",
+		"flavor": "Die Dark Riders leben nach dem Grundsatz: Die Schwachen müssen sterben.",
+		"name": "Dark Riders",
+		"text": "Hindernis 1[per_hero].\nJeder [[DARK RIDERS]]-Scherge erhält Zähigkeit.\n<b>Sobald aufgedeckt</b>: Lege Karten vom Begegnungsdeck ab, bis ein [[DARK RIDERS]]-Scherge abgelegt wird, und decke ihn auf."
+	},
+	{
+		"code": "45118",
+		"flavor": "\"Die Arbeit eines Schurken ist niemals beendet!\"",
+		"name": "Dark Beast",
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Dark Beast dich angreift, handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[SCHAUPLATZ]]-Umgebung ab.\n<b>Sobald aufgedeckt</b>: Decke eine zufällige beiseitegelegte Umgebung auf und mische den Rest ihres Begegnungssets in das Begegnungsdeck.",
+		"traits": "Genie. Schläger."
+	},
+	{
+		"code": "45119",
+		"name": "Dark Beast",
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Dark Beast dich angreift, handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[Schauplatz]]-Umgebung ab.\n<b>Sobald aufgedeckt</b>: Decke eine zufällige beiseitegelegte Umgebung auf und mische den Rest ihres Begegnungssets in das Begegnungsdeck. Teile jedem Spieler eine Begegnungskarte zu.",
+		"traits": "Genie. Schläger."
+	},
+	{
+		"code": "45120",
+		"name": "Dark Beast",
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Dark Beast dich angreift, handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[SCHAUPLATZ]]-Umgebung ab.\n<b>Sobald aufgedeckt</b>: Decke eine zufällige beiseitegelegte Umgebung auf und mische den Rest ihres Begegnungssets in das Begegnungsdeck. Teile jedem Spieler eine Begegnungskarte zu.",
+		"traits": "Genie. Schläger."
+	},
+	{
+		"back_link": "45121b",
+		"code": "45121a",
+		"name": "Dark Beasts verrückte Zeitreise",
+		"text": "<b>Inhalt</b>: Dark Beast (I) und (II) <i>(Dark Beast (II) und (III) im Expertenmodus)</i>. \"Dark Beast\"-, \"Blauer Mond\"-, Genosha-, \"Wildes Land\"- und Standard-Set. Ein modulares Set <i>(Dystopischer Albtraum)</i>.\n<b>Spielaufbau</b>: Lege die Sets Blauer Mond, Genosha und Wildes Land beiseite <i>(einschließlich jeder Umgebungskarte in diesen Sets)</i>. Decke im Expertenmodus den Anhang Hightech-Brille auf."
+	},
+	{
+		"code": "45121b",
+		"flavor": "Dark Beast aktiviert seine Zeitmaschine, um den Aufstieg von Apocalypse sicherzustellen. Doch euer schnelles Eingreifen macht ihm einen Strich durch die Rechnung. Ihr kämpft um die Kontrolle über die Maschine, während sie euch durch Zeit und Raum transportiert!",
+		"name": "Dark Beasts verrückte Zeitreise",
+		"text": "<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"code": "45122",
+		"name": "Hightech-Brille",
+		"text": "Hänge diese Karte an Dark Beast an.\n<b>Held — Aktion</b>: Erschöpfe deinen Helden und handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[SCHAUPLATZ]]-Umgebung ab → lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Hänge diese Karte an Dark Beast an.",
+		"traits": "Tech."
+	},
+	{
+		"code": "45123",
+		"name": "Genetische Verbesserung",
+		"text": "Hänge diese Karte an Dark Beast an.\n<b>Held — Aktion</b>: Erschöpfe deinen Helden und handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[SCHAUPLATZ]]-Umgebung ab → lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Hänge diese Karte an Dark Beast an.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "45124",
+		"flavor": "\"Ich könnte das auch unter Narkose tun, aber wo bliebe da der Spaß?\" — Dark Beast",
+		"name": "Grausames Experiment",
+		"text": "Der Scherge mit diesem Anhang bekommt +2 Lebenspunkte und erhält Wache.\n<b>Sobald aufgedeckt</b>: Lege Karten vom Begegnungsdeck ab, bis du einen Schergen ablegst. Decke den Schergen auf und hänge Grausames Experiment an ihn an.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "45125",
+		"name": "Böses Genie",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Dark Beast treibt den Plan voran. Gib ihm eine Zäh-Statuskarte.\n<b>Sobald aufgedeckt (Held)</b>: Dark Beast greift dich an. Gib ihm für den Angriff eine zusätzliche Boost-Karte."
+	},
+	{
+		"code": "45126",
+		"name": "Zeitreise-Spielchen",
+		"text": "<b>Sobald besiegt</b>: Der Spieler, der diesen Plan besiegt hat, legt Karten vom Begegnungsdeck ab, bis er eine Karte aus demselben Begegnungsset wie die [[Schauplatz]]-Umgebung ablegt, und deckt die soeben abgelegte Karte auf."
+	},
+	{
+		"code": "45127",
+		"name": "Das Wilde Land",
+		"text": "Spielaufbau.\nDer Schurke erhält Vergeltung 1.\n<b>Spezial</b>: Lege die obersten 3 Karten deines Decks ab.\n<b>Sobald aufgedeckt</b>: Lege jede andere [[SCHAUPLATZ]]-Umgebung im Spiel ab.",
+		"traits": "Ort. Schauplatz."
+	},
+	{
+		"code": "45128",
+		"name": "Pterosaurier",
+		"text": "<b>Sobald aufgedeckt</b>: Handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[Schauplatz]]-Umgebung ab.\n<hr />\n[star] <b>Boost</b>: Falls die Umgebung Das Wilde Land im Spiel ist, teile dir selbst Pterosaurier als verdeckte Begegnungskarte zu.",
+		"traits": "Fliegend. Kreatur."
+	},
+	{
+		"code": "45129",
+		"name": "Velociraptor",
+		"text": "Erstschlag.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Velociraptor dich angreift, lege die oberste Karte deines Decks ab. Velociraptor bekommt für den Angriff für jedes auf diese Weise abgelegte Ressourcensymbol +1 ANG.",
+		"traits": "Kreatur."
+	},
+	{
+		"code": "45130",
+		"flavor": "\"Deshalb sollte man Tiere nicht füttern!\" — Jubilee",
+		"name": "Riesenaffe",
+		"text": "Wache.\n<b>Sobald besiegt</b>: Der Spieler, der Riesenaffe besiegt hat, handelt die \"<b>Spezial</b>\"-Fähigkeit auf der [[SCHAUPLATZ]]-Umgebung ab.",
+		"traits": "Kreatur."
+	},
+	{
+		"code": "45131",
+		"flavor": "Das Wilde Land ist genau das, was man von einem prähistorischen Dschungel mitten in der Antarktis erwarten würde.",
+		"name": "Aus der Zeit gefallenes Land",
+		"text": "<b>Sobald aufgedeckt</b>: Falls die Umgebung Das Wilde Land im Spiel ist, handle seine \"<b>Spezial</b>\"-Fähigkeit ab und nimm für jedes Ressourcensymbol auf den auf diese Weise abgelegten Karten 1 indirekten Schaden. Ansonsten finde die Umgebung Das Wilde Land und decke sie auf."
+	},
+	{
+		"code": "45132",
+		"flavor": "\"Wir müssen das Dorf vor diesen Dinosauriern retten! (Hätte nie gedacht, dass ich das mal sagen würde.)\" — Rogue",
+		"name": "Ein Dorf wird angegriffen",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Jeder Spieler handelt die \"Spezial\"-Fähigkeit auf der [[SCHAUPLATZ]]-Umgebung ab."
+	},
+	{
+		"code": "45133",
+		"name": "Genosha",
+		"text": "Spielaufbau.\nDer Schurke erhält Standhaft.\n<b>Spezial</b>: Platziere 1 Bedrohung auf dem Hauptplan.\n<b>Sobald aufgedeckt</b>: Lege jede andere [[Schauplatz]]-Umgebung im Spiel ab.",
+		"traits": "Ort. Schauplatz."
+	},
+	{
+		"code": "45134",
+		"name": "Magistrat",
+		"text": "Patrouille.\n<b>Sobald besiegt</b>: Der Spieler, der diesen Schergen besiegt hat, muss den Anhang Mutant auf der Flucht finden und an seine Identität anhängen.\n<hr />\n[star] <b>Boost</b>: Falls Mutant auf der Flucht an deine Identität angehängt ist, erhält diese Karte [boost][boost][boost].",
+		"traits": "Genosha."
+	},
+	{
+		"code": "45135",
+		"flavor": "\"Habe das Signal des Mutanten. Gehe auf Abfangkurs.\"",
+		"name": "Gepanzertes Unibike",
+		"text": "Gepanzertes Unibike verwickelt den Spieler mit dem Anhang Mutant auf der Flucht in einen Kampf (falls möglich).\n[star] <b>Erzwungene Reaktion</b>: Nachdem Gepanzertes Unibike angegriffen hat, handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[SCHAUPLATZ]]-Umgebung ab.",
+		"traits": "Fahrzeug. Genosha."
+	},
+	{
+		"code": "45136",
+		"flavor": "\"Ihre Anzüge sollen unseren Kräften standhalten können.\" —Storm",
+		"name": "Genosha-Mech",
+		"text": "Wache. Zähigkeit.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Genosha-Mech einen deiner Verbündeten angegriffen und besiegt hat, handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[SCHAUPLATZ]]-Umgebung zwei Mal ab.",
+		"traits": "Fahrzeug. Genosha."
+	},
+	{
+		"code": "45137",
+		"flavor": "Mutanten, die aus Genosha fliehen wollen, müssen einen Weg finden, den Magistraten zu entkommen.",
+		"name": "Mutant auf der Flucht",
+		"text": "Hänge diese Karte an deine Identität an.\nJeder [[Genosha]]-Scherge, der mit dir in einen Kampf verwickelt wird, erhält Erstschlag.\n<b>Alter Ego — Aktion</b>: Handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[Schauplatz]]-Umgebung ab → lege diese Karte ab."
+	},
+	{
+		"code": "45138",
+		"flavor": "Genoshas Wohlstand beruht auf der Ausbeutung seiner Mutanten-Bevölkerung.",
+		"name": "Polizeistaat",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Der Spieler, der diesen Plan besiegt hat, muss den Anhang Mutant auf der Flucht finden und ihn aufdecken."
+	},
+	{
+		"code": "45139",
+		"name": "Die Blaue Zone des Mondes",
+		"text": "Spielaufbau.\nJeder Scherge erhält Wache.\n<b>Spezial</b>: Füge deiner Identität 1 Schaden zu.\n<b>Sobald aufgedeckt</b>: Lege jede andere [[Schauplatz]]-Umgebung im Spiel ab.",
+		"traits": "Ort. Schauplatz."
+	},
+	{
+		"code": "45140",
+		"name": "Gladiator",
+		"text": "Zusammenarbeit ([[Imperiale Garde]]).\nSolange Gerichtskampf im Spiel ist, kann Gladiator keinen Schaden nehmen.\n<hr />\n[star] <b>Boost</b>: Falls Gerichtskampf im Spiel ist, teile dir selbst Gladiator als verdeckte Begegnungskarte zu.",
+		"traits": "Elite. Imperiale Garde."
+	},
+	{
+		"code": "45141",
+		"flavor": "\"Diesen Kampf kannst du nicht gewinnen.\"",
+		"name": "Oracle",
+		"text": "Zusammenarbeit ([[Imperiale Garde]]).\n<b>Sobald aufgedeckt</b>: Du wirst verwirrt. Falls du bereits verwirrt bist, handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[Schauplatz]]-Umgebung ab.",
+		"traits": "Imperiale Garde."
+	},
+	{
+		"code": "45142",
+		"flavor": "\"Unglaublich! Ich kann nichts sehen!\" — Nightcrawler",
+		"name": "Manta",
+		"text": "Zusammenarbeit ([[Imperiale Garde]]).\n<b>Sobald aufgedeckt</b>: Du wirst betäubt. Falls du bereits betäubt bist, handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[Schauplatz]]-Umgebung ab.",
+		"traits": "Imperiale Garde."
+	},
+	{
+		"code": "45143",
+		"flavor": "\"Hier wird es gleich ungemütlich!\"",
+		"name": "Earthquake",
+		"text": "Zusammenarbeit ([[Imperiale Garde]]).\n<b>Sobald aufgedeckt</b>: Erschöpfe deine Identität. Falls du bereits erschöpft bist, handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[Schauplatz]]-Umgebung ab.",
+		"traits": "Imperiale Garde."
+	},
+	{
+		"code": "45144",
+		"name": "Warstar",
+		"text": "Zusammenarbeit ([[Imperiale Garde]]).\n<b>Sobald aufgedeckt</b>: Lege die oberste Karte des Begegnungsdecks ab. Falls die Karte ein [[Imperiale Garde]]-Scherge ist, decke sie auf. Ansonsten handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[Schauplatz]]-Umgebung ab.",
+		"traits": "Imperiale Garde."
+	},
+	{
+		"code": "45145",
+		"name": "Imperialer Gardist",
+		"text": "Hänge diese Karte an einen Schergen an. Ansonsten erhält sie Nachrüsten.\nDer Scherge mit diesem Anhang bekommt +4 Lebenspunkte und erhält das Merkmal [[IMPERIALE GARDE]].\n<b>Erzwungene Unterbrechung</b>: Sobald der Scherge mit diesem Anhang besiegt wird, handle die \"<b>Spezial</b>\"-Fähigkeit auf der [[SCHAUPLATZ]]-Umgebung ab.",
+		"traits": "Titel."
+	},
+	{
+		"code": "45146",
+		"flavor": "Das Gesetz der Shi’ar gibt dem Angeklagten die Chance, sich zu verteidigen, indem er gegen die Imperiale Garde im Kampf antritt.",
+		"name": "Gerichtskampf",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Mische jeden [[IMPERIALE GARDE]]-Schergen im Begegnungs-Ablagestapel in das Begegnungsdeck."
+	},
+	{
+		"back_link": "45147b",
+		"code": "45147a",
+		"name": "En Sabah Nurs Pyramide",
+		"text": "<b>Inhalt</b>: Apocalypse (I) und (II) <i>(Apocalypse (II) und (III) im Expertenmodus)</i>. \"En Sabah Nur\"- und Standard-Set. Zwei modulare Sets <i>(Celestial-Tech und Clan Akkaba)</i>.\n<b>Spielaufbau</b>: Apocalypse beginnt das Spiel in seiner [[BIOMORPH]]-Gestalt. Teile jedem Spieler eine verdeckte Begegnungskarte zu."
+	},
+	{
+		"code": "45147b",
+		"flavor": "Apocalypse bereitet sich in seiner Hightech-Pyramide auf seinen Aufstieg vor.",
+		"name": "En Sabah Nurs Pyramide",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Schritt 1 der Schurkenphase abgehandelt worden ist, platziere hier 1 Machtmarker. Falls hier mindestens 4 Machtmarker liegen, entfernt der Startspieler 4 von ihnen und legt Karten vom Begegnungsdeck ab, bis eine [[Superkraft]]-Karte abgelegt wird, und deckt sie auf."
+	},
+	{
+		"back_link": "45148b",
+		"code": "45148a",
+		"flavor": "Ihr habt gesehen, wie sich die Zukunft entwickelt, wenn es Apocalypse gelingt, seinen Einfluss auszuweiten. Es liegt an euch, diesen Größenwahnsinnigen hier und jetzt zu stoppen!",
+		"name": "Der Aufstieg von Apocalypse",
+		"text": "<b>Sobald aufgedeckt</b>: Der Startspieler legt Karten vom Begegnungsdeck ab, bis eine [[SUPERKRAFT]]-Karte abgelegt wird, und deckt sie auf."
+	},
+	{
+		"code": "45148b",
+		"name": "Der Aufstieg von Apocalypse",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Schritt 1 der Schurkenphase abgehandelt worden ist, platziere hier 1 Machtmarker. Falls hier mindestens 4 Machtmarker liegen, entfernt der Startspieler 4 von ihnen und legt Karten vom Begegnungsdeck ab, bis eine [[Superkraft]]-Karte abgelegt wird, und deckt sie auf.\n<b>Falls dieser Plan vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"code": "45149",
+		"name": "Überwältigende Stärke",
+		"text": "Hänge diese Karte an Apocalypse an und wechsle ihn in seine [[RIESIG]]-Gestalt.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Apocalypse dich angreift, wirst du betäubt. Lege diese Karte nach dieser Aktivierung ab.\n<hr />\n[star] <b>Boost</b>: Decke diese Karte nach dieser Aktivierung auf.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "45150",
+		"name": "Biomorpher Strahl",
+		"text": "<b>Sobald aufgedeckt</b>: Falls Apocalypse in seiner [[BIOMORPH]]-Gestalt ist, wird er gegen dich aktiviert. Ansonsten wechsle Apocalypse in seine [[BIOMORPH]]-Gestalt und platziere 1 Machtmarker auf dem Hauptplan.\n<hr />\n[star] <b>Boost</b>: Wechsle Apocalypse nach dieser Aktivierung in seine [[BIOMORPH]]-Gestalt.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "45151",
+		"name": "Technologisches Interface",
+		"text": "<b>Sobald aufgedeckt</b>: Falls Apocalypse in seiner [[Cyberpath]]-Gestalt ist, wird er gegen dich aktiviert. Ansonsten wechsle Apocalypse in seine [[Cyberpath]]-Gestalt und platziere 1 Machtmarker auf dem Hauptplan.\n<hr />\n[star] <b>Boost</b>: Wechsle Apocalypse nach dieser Aktivierung in seine [[Cyberpath]]-Gestalt.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "45152",
+		"name": "Gigantischer Despot",
+		"text": "<b>Sobald aufgedeckt</b>: Falls Apocalypse in seiner [[RIESIG]]-Gestalt ist, wird er gegen dich aktiviert. Ansonsten wechsle Apocalypse in seine [[RIESIG]]-Gestalt und platziere 1 Machtmarker auf dem Hauptplan.\n<hr />\n[star] <b>Boost</b>: Wechsle Apocalypse nach dieser Aktivierung in seine [[RIESIG]]-Gestalt.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "45153",
+		"name": "Quelle der Macht",
+		"text": "<b>Sobald besiegt</b>: Falls Apocalypse in seiner [[BIOMORPH]]-Gestalt ist, wird er gegen den Spieler aktiviert, der diesen Plan besiegt hat. Ansonsten wechsle Apocalypse in seine [[BIOMORPH]]-Gestalt und gib ihm eine Zäh-Statuskarte.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "45154",
+		"name": "Eingestöpselt",
+		"text": "<b>Sobald besiegt</b>: Falls Apocalypse in seiner [[CYBERPATH]]-Gestalt ist, wird er gegen den Spieler aktiviert, der diesen Plan besiegt hat. Ansonsten wechsle Apocalypse in seine [[CYBERPATH]]-Gestalt und gib ihm eine Zäh-Statuskarte.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "45155",
+		"name": "Riesenwuchs",
+		"text": "<b>Sobald besiegt</b>: Falls Apocalypse in seiner [[Riesig]]-Gestalt ist, wird er gegen den Spieler aktiviert, der diesen Plan besiegt hat. Ansonsten wechsle Apocalypse in seine [[Riesig]]-Gestalt und gib ihm eine Zäh-Statuskarte.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "45156",
+		"name": "Celestial-Rüstung",
+		"text": "Hänge diese Karte an den Schurken an.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald der Schurke den Plan vorantreibt, lege die oberste Karte deines Decks ab. Falls auf der Karte die folgende Ressource aufgedruckt ist:\n[energy] — Heile 2 Schaden vom Schurken.\n[mental] — Du wirst verwirrt. Lege diese Karte ab.\n[physical] — Gib dem Schurken eine Zäh-Statuskarte.\n[wild] — Führe alle obigen Punkte aus.",
+		"traits": "Celestial. Rüstung."
+	},
+	{
+		"code": "45157",
+		"name": "Celestial-Waffe",
+		"text": "Hänge diese Karte an den Schurken an.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald der Schurke dich angreift, lege die oberste Karte deines Decks ab. Falls auf der Karte die folgende Ressource aufgedruckt ist:\n[energy] — Füge deiner Identität 2 Schaden zu.\n[mental] — Lege eine Karte von deiner Hand ab.\n[physical] — Du wirst betäubt. Lege diese Karte ab.\n[wild] — Führe alle obigen Punkte aus.",
+		"traits": "Celestial. Waffe."
+	},
+	{
+		"code": "45158",
+		"name": "Celestial-Tech",
+		"text": "<b>Sobald aufgedeckt</b>: Handle den Effekt jedes [[Celestial]]-Anhangs im Spiel ab, als ob der Schurke mit dem Anhang gerade den Plan vorangetrieben oder dich angegriffen hätte. Falls keine [[Celestial]]-Anhänge an den Schurken angehängt sind, durchsuche das Begegnungsdeck und den Ablagestapel nach einem [[Celestial]]-Anhang und decke ihn auf. <i>(Mische.)</i>"
+	},
+	{
+		"code": "45159",
+		"name": "Ozymandias",
+		"text": "Zähigkeit. Schurkisch.\n[star] Sobald Ozymandias den Plan vorantreibt, platziere die Bedrohung auf Uraltes Ritual.\n<hr />\n[star] <b>Boost</b>: Wähle: Platziere entweder 3 Bedrohung auf Uraltes Ritual oder diese Karte erhält [boost][boost][boost].",
+		"traits": "Clan Akkaba. Elite."
+	},
+	{
+		"code": "45160",
+		"name": "Scarab",
+		"text": "Erstschlag.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Scarab angegriffen hat, platziere 1 Bedrohung auf Uraltes Ritual (3 Bedrohung stattdessen, falls der Angriff einen Verbündeten besiegt hat).",
+		"traits": "Clan Akkaba."
+	},
+	{
+		"code": "45161",
+		"name": "Zelot von Clan Akkaba",
+		"text": "Wache.\n<b>Sobald besiegt</b>: Platziere 2 Bedrohung auf Uraltes Ritual.\n<hr />\n[star] <b>Boost</b>: Platziere 1 Bedrohung auf Uraltes Ritual.",
+		"traits": "Clan Akkaba."
+	},
+	{
+		"code": "45162",
+		"flavor": "Der Clan Akkaba hat sich ganz der gnadenlosen Doktrin seines Herrn verschrieben.",
+		"name": "Tyrannenverehrung",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere 5 Bedrohung auf Uraltes Ritual.\n<hr />\n[star] <b>Boost</b>: Wähle: Platziere entweder 3 Bedrohung auf Uraltes Ritual oder diese Karte erhält [boost][boost][boost]."
+	},
+	{
+		"code": "45163",
+		"flavor": "\"Keine Ahnung, was genau sie tun, aber ich bin sicher, es ist nichts Gutes.\" — Iceman",
+		"name": "Uraltes Ritual",
+		"text": "Dauerhaft. Spielaufbau.\n<b>Erzwungene Reaktion</b>: Nachdem Bedrohung auf dieser Karte platziert worden ist und falls dann mindestens 10 Bedrohung hier liegt, entferne 5 Bedrohung von diesem Plan und teile jedem Spieler eine verdeckte Begegnungskarte zu."
+	},
+	{
+		"code": "45164",
+		"name": "Anhänger von Apocalypse",
+		"text": "Wache.\n<b>Sobald aufgedeckt</b>: Wähle: Füge Anhänger von Apocalypse entweder der Missionszone hinzu oder sie werden gegen dich aktiviert.\n<hr />\n[star] <b>Boost</b>: Füge einem Verbündeten auf Mission 1 Schaden zu. Gib dem aktivierenden Gegner eine zusätzliche Boost-Karte.",
+		"traits": "Clan Akkaba."
+	},
+	{
+		"code": "45165",
+		"name": "Weltweite Krise",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle: Platziere entweder 3 Bedrohung auf dem [[MISSION]]-Nebenplan, oder nimm 1 Schaden und diese Karte erhält Nachrüsten.\n<hr />\n[star] <b>Boost</b>: Platziere 1 Bedrohung auf dem [[MISSION]]-Nebenplan. Gib dem aktivierenden Gegner eine zusätzliche Boost-Karte."
+	},
+	{
+		"back_link": "45166b",
+		"code": "45166a",
+		"name": "Den Kern von Seattle befreien",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem du einen Missionsversuch abgehandelt hast, platziere hier 1 Versuchsmarker und füge jedem Verbündeten auf Mission 1 Schaden zu. Falls hier 4 Versuchsmarker liegen, entferne Missionsteam aus dem Spiel und drehe diese Karte um.\n<b>Sobald besiegt</b>: Mische jede Spielerkarte auf Mission in das Deck ihres Besitzers. Drehe Missionsteam und diese Karte um.",
+		"traits": "Mission."
+	},
+	{
+		"code": "45166b",
+		"name": "Den Kern von Seattle befreien",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem du diese Karte auf diese Seite umgedreht hast, entferne jede Karte in der Missionszone aus dem Spiel und tue Folgendes:\n• Falls die Mission nicht besiegt wurde, platziere 2[per_hero] Bedrohung auf dem Hauptplan.\n• Falls die Mission besiegt wurde, nimmt jeder Spieler 1 Exemplar des Upgrades Verzweifelte Maßnahmen auf seine Hand.",
+		"traits": "Beendet."
+	},
+	{
+		"back_link": "45167b",
+		"code": "45167a",
+		"name": "Überlebende evakuieren",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem du einen Missionsversuch abgehandelt hast, platziere hier 1 Versuchsmarker und füge jedem Verbündeten auf Mission 1 Schaden zu. Falls hier 4 Versuchsmarker liegen, entferne Missionsteam aus dem Spiel und drehe diese Karte um.\n<b>Sobald besiegt</b>: Mische jede Spielerkarte auf Mission in das Deck ihres Besitzers. Drehe Missionsteam und diese Karte um.",
+		"traits": "Mission."
+	},
+	{
+		"code": "45167b",
+		"name": "Überlebende evakuieren",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem du diese Karte auf diese Seite umgedreht hast, entferne jede Karte in der Missionszone aus dem Spiel und tue Folgendes:\n• Falls die Mission nicht besiegt wurde, teile jedem Spieler eine verdeckte Begegnungskarte zu.\n• Falls die Mission besiegt wurde, durchsucht jeder Spieler sein Deck und seinen Ablagestapel nach 1 Karte und nimmt sie auf seine Hand.",
+		"traits": "Beendet."
+	},
+	{
+		"back_link": "45168b",
+		"code": "45168a",
+		"name": "Den Meereswall sabotieren",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem du einen Missionsversuch abgehandelt hast, platziere hier 1 Versuchsmarker und füge jedem Verbündeten auf Mission 1 Schaden zu. Falls hier 4 Versuchsmarker liegen, entferne Missionsteam aus dem Spiel und drehe diese Karte um.\n<b>Sobald besiegt</b>: Mische jede Spielerkarte auf Mission in das Deck ihres Besitzers. Drehe Missionsteam und diese Karte um.",
+		"traits": "Mission."
+	},
+	{
+		"code": "45168b",
+		"name": "Den Meereswall sabotieren",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem du diese Karte auf diese Seite umgedreht hast, entferne jede Karte in der Missionszone aus dem Spiel und tue Folgendes:\n• Falls die Mission nicht besiegt wurde, finde Nordamerikanischer Meereswall und decke sie auf. <i>(Mische.)</i>\n• Falls die Mission besiegt wurde, finde Nordamerikanischer Meereswall, entferne ihn aus dem Spiel und jeder Spieler fügt einem Gegner 3 Schaden zu.",
+		"traits": "Beendet."
+	},
+	{
+		"back_link": "45169b",
+		"code": "45169a",
+		"name": "Vermisste Mutanten finden",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem du einen Missionsversuch abgehandelt hast, platziere hier 1 Versuchsmarker und füge jedem Verbündeten auf Mission 1 Schaden zu. Falls hier 4 Versuchsmarker liegen, entferne Missionsteam aus dem Spiel und drehe diese Karte um.\n<b>Sobald besiegt</b>: Mische jede Spielerkarte auf Mission in das Deck ihres Besitzers. Drehe Missionsteam und diese Karte um.",
+		"traits": "Mission."
+	},
+	{
+		"code": "45169b",
+		"name": "Vermisste Mutanten finden",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem du diese Karte auf diese Seite umgedreht hast, entferne jede Karte in der Missionszone aus dem Spiel und tue Folgendes:\n• Falls die Mission nicht besiegt wurde, legt jeder Spieler 1 Karte von seiner Hand ab.\n• Falls die Mission besiegt wurde, nimmt jeder Spieler einen beiseitegelegten Kampagne-Verbündeten auf seine Hand.",
+		"traits": "Beendet."
+	},
+	{
+		"back_link": "45170b",
+		"code": "45170a",
+		"name": "Den Professor beschützen",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem du einen Missionsversuch abgehandelt hast, platziere hier 1 Versuchsmarker und füge jedem Verbündeten auf Mission 1 Schaden zu. Falls hier 4 Versuchsmarker liegen, entferne Missionsteam aus dem Spiel und drehe diese Karte um.\n<b>Sobald besiegt</b>: Mische jede Spielerkarte auf Mission in das Deck ihres Besitzers. Drehe Missionsteam und diese Karte um.",
+		"traits": "Mission."
+	},
+	{
+		"code": "45170b",
+		"name": "Den Professor beschützen",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem du diese Karte auf diese Seite umgedreht hast, entferne jede Karte in der Missionszone aus dem Spiel und tue Folgendes:\n• Falls die Mission nicht besiegt wurde, verlieren die Spieler das Spiel.\n• Falls die Mission besiegt wurde, durchsucht jeder Spieler sein Deck und seinen Ablagestapel nach einem Verbündeten und nimmt ihn auf seine Hand.",
+		"traits": "Beendet."
+	},
+	{
+		"code": "45177",
+		"flavor": "Apocalypses Hightech-Meereswall schützt die östliche Grenze seines Reiches.",
+		"name": "Nordamerikanischer Meereswall",
+		"text": "Hindernis 2[per_hero]. Nachrüsten. Sieg 2.\nDer Schurke kann keinen Schaden nehmen.\n<hr />\n[star] <b>Boost</b>: Teile dir selbst diese Karte als verdeckte Begegnungskarte zu."
+	},
+	{
+		"code": "45178",
+		"name": "Panische Flüchtlinge",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem diese Karte auf deine Hand gekommen ist, decke sie auf. Ziehe dann 1 Karte.\n<b>Alter Ego — Aktion</b>: Erschöpfe deine Identität → entferne diese Karte aus dem Spiel."
+	},
+	{
+		"back_link": "45179b",
+		"code": "45179a",
+		"name": "Mister Sinister",
+		"text": "Sieg 5.\nKann keinen Schaden nehmen, solange ein anderer Scherge auf Mission ist.\nBei Missionsversuchen können die Spieler nicht mehreren Verbündeten Karten mit demselben Ressourcensymbol ([energy], [mental], [physical] oder [wild]) zuweisen.",
+		"traits": "Aufseher. Elite."
+	},
+	{
+		"code": "45179b",
+		"name": "Mister Sinister",
+		"text": "Vergeltung 1. Zähigkeit. Schurkisch. Sieg 3.\nMister Sinister verwickelt den Startspieler in einen Kampf.",
+		"traits": "Elite. Prälat."
+	},
+	{
+		"back_link": "45180b",
+		"code": "45180a",
+		"name": "Shadow King",
+		"text": "Sieg 5.\nKann keinen Schaden nehmen, solange ein anderer Scherge auf Mission ist.\n<b>Missionsreaktion</b>: Nachdem du Karten abgelegt hast, platziere für jede abgelegte [mental]-Ressource 2 Bedrohung auf dem [[MISSION]]-Nebenplan.",
+		"traits": "Aufseher. Elite."
+	},
+	{
+		"code": "45180b",
+		"name": "Shadow King",
+		"text": "Zähigkeit. Sieg 3.\nShadow King verwickelt den Startspieler in einen Kampf.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Shadow King dich angegriffen hat, wähle einen Verbündeten unter deiner Kontrolle mit dem höchsten WID-Wert. Lege den Verbündeten entweder ab oder platziere Bedrohung in Höhe seines WID-Werts auf dem Hauptplan.",
+		"traits": "Elite. Prälat."
+	},
+	{
+		"back_link": "45181b",
+		"code": "45181a",
+		"name": "Abyss",
+		"text": "Sieg 5.\nKann keinen Schaden nehmen, solange ein anderer Scherge auf Mission ist.\n<b>Missionsreaktion</b>: Nachdem du Karten abgelegt hast, hänge jede abgelegte Karte mit einer [wild]-Ressource verdeckt an Abyss an. <i>(Sie können für den Missionsversuch nicht verwendet werden.)</i>",
+		"traits": "Aufseher. Elite."
+	},
+	{
+		"code": "45181b",
+		"name": "Abyss",
+		"text": "Zähigkeit. Sieg 3.\nAbyss bekommt für jede verdeckte Karte, die an ihn angehängt ist, +2 Lebenspunkte und er verwickelt den Startspieler in einen Kampf.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Abyss gegen dich aktiviert worden ist, hänge die oberste Karte deines Decks verdeckt an ihn an.",
+		"traits": "Elite. Prälat."
+	},
+	{
+		"back_link": "45182b",
+		"code": "45182a",
+		"name": "Sugar Man",
+		"text": "Sieg 5.\nKann keinen Schaden nehmen, solange ein anderer Scherge auf Mission ist.\n<b>Missionsreaktion</b>: Nachdem du Karten abgelegt hast, heile für jede abgelegte [physical]-Ressource 3 Schaden von Sugar Man.",
+		"traits": "Aufseher. Elite."
+	},
+	{
+		"code": "45182b",
+		"name": "Sugar Man",
+		"text": "Zähigkeit. Sieg 3.\nSugar Man verwickelt den Startspieler in einen Kampf.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Sugar Man angreift, erhält dieser Angriff Durchdringend. Falls dieser Angriff einen Charakter besiegt, heile 5 Schaden von Sugar Man.",
+		"traits": "Elite. Prälat."
+	},
+	{
+		"back_link": "45183b",
+		"code": "45183a",
+		"name": "Mikhail Rasputin",
+		"text": "Sieg 5.\nKann keinen Schaden nehmen, solange ein anderer Scherge auf Mission ist.\n<b>Missionsreaktion</b>: Nachdem du Karten abgelegt hast, füge einem Verbündeten auf Mission für jede abgelegte [energy]-Ressource 1 Schaden zu.",
+		"traits": "Aufseher. Elite."
+	},
+	{
+		"code": "45183b",
+		"name": "Mikhail Rasputin",
+		"text": "Zähigkeit. Sieg 3.\nMikhail Rasputin verwickelt den Startspieler in einen Kampf.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Mikhail Rasputin dich angreift, füge deiner Identität 1 Schaden zu.",
+		"traits": "Elite. Prälat."
+	},
+	{
+		"back_link": "45184b",
+		"code": "45184a",
+		"flavor": "\"Nun fordere ich meine Bestimmung ein!\"",
+		"name": "Apocalypse",
+		"text": "[star] Apocalypses Angriffe erhalten Overkill.\n<b>Erzwungene Reaktion</b>: Nachdem Apocalypse in diese Gestalt gewechselt ist, füge jedem Spieler 1 indirekten Schaden zu.",
+		"traits": "Biomorph. Mutant."
+	},
+	{
+		"code": "45184b",
+		"flavor": "\"Ich habe dich geprüft und für mangelhaft befunden.\"",
+		"name": "Apocalypse",
+		"text": "Vergeltung 1.\n<b>Erzwungene Reaktion</b>: Nachdem Apocalypse in diese Gestalt gewechselt ist, platziere 1 Bedrohung auf jedem Plan im Spiel.",
+		"traits": "Cyberpath. Mutant."
+	},
+	{
+		"code": "45184c",
+		"flavor": "\"Ich stehe so weit über gewöhnlichen Mutanten, wie sie über Menschen stehen.\"",
+		"name": "Apocalypse",
+		"text": "Gestählt.\n<b>Erzwungene Reaktion</b>: Nachdem Apocalypse in diese Gestalt gewechselt ist, heile 1 Schaden von ihm.",
+		"traits": "Mutant. Riesig."
+	},
+	{
+		"back_link": "45185b",
+		"code": "45185a",
+		"flavor": "\"Nun fordere ich meine Bestimmung ein!\"",
+		"name": "Apocalypse",
+		"text": "[star] Apocalypses Angriffe erhalten Overkill.\n<b>Erzwungene Reaktion</b>: Nachdem Apocalypse in diese Gestalt gewechselt ist, füge jedem Spieler 2 indirekten Schaden zu.",
+		"traits": "Biomorph. Mutant."
+	},
+	{
+		"code": "45185b",
+		"flavor": "\"Ich habe dich geprüft und für mangelhaft befunden.\"",
+		"name": "Apocalypse",
+		"text": "Vergeltung 1.\n<b>Erzwungene Reaktion</b>: Nachdem Apocalypse in diese Gestalt gewechselt ist, platziere 2 Bedrohung auf jedem Plan im Spiel.",
+		"traits": "Cyberpath. Mutant."
+	},
+	{
+		"code": "45185c",
+		"flavor": "\"Ich stehe so weit über gewöhnlichen Mutanten, wie sie über Menschen stehen.\"",
+		"name": "Apocalypse",
+		"text": "Gestählt.\n<b>Erzwungene Reaktion</b>: Nachdem Apocalypse in diese Gestalt gewechselt ist, heile 2 Schaden von ihm.",
+		"traits": "Mutant. Riesig."
+	},
+	{
+		"back_link": "45186b",
+		"code": "45186a",
+		"flavor": "\"Nun fordere ich meine Bestimmung ein!\"",
+		"name": "Apocalypse",
+		"text": "[star] Apocalypses Angriffe erhalten Overkill.\n<b>Erzwungene Reaktion</b>: Nachdem Apocalypse in diese Gestalt gewechselt ist, füge jedem Spieler 3 indirekten Schaden zu.",
+		"traits": "Biomorph. Mutant."
+	},
+	{
+		"code": "45186b",
+		"flavor": "\"Ich habe dich geprüft und für mangelhaft befunden.\"",
+		"name": "Apocalypse",
+		"text": "Vergeltung 1.\n<b>Erzwungene Reaktion</b>: Nachdem Apocalypse in diese Gestalt gewechselt ist, platziere 3 Bedrohung auf jedem Plan im Spiel.",
+		"traits": "Cyberpath. Mutant."
+	},
+	{
+		"code": "45186c",
+		"flavor": "\"Ich stehe so weit über gewöhnlichen Mutanten, wie sie über Menschen stehen.\"",
+		"name": "Apocalypse",
+		"text": "Gestählt.\n<b>Erzwungene Reaktion</b>: Nachdem Apocalypse in diese Gestalt gewechselt ist, heile 3 Schaden von ihm.",
+		"traits": "Mutant. Riesig."
+	}
 ]

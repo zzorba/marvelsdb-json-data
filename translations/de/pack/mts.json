@@ -1,31 +1,32 @@
 [
 	{
+		"back_link": "21001b",
 		"code": "21001a",
 		"flavor": "\"Ich heiße Monica, oder Spectrum, wenn du böse bist.\"",
 		"name": "Spectrum",
-		"text": "<i>Energietransformation</i> - <b>Erzwungene Reaktion:</b> Nachdem du in diese Gestalt gewechselt bist, wähle ein verdecktes Energiegestalt-Upgrade → drehe es um, um in die Energiegestalt zu wechseln.",
+		"text": "<i>Energietransformation</i> — <b>Erzwungene Reaktion:</b> Nachdem du in diese Gestalt gewechselt bist, wähle ein verdecktes Energiegestalt-Upgrade → drehe es um, um in die Energiegestalt zu wechseln.",
 		"traits": "Avenger. Fliegend."
 	},
 	{
 		"code": "21001b",
 		"name": "Monica Rambeau",
-		"text": "<b>Spielaufbau:</b> Bringe alle 3 Energiegestalt-Upgrades verdeckt ins Spiel.\n<i>Herunterfahren</i> - <b>Erzwungene Reaktion:</b> Nachdem du in diese Gestalt gewechselt bist, drehe alle deine Energiegestalt-Upgrades auf die verdeckte Seite um.",
+		"text": "<b>Spielaufbau:</b> Bringe alle 3 Energiegestalt-Upgrades verdeckt ins Spiel.\n<i>Herunterfahren</i> — <b>Erzwungene Reaktion:</b> Nachdem du in diese Gestalt gewechselt bist, drehe alle deine Energiegestalt-Upgrades auf die verdeckte Seite um.",
 		"traits": "Zivilist."
 	},
 	{
 		"code": "21002",
 		"name": "Gamma",
-		"text": "Energiegestalt. Dauerhaft.\nSpectrum bekommt +2 ANG.\n<b>Held Reaktion:</b> Nachdem du in diese Energiegestalt gewechselt bist, füge einem Gegner 1 Schaden zu."
+		"text": "Energiegestalt. Dauerhaft.\nSpectrum bekommt +2 ANG.\n<b>Held — Reaktion</b>: Nachdem du in diese Energiegestalt gewechselt bist, füge einem Gegner 1 Schaden zu."
 	},
 	{
 		"code": "21003",
 		"name": "Photon",
-		"text": "Energiegestalt. Dauerhaft.\nSpectrum bekommt +2 WID.\n<b>Held Reaktion:</b> Nachdem du in diese Energiegestalt gewechselt bist, entferne 1 Bedrohung von einem Plan."
+		"text": "Energiegestalt. Dauerhaft.\nSpectrum bekommt +2 WID.\n<b>Held — Reaktion</b>: Nachdem du in diese Energiegestalt gewechselt bist, entferne 1 Bedrohung von einem Plan."
 	},
 	{
 		"code": "21004",
 		"name": "Pulsar",
-		"text": "Energiegestalt. Dauerhaft.\nSpectrum bekommt +2 VER.\n<b>Held Reaktion:</b> Nachdem du in diese Energiegestalt gewechselt bist, heile 1 Schaden von Spectrum."
+		"text": "Energiegestalt. Dauerhaft.\nSpectrum bekommt +2 VER.\n<b>Held — Reaktion</b>: Nachdem du in diese Energiegestalt gewechselt bist, heile 1 Schaden von Spectrum."
 	},
 	{
 		"code": "21005",
@@ -37,36 +38,36 @@
 	},
 	{
 		"code": "21006",
-		"flavor": "\"Ich kann die Form jeder Art von Energie annehmen, die ich will.\" -- Spectrum",
+		"flavor": "\"Ich kann die Form jeder Art von Energie annehmen, die ich will.\" — Spectrum",
 		"name": "Energieduplikation",
-		"text": "<b>Hero Ressource:</b> Erschöpfe Energieduplikation → erzeuge die aufgedruckte Ressource auf deinem offenen Energiegestalt-Upgrade.",
+		"text": "<b>Held — Ressource</b>: Erschöpfe Energieduplikation → erzeuge die aufgedruckte Ressource auf deinem offenen Energiegestalt-Upgrade.",
 		"traits": "Superkraft."
 	},
 	{
 		"code": "21007",
-		"flavor": "\"Ich würde mich auch nicht wütend machen wollen.\" -- Spectrum",
+		"flavor": "\"Ich würde mich auch nicht wütend machen wollen.\" — Spectrum",
 		"name": "Gammastrahl",
-		"text": "<b>Held Aktion</b> (Angriff): Wechsle in die Gamma-Energiegestalt und füge einem Gegner 7 Schaden zu. Falls du bereits in der Gamma-Energiegestalt bist, erhält dieser Angriff Overkill.",
+		"text": "<b>Held — Aktion</b> <i>(Angriff)</i>: Wechsle in die Gamma-Energiegestalt und füge einem Gegner 7 Schaden zu. Falls du bereits in der Gamma-Energiegestalt bist, erhält dieser Angriff Overkill.",
 		"traits": "Angriff. Superkraft."
 	},
 	{
 		"code": "21008",
-		"flavor": "\"Sucht ihr etwa die hier?\" -- Spectrum",
-		"name": "Schnell wie Photon",
-		"text": "<b>Held Aktion</b> (Widerstand): Wechsle in die Photon-Energiegestalt und entferne 4 Bedrohung von einem Plan. Falls du bereits in der Photon-Energiegestalt bist, ignoriere für diese Aktion alle Krisensymbole [crisis]",
-		"traits": "Widerstand. Superkraft."
+		"flavor": "\"Sucht ihr etwa die hier?\" — Spectrum",
+		"name": "Schnell wie Photonen",
+		"text": "<b>Held — Aktion</b> <i>(Widerstand)</i>: Wechsle in die Photon-Energiegestalt und entferne 4 Bedrohung von einem Plan. Falls du bereits in der Photon-Energiegestalt bist, ignoriere für diese Aktion alle Krisensymbole ([crisis]).",
+		"traits": "Superkraft. Widerstand."
 	},
 	{
 		"code": "21009",
 		"name": "Pulsarschild",
-		"text": "<b>Held Unterbrechung</b> (Verteidigung): Sobald Spectrum verteidigt, wechsle in die Pulsar-Energiegestalt und mache Spectrum spielbereit. Falls du bereits in der Pulsar-Energiegestalt bist, erhält Spectrum bis zum Ende der Phase Vergeltung 1.",
-		"traits": "Verteidigung. Superkraft."
+		"text": "<b>Held — Unterbrechung</b> <i>(Verteidigung)</i>: Sobald Spectrum verteidigt, wechsle in die Pulsar-Energiegestalt und mache Spectrum spielbereit. Falls du bereits in der Pulsar-Energiegestalt bist, erhält Spectrum bis zum Ende der Phase Vergeltung 1.",
+		"traits": "Superkraft. Verteidigung."
 	},
 	{
 		"code": "21010",
-		"flavor": "\"Bin sofort da - schnell wie der Blitz.\" -- Spectrum",
+		"flavor": "\"Bin sofort da — schnell wie der Blitz.\" — Spectrum",
 		"name": "Lichtgeschwindigkeit",
-		"text": "<b>Held Aktion:</b> Wechsle die Energiegestalt und ziehe 1 Karte",
+		"text": "<b>Held — Aktion</b>: Wechsle die Energiegestalt und ziehe 1 Karte.",
 		"traits": "Superkraft."
 	},
 	{
@@ -74,7 +75,7 @@
 		"flavor": "\"Avengers, sammeln!\"",
 		"name": "Captain America",
 		"subname": "Steve Rogers",
-		"text": "Zähigkeit.\nSenke die Kosten, um Captain America zu spielen, für jeden [[Avenger]]-Charakter unter deiner Kontrolle um 1",
+		"text": "Zähigkeit.\nSenke die Kosten, um Captain America zu spielen, für jeden [[Avenger]]-Charakter unter deiner Kontrolle um 1.",
 		"traits": "Avenger."
 	},
 	{
@@ -100,16 +101,23 @@
 	},
 	{
 		"code": "21015",
-		"flavor": "\"Jetzt alle zusammen!\" -- Captain Marvel",
 		"name": "Mighty Avengers",
 		"text": "Spiele diese Karte unter die Kontrolle eines beliebigen Spielers. Max. 1 [[Team]]-Karte pro Spieler.\nFalls jeder deiner Charaktere das Merkmal [[Avenger]] hat, bekommt jeder Verbündete unter deiner Kontrolle +1 WID und +1 ANG.",
 		"traits": "Team."
 	},
 	{
 		"code": "21016",
-		"name": "koordinierter Angriff",
-		"text": "<b>Hero Action</b> (Angriff): Erschöpfe 3 Verbündete unter deiner Kontrolle, die ein [[Merkmal]] mit deinem Helden gemeinsam haben → füge einem Gegner X Schaden zu. X ist die Summe der ANG-Werte dieser Verbündeten und deines Helden.",
+		"flavor": "\"Jetzt alle zusammen!\" — Captain Marvel",
+		"name": "Koordinierter Angriff",
+		"text": "<b>Held — Aktion</b> (<i>Angriff</i>): Erschöpfe 3 Verbündete unter deiner Kontrolle, die ein [[Merkmal]] mit deinem Helden gemeinsam haben → füge einem Gegner X Schaden zu. X ist die Summe der ANG-Werte dieser Verbündeten und deines Helden.",
 		"traits": "Angriff."
+	},
+	{
+		"code": "21017",
+		"duplicate_of": "12016",
+		"pack_code": "mts",
+		"position": 17,
+		"quantity": 3
 	},
 	{
 		"code": "21018",
@@ -125,22 +133,58 @@
 		"traits": "Avenger. Vampir."
 	},
 	{
+		"code": "21020",
+		"duplicate_of": "03024",
+		"pack_code": "mts",
+		"position": 20,
+		"quantity": 1
+	},
+	{
+		"code": "21021",
+		"duplicate_of": "01091",
+		"pack_code": "mts",
+		"position": 21,
+		"quantity": 1
+	},
+	{
 		"code": "21022",
-		"flavor": "\"Okay, wer ist der Nächste?\" -- Ms. Marvel",
+		"flavor": "\"Okay, wer ist der Nächste?\" — Ms. Marvel",
 		"name": "Bereit zum Austeilen",
-		"text": "Spiele diese Karte unter die Kontrolle eines beliebigen Spielers. Max. 1 pro Spieler.\n<b>Held Reaktion</b>: Nachdem du die Gestalt gewechselt hast, lege diese Karte ab → mache deinen Helden spielbereit.",
+		"text": "Spiele diese Karte unter die Kontrolle eines beliebigen Spielers. Max. 1 pro Spieler.\n<b>Held — Reaktion</b>: Nachdem du die Gestalt gewechselt hast, lege diese Karte ab → mache deinen Helden spielbereit.",
 		"traits": "Zustand."
 	},
 	{
+		"code": "21023",
+		"duplicate_of": "01088",
+		"pack_code": "mts",
+		"position": 23,
+		"quantity": 1
+	},
+	{
+		"code": "21024",
+		"duplicate_of": "01089",
+		"pack_code": "mts",
+		"position": 24,
+		"quantity": 1
+	},
+	{
+		"code": "21025",
+		"duplicate_of": "01090",
+		"pack_code": "mts",
+		"position": 25,
+		"quantity": 1
+	},
+	{
+		"back_link": "21031b",
 		"code": "21031a",
 		"name": "Adam Warlock",
-		"text": "<i>Kampfmagier</i> - <b>Aktion</b>: Lege 1 Karte von deiner Hand ab. (Nur ein Mal pro Phase.) Falls die Karte zum folgenden Aspekt gehört:\n-Aggression - Füge einem Gegner 2 Schaden zu.\n-Gerechtigkeit - Entferne 2 Bedrohung von einem Plan.\n-Schutz - Heile 1 Schaden von einem Verbündeten.\n-Führung - Gib einem Helden für diese Runde +1 WID, +1 ANG und +1 VER.",
+		"text": "<i>Kampfmagier</i> — <b>Aktion</b>: Lege 1 Karte von deiner Hand ab. (Nur ein Mal pro Phase.) Falls die Karte zum folgenden Aspekt gehört:\nAggression — Füge einem Gegner 2 Schaden zu.\nGerechtigkeit — Entferne 2 Bedrohung von einem Plan.\nSchutz — Heile 1 Schaden von einem Verbündeten.\nFührung — Gib einem Helden für diese Runde +1 WID, +1 ANG und +1 VER.",
 		"traits": "Guardian. Mystiker."
 	},
 	{
 		"code": "21031b",
 		"name": "Adam Warlock",
-		"text": "<i>Avatar des Lebens</i> - Beim Deckbau muss dein Deck gleich viele Karten von allen 4 Aspekten enthalten. Du kannst nicht mehr als 1 Exemplar jeder Nicht-Adam-Warlock-Karte aufnehmen.\n<b>Aktion</b>: Lege eine Karte von deiner Hand ab → lege eine Statuskarte von Adam Warlock ab.",
+		"text": "<i>Avatar des Lebens</i> — Beim Deckbau muss dein Deck gleich viele Karten von allen 4 Aspekten enthalten. Du kannst nicht mehr als 1 Exemplar jeder Nicht-Adam-Warlock-Karte aufnehmen.\n<b>Aktion</b>: Lege eine Karte von deiner Hand ab → lege eine Statuskarte von Adam Warlock ab.",
 		"traits": "Mystiker."
 	},
 	{
@@ -152,61 +196,61 @@
 	{
 		"code": "21033",
 		"name": "Seelenwelt",
-		"text": "<b>Reaktion</b>: Nachdem dein Deck leer geworden ist, platziere hier 1 Seelenmarker.\n<b>Alter-Ego Aktion</b>: Erschöpfe Seelenwelt und entferne 1 Seelenmarker von hier → heile allen Schaden von deiner Identität.",
+		"text": "<b>Reaktion</b>: Nachdem dein Deck leer geworden ist, platziere hier 1 Seelenmarker.\n<b>Alter Ego — Aktion</b>: Erschöpfe Seelenwelt und entferne 1 Seelenmarker von hier → heile allen Schaden von deiner Identität.",
 		"traits": "Ort."
 	},
 	{
 		"code": "21034",
-		"flavor": "\"Ich mag ja lieber eine Laserkanone, aber Warlock schlägt sich mit seinem Stock auch ganz gut.\" - Rocket Raccoon",
+		"flavor": "\"Ich mag ja lieber eine Laserkanone, aber Warlock schlägt sich mit seinem Stock auch ganz gut.\" — Rocket Raccoon",
 		"name": "Karma-Stab",
-		"text": "<b>Ressource</b>: Erschöpfe Karma-Stab → erzeuge eine [wild]-Ressource",
+		"text": "<b>Ressource</b>: Erschöpfe Karma-Stab → erzeuge eine [wild]-Ressource.",
 		"traits": "Artefakt. Gegenstand."
 	},
 	{
 		"code": "21035",
-		"flavor": "\"Eines muss man Adam lassen: Der Mann weiß, wie man einen Umhang trägt.\" - Star-Lord",
+		"flavor": "\"Eines muss man Adam lassen: Der Mann weiß, wie man einen Umhang trägt.\" — Star-Lord",
 		"name": "Warlocks Umhang",
-		"text": "<b>Held Reaktion</b>: Nachdem du deine \"Kampfmagier\"-Fähigkeit abgehandelt hast, erschöpfe Warlocks Umhang → mache Adam Warlock spielbereit.",
+		"text": "<b>Held — Reaktion</b>: Nachdem du deine \"Kampfmagier\"-Fähigkeit abgehandelt hast, erschöpfe Warlocks Umhang → mache Adam Warlock spielbereit.",
 		"traits": "Gegenstand."
 	},
 	{
 		"code": "21036",
-		"flavor": "\"Ich trotze deiner Macht und stelle mich ihr mit all meiner Kraft entgegen!\" - Adam Warlock",
+		"flavor": "\"Ich trotze deiner Macht und stelle mich ihr mit all meiner Kraft entgegen!\" — Adam Warlock",
 		"name": "Kosmischer Schutzzauber",
 		"text": "<b>Erzwungene Unterbrechung</b>: Sobald du eine Verratskarte aufdeckst, hebe ihre \"<b>Sobald aufgedeckt</b>\"-Effekte auf und lege sie ab. Lege dann Kosmischer Schutzzauber ab.",
 		"traits": "Zauber."
 	},
 	{
 		"code": "21037",
-		"flavor": "\"Die Erinnerungen an die Allmacht verblassen mit der Erfahrung.\" - Adam Warlock",
+		"flavor": "\"Die Erinnerungen an die Allmacht verblassen mit der Erfahrung.\" — Adam Warlock",
 		"name": "Mystische Sinne",
-		"text": "<b>Held Reaktion</b>: Nachdem du deine \"Kampfmagier\"-Fähigkeit abgehandelt hast, ziehe 1 Karte.",
-		"traits": "Zustand. Superkraft."
+		"text": "<b>Held — Reaktion</b>: Nachdem du deine \"Kampfmagier\"-Fähigkeit abgehandelt hast, ziehe 1 Karte.",
+		"traits": "Superkraft. Zustand."
 	},
 	{
 		"code": "21038",
 		"name": "Karma-Strahl",
-		"text": "<b>Held Aktion</b> (Angriff): Füge einem Gegner 4 Schaden zu und lege bis zu 4 Karten von deinem Deck ab → füge dem Gegner für jeden auf diese Weise abgelegten unterschiedlichen Aspekt (Aggression, Gerechtigkeit, Führung und Schutz) 1 zusätzlichen Schaden zu.",
+		"text": "<b>Held — Aktion</b> <i>(Angriff)</i>: Füge einem Gegner 4 Schaden zu und lege bis zu 4 Karten von deinem Deck ab → füge dem Gegner für jeden auf diese Weise abgelegten unterschiedlichen Aspekt (Aggression, Gerechtigkeit, Führung und Schutz) 1 zusätzlichen Schaden zu.",
 		"traits": "Angriff. Superkraft."
 	},
 	{
 		"code": "21039",
 		"name": "Kosmisches Bewusstsein",
-		"text": "<b>Held Aktion</b> (Widerstand): Entferne 3 Bedrohung von einem Plan und lege bis zu 4 Karten von deinem Deck ab → entferne für jeden auf diese Weise abgelegten unterschiedlichen Aspekt (Aggression, Gerechtigkeit, Führung und Schutz) 1 zusätzliche Bedrohung von dem Plan.",
-		"traits": "Widerstand. Superkraft."
+		"text": "<b>Held — Aktion</b> <i>(Widerstand)</i>: Entferne 3 Bedrohung von einem Plan und lege bis zu 4 Karten von deinem Deck ab → entferne für jeden auf diese Weise abgelegten unterschiedlichen Aspekt (Aggression, Gerechtigkeit, Führung und Schutz) 1 zusätzliche Bedrohung von dem Plan.",
+		"traits": "Superkraft. Widerstand."
 	},
 	{
 		"code": "21040",
 		"flavor": "\"Sie glauben, ich wäre tot. Und solange sie das glauben, werden sie absolut nicht auf das vorbereitet sein, was ich entfesseln werde.\" - Adam Warlock",
 		"name": "Quantenmagie",
-		"text": "<b>Action</b>: Wähle eine Karte in deinem Ablagestapel → nimm die Karte auf deine Hand.",
+		"text": "<b>Aktion</b>: Wähle eine Karte in deinem Ablagestapel → nimm die Karte auf deine Hand.",
 		"traits": "Zauber."
 	},
 	{
 		"code": "21041",
 		"flavor": "\"Komm mit mir, wenn du großartig sein willst.\"",
 		"name": "Marvel Boy",
-		"subname": "Noh-Var",
+		"subname": "Noh-Varr",
 		"text": "<b>Unterbrechung</b>: Sobald Marvel Boy angreift, gib eine [physical]-Ressource aus → der Angriff erhält Durchdringend und Fernkampf.",
 		"traits": "Guardian. Kree."
 	},
@@ -219,13 +263,27 @@
 	{
 		"code": "21043",
 		"name": "Magischer Angriff",
-		"text": "Spiele diese Karte nur, falls deine Identität das Merkmal [[Mystiker]] hat. Max. 1 pro Deck.\n<b>Held Aktion</b> (Angriff): Wähle einen Gegner und lege bis zu 5 Karten von deinem Deck ab → füge dem Gegner für jede auf diese Weise abgelegte Karte 1 Schaden zu.",
+		"text": "Spiele diese Karte nur, falls deine Identität das Merkmal [[Mystiker]] hat. Max. 1 pro Deck.\n<b>Held — Aktion</b> <i>(Angriff)</i>: Wähle einen Gegner und lege bis zu 5 Karten von deinem Deck ab → füge dem Gegner für jede auf diese Weise abgelegte Karte 1 Schaden zu.",
 		"traits": "Angriff. Zauber."
+	},
+	{
+		"code": "21044",
+		"duplicate_of": "01054",
+		"pack_code": "mts",
+		"position": 44,
+		"quantity": 1
+	},
+	{
+		"code": "21045",
+		"duplicate_of": "01057",
+		"pack_code": "mts",
+		"position": 45,
+		"quantity": 1
 	},
 	{
 		"code": "21046",
 		"name": "Verwegenheit",
-		"text": "Max. 1 pro Deck.\n<b>Held Reaktion</b>: Nachdem du diese Karte ausgegeben hast, füge dem Schurken 1 Schaden zu."
+		"text": "Max. 1 pro Deck.\n<b>Held — Reaktion</b>: Nachdem du diese Karte ausgegeben hast, füge dem Schurken 1 Schaden zu."
 	},
 	{
 		"code": "21047",
@@ -242,22 +300,36 @@
 		"traits": "Kosmisches Wesen."
 	},
 	{
+		"code": "21049",
+		"duplicate_of": "01060",
+		"pack_code": "mts",
+		"position": 49,
+		"quantity": 1
+	},
+	{
 		"code": "21050",
 		"name": "Zone der Stille",
-		"text": "Spiele diese Karte nur, falls deine Identität das Merkmal [[Mystiker]] hat. Max. 1 pro Deck.\n<b>Held Aktion</b> (Widerstand): Wähle einen Plan und lege bis zu 4 Karten von deinem Deck ab → entferne für jede auf diese Weise abgelegte Karte 1 Bedrohung von dem Plan.",
-		"traits": "Zauber. Widerstand."
+		"text": "Spiele diese Karte nur, falls deine Identität das Merkmal [[Mystiker]] hat. Max. 1 pro Deck.\n<b>Held — Aktion</b> <i>(Widerstand)</i>: Wähle einen Plan und lege bis zu 4 Karten von deinem Deck ab → entferne für jede auf diese Weise abgelegte Karte 1 Bedrohung von dem Plan.",
+		"traits": "Widerstand. Zauber."
+	},
+	{
+		"code": "21051",
+		"duplicate_of": "01065",
+		"pack_code": "mts",
+		"position": 51,
+		"quantity": 1
 	},
 	{
 		"code": "21052",
 		"name": "Entschlossenheit",
-		"text": "Max. 1 pro Deck.\n<b>Held Reaktion</b>: Nachdem du diese Karte ausgegeben hast, entferne 1 Bedrohung vom Hauptplan."
+		"text": "Max. 1 pro Deck.\n<b>Held — Reaktion</b>: Nachdem du diese Karte ausgegeben hast, entferne 1 Bedrohung vom Hauptplan."
 	},
 	{
 		"code": "21053",
 		"flavor": "\"Ein großer Mann trug einst diesen Schild und starb, während er andere verteidigte. Falls nötig, bin ich bereit, das Gleiche zu tun.\"",
 		"name": "Major Victory",
 		"subname": "Vance Astro",
-		"text": "<b>Unterbrechung</b>: Sobald Major Victory besiegt wird, wähle einen befreundeten [[Guardian]]-Character → mache jenen Charakter spielbereit.",
+		"text": "<b>Unterbrechung</b>: Sobald Major Victory besiegt wird, wähle einen befreundeten [[Guardian]]-Charakter → mache jenen Charakter spielbereit.",
 		"traits": "Guardian."
 	},
 	{
@@ -269,13 +341,27 @@
 	{
 		"code": "21055",
 		"name": "Beschwörungszauber",
-		"text": "Spiele diese Karte nur, falls deine Identität das Merkmal [[Mystiker]] hat. Max. 1 pro Deck.\n<b>Held Aktion</b>: Lege Karten von deinem Deck ab, bis du einen Verbündeten ablegst → bringe den Verbündeten unter deiner Kontrolle ins Spiel.",
+		"text": "Spiele diese Karte nur, falls deine Identität das Merkmal [[Mystiker]] hat. Max. 1 pro Deck.\n<b>Held — Aktion</b>: Lege Karten von deinem Deck ab, bis du einen Verbündeten ablegst → bringe den Verbündeten unter deiner Kontrolle ins Spiel.",
 		"traits": "Zauber."
+	},
+	{
+		"code": "21056",
+		"duplicate_of": "01071",
+		"pack_code": "mts",
+		"position": 56,
+		"quantity": 1
+	},
+	{
+		"code": "21057",
+		"duplicate_of": "01074",
+		"pack_code": "mts",
+		"position": 57,
+		"quantity": 1
 	},
 	{
 		"code": "21058",
 		"name": "Innovation",
-		"text": "Max. 1 pro Deck.\n<b>Held Reaktion</b>: Nachdem du diese Karte ausgegeben hast, heile 1 Schaden von einem Verbündeten unter deiner Kontrolle."
+		"text": "Max. 1 pro Deck.\n<b>Held — Reaktion</b>: Nachdem du diese Karte ausgegeben hast, heile 1 Schaden von einem Verbündeten unter deiner Kontrolle."
 	},
 	{
 		"code": "21059",
@@ -292,109 +378,161 @@
 	{
 		"code": "21061",
 		"name": "Schildzauber",
-		"text": "Spiele diese Karte nur, falls deine Identität das Merkmal [[Mystiker]] hat. Max. 1 pro Deck.\n<b>Hero Unterbrechung</b> (Verteidigung): Sobald du durch einen Angriff eine beliebige Menge an Schaden nehmen würdest, lege so viele Karten von deinem Deck ab → verhindere allen Schaden durch den Angriff.",
+		"text": "Spiele diese Karte nur, falls deine Identität das Merkmal [[Mystiker]] hat. Max. 1 pro Deck.\n<b>Held — Unterbrechung</b> <i>(Verteidigung)</i>: Sobald du durch einen Angriff eine beliebige Menge an Schaden nehmen würdest, lege so viele Karten von deinem Deck ab → verhindere allen Schaden durch den Angriff.",
 		"traits": "Verteidigung. Zauber."
+	},
+	{
+		"code": "21062",
+		"duplicate_of": "01077",
+		"pack_code": "mts",
+		"position": 62,
+		"quantity": 1
+	},
+	{
+		"code": "21063",
+		"duplicate_of": "01081",
+		"pack_code": "mts",
+		"position": 63,
+		"quantity": 1
 	},
 	{
 		"code": "21064",
 		"name": "Erhaltung",
-		"text": "Max. 1 pro Deck.\n<b>Held Reaktion</b>: Sobald du diese Karte ausgegeben hast, heile 1 Schaden von deinem Helden."
+		"text": "Max. 1 pro Deck.\n<b>Held — Reaktion</b>: Nachdem du diese Karte ausgegeben hast, heile 1 Schaden von deinem Helden."
 	},
 	{
 		"code": "21065",
-		"flavor": "\"lch habe Bedenken, was diese Realität angeht.\"",
+		"flavor": "\"Ich habe Bedenken, was diese Realität angeht.\"",
 		"name": "Martinex",
 		"subname": "T'Naga",
 		"text": "Senke die Kosten, um Martinex zu spielen, um 1, falls deine Identität das Merkmal [[Guardian]] hat.",
 		"traits": "Guardian."
 	},
 	{
+		"back_link": "21180b",
 		"code": "21180a",
-		"name": "Secure the Landing Pad"
+		"flavor": "Cosmo und das Knowhere Corps tun ihr Bestes, um zu verhindern, dass weitere Kräfte der Black Order auf der Station landen, aber sie brauchen dringend Hilfe!",
+		"name": "Sichert den Landeplatz",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Drehe diese Karte um."
 	},
 	{
 		"code": "21180b",
 		"name": "Cosmo",
+		"text": "Der Startspieler erhält die Kontrolle über Cosmo.\nCosmo zählt nicht gegen das Verbündetenlimit.\n<b>Erzwungene Unterbrechung</b>: Sobald Cosmo das Spiel verlässt, entferne ihn ganz aus dem Spiel.",
 		"traits": "Guardian."
 	},
 	{
 		"code": "21181",
-		"name": "Security Breach"
+		"name": "Sicherheitslücke",
+		"text": "Hindernis 2[per_hero]. Sieg 2.\n<b>Sobald aufgedeckt</b>: Jeder Spieler platziert hier verdeckt eine zufällige Karte von seiner Hand.\n<b>Sobald besiegt</b>: Schicke jede hier liegende verdeckte Karte auf die Hand ihres Besitzers zurück."
 	},
 	{
+		"back_link": "21182b",
 		"code": "21182a",
-		"name": "Save the Shawarma Place"
+		"flavor": "Soldaten der Black Order durchstreifen rund um den Avengers Tower die Stadt und bedrohen das Lieblingsrestaurant der Helden.",
+		"name": "Rettet den Shawarma-Imbiss",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Jeder Spieler mischt 1 Exemplar von Shawarma in sein Deck. Drehe diese Karte um."
 	},
 	{
 		"code": "21182b",
+		"flavor": "\"Alles stirbt.\"",
 		"name": "Black Swan",
+		"text": "Zähigkeit. Sieg 2.\nBlack Swan verwickelt den Startspieler in einen Kampf.\n<b>Erzwungene Reaktion</b>: Nachdem Black Swan dich in einen Kampf verwickelt hat, lege 1 Karte von deiner Hand ab.",
 		"traits": "Black Order. Elite."
 	},
 	{
 		"code": "21183",
-		"name": "Shawarma"
+		"flavor": "\"Hat jemand von euch schon mal Shawarma probiert?\"\n— Tony Stark",
+		"name": "Shawarma",
+		"text": "Max. 1 pro Deck."
 	},
 	{
+		"back_link": "21184b",
 		"code": "21184a",
-		"name": "Hack Sanctuary's Computer"
+		"flavor": "Um Thanos besiegen zu können, müsst ihr die vielen Verteidigungsanlagen seines Schiffs deaktivieren.",
+		"name": "Hackt den Sanctuary-Computer",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Jeder Spieler durchsucht sein Deck und seinen Ablagestapel nach 1 Karte, nimmt sie auf seine Hand und mischt sein Deck. Drehe diese Karte um."
 	},
 	{
 		"code": "21184b",
-		"name": "Defensive Protocols"
+		"flavor": "Ihr habt aus Versehen das Sicherheitsprogramm der Sanctuary ausgelöst!",
+		"name": "Verteidigungsprotokolle",
+		"text": "Hindernis 2[per_hero]. Sieg 2.\n<b>Erzwungene Unterbrechung</b>: Sobald die Spielerphase endet, platziere hier 1 Crashmarker. Falls hier 2 Crashmarker liegen, nimmt jeder Spieler 1 Exemplar der Verpflichtungskarte Systemschock auf seine Hand. Entferne diese Karte aus dem Spiel."
 	},
 	{
 		"code": "21185",
-		"name": "System Shock"
+		"name": "Systemschock",
+		"text": "Du kannst nicht wählen, diese Karte von deiner Hand abzulegen.\nSolange diese Karte auf deiner Hand ist, erhält sie: \"<b>Alter Ego — Aktion</b>: Gib eine [mental]-Ressource aus → entferne diese Karte aus dem Spiel.\""
 	},
 	{
+		"back_link": "21186b",
 		"code": "21186a",
-		"name": "Find the Norn Stones"
+		"name": "Findet die Nornsteine",
+		"text": "Von diesem Plan kann keine Bedrohung entfernt werden, außer Hela hat das Merkmal [[VERWUNDET]].\n<b>Sobald besiegt</b>: Jeder Spieler bringt ein Exemplar des Upgrades Nornstein mit der Spielaufbau-Seite nach oben unter seiner Kontrolle ins Spiel. Drehe diese Karte um."
 	},
 	{
 		"code": "21186b",
-		"name": "Retrieve Odin's Armor"
+		"flavor": "Ihr habt Odin gerettet, aber Hela verwahrt seine Rüstung noch immer in einem sicheren Versteck.",
+		"name": "Findet Odins Rüstung",
+		"text": "Hindernis 2[per_hero]. Sieg 1.\nVon diesem Plan kann keine Bedrohung entfernt werden, außer der Startspieler kontrolliert Odin.\n<b>Sobald besiegt</b>: Heile allen Schaden von Odin und drehe ihn auf seine [[König]]-Seite um."
 	},
 	{
+		"back_link": "21187b",
 		"code": "21187a",
-		"name": "Norn Stone",
-		"traits": "Asgard. Artifact."
+		"name": "Nornstein",
+		"text": "Dauerhaft. Spielaufbau.\nDein Held bekommt +1 WID, +1 ANG und +1 VER.\n<b>Held — Aktion</b>: Mache deinen Helden spielbereit. Drehe diese Karte um.",
+		"traits": "Artefakt. Asgard."
 	},
 	{
 		"code": "21187b",
-		"name": "Norn Stone",
-		"traits": "Asgard. Artifact."
+		"name": "Nornstein",
+		"text": "Dauerhaft.\nDein Held bekommt +1 WID, +1 ANG und +1 VER.\n<b>Alter Ego — Aktion</b>: Erschöpfe Nornstein, um 1 Schaden von deiner Identität zu heilen.",
+		"traits": "Artefakt. Asgard."
 	},
 	{
 		"code": "21188",
-		"name": "Summoned Back"
+		"name": "Zurückgeholt",
+		"text": "Nachrüsten. Wagnis.\n<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck, den Ablagestapel und die beiseitegelegten Karten nach deinem Erzfeind-Schergen und bringe ihn mit dir im Kampf ins Spiel. Mische das Begegnungsdeck."
 	},
 	{
+		"back_link": "21189b",
 		"code": "21189a",
-		"name": "Open the Dungeons"
+		"flavor": "Sif und die Tapferen Drei werden vom Usurpator Loki gefangen gehalten. Sie wären wertvolle Verbündete, wenn ihr sie retten könnt!",
+		"name": "Öffnet den Kerker",
+		"text": "<b>Sobald besiegt</b>: Jeder Spieler wählt 1 [[GEFANGENER]]-Verbündeten aus dem Kampagnenset und bringt ihn unter seiner Kontrolle ins Spiel. Drehe diese Karte um."
 	},
 	{
 		"code": "21189b",
 		"name": "Jormungand",
-		"traits": "Dragon."
+		"text": "Hänge diese Karte an Loki an.\nLoki bekommt +4[per_hero] Lebenspunkte.\n<b>Erzwungene Unterbrechung</b>: Sobald Loki besiegt wird, entferne diese Karte aus dem Spiel.",
+		"traits": "Drache."
 	},
 	{
 		"code": "21190",
+		"flavor": "\"Musste sich eine Maid jemals zuvor einer solchen Aufgabe stellen?\"",
 		"name": "Lady Sif",
-		"traits": "Asgard. Captive."
+		"text": "<b>Aktion</b>: Gib eine [physical]-Ressource aus → mache Lady Sif spielbereit.",
+		"traits": "Asgard. Gefangener."
 	},
 	{
 		"code": "21191",
+		"flavor": "\"Obwohl mir das Leben gar kostbar ist, werde ich Loki für seine Taten zur Verantwortung ziehen.\"",
 		"name": "Fandral",
-		"traits": "Asgard. Captive."
+		"text": "[star] Sobald Fandral seine Basiskraft WID verwendet, ignoriere alle Krisensymbole ([crisis]) im Spiel.",
+		"traits": "Asgard. Gefangener."
 	},
 	{
 		"code": "21192",
+		"flavor": "\"Dieses Mal hat Loki den Bogen überspannt. Ich werde ihn aufhalten!\"",
 		"name": "Hogun",
-		"traits": "Asgard. Captive."
+		"text": "[star] Hoguns Angriffe erhalten Durchdringend.",
+		"traits": "Asgard. Gefangener."
 	},
 	{
 		"code": "21193",
+		"flavor": "\"Der mächtige Volstagg wird dieses Unrecht sühnen!\"",
 		"name": "Volstagg",
-		"traits": "Asgard. Captive."
+		"text": "Vergeltung 1. Zähigkeit.",
+		"traits": "Asgard. Gefangener."
 	}
 ]

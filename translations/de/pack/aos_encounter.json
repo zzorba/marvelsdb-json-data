@@ -1,56 +1,958 @@
 [
-    {
-        "code": "50029",
-        "name": "Pressekonferenz",
-        "text": "<b><i>Gib dies dem Spieler von Maria Hill.</i></b>\n<b>Erzwungene Reaktion</b>: : Nachdem die Spielerphase beendet ist, entferne 1 Universalmarker von jedem Vorteil unter deiner Kontrolle.\n<b>Alter Ego-Aktion</b>:Erschöpfe deine Identität \u2192 lege diese Karte ab."
-    },
-    {
-        "code": "50030",
-        "name": "Controller",
-        "text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Controller gegen dich aktiviert worden ist, entferne 1 Universalmarker von einem Vorteil. Falls Kontrollierte Unschuldige im Spiel ist, bringe die oberste Karte deines Decks verdeckt als [[Kontrolliert]]-Schergen mit dir im Kampf ins Spiel.",
-        "traits": "Elite. Psionisch."
-    },
-    {
-        "code": "50031",
-        "name": "Armee der Kontrollierten",
-        "text": "<b>Sobald aufgedeckt</b>: Finde die Umgebung Kontrollierte Unschuldige und bringe sie ins Spiel.\n<b>Sobald besiegt</b>: Lege jeden [[Kontrolliert]]-Schergen ab. Platziere für jeden auf diese Weise abgelegten Schergen 1 Universalmarker auf einem Vorteil."
-    },
-    {
-        "code": "50032",
-        "name": "Kontrollierte Unschuldige",
-        "text": "Jeder verdeckte [[Kontrolliert]]-Scherge, der mit einem Spieler im Kampf ist, hat einen PLA-Basiswert von 1, einen ANG-Basiswert von 1 und 1 Basis-Lebenspunkt.\n<b>Erzwungene Reaktion</b>: Nachdem ein [[Kontrolliert]]-Scherge besiegt worden ist, platziere die Karte auf den Ablagestapel ihres Besitzers und platziere 1 Bedrohung auf dem Hauptplan."
-    },
-    {
-        "code": "50033",
-        "name": "Diabolische Scheiben",
-        "text": "Nachrüsten.\n<b>Sobald aufgedeckt</b>: Entferne 1 Universalmarker von einem Vorteil. Falls Kontrollierte Unschuldige im Spiel ist, bringe die oberste Karte deines Decks verdeckt als [[Kontrolliert]]-Schergen mit dir im Kampf ins Spiel."
-    },
-    {
-        "code": "50059",
-        "name": "Entdeckt",
-        "text": "<b><i>Gib dies dem Spieler von Nick Fury.</i></b>\n<b>Sobald aufgedeckt</b>: Wechsle in deine Kampfmodus-Anzuggestalt. Falls keine Bedrohung auf deinem Anzuggestalt-Upgrade liegt, erhält diese Karte Nachrüsten. Ansonsten wähle eines: Nimm entweder 1 Schaden für jede Bedrohung auf deinem Anzuggestalt-Upgrade oder entferne alle Bedrohung von deinem Anzuggestalt-Upgrade. Lege diese Karte in beiden Fällen ab."
-    },
-    {
-        "code": "50060",
-        "name": "Orion",
-        "text": "Zähigkeit.\nOrion kann beliebig viele Zäh-Statuskarten haben.\n<b>Erzwungene Reaktion</b>: Nachdem Orion eine beliebige Menge an Schaden genommen hat, gib ihm eine Zäh-Statuskarte.\n<i>(Nick Furys Erzfeind-Scherge.)</i>",
-        "traits": "Leviathan."
-    },
-    {
-        "code": "50061",
-        "name": "Die Infinity-Formel beschaffen",
-        "text": "<b>Erzwungene Reaktion</b>: Nachdem Nick Fury eine beliebige Menge an Schaden genommen hat, gib Orion eine Zäh-Statuskarte. Falls Orion nicht im Spiel ist, finde ihn und bringe ihn mit dem Spieler von Nick Fury im Kampf ins Spiel."
-    },
-    {
-        "code": "50062",
-        "flavor": "Leviathan, früher eine geheime Abteilung des KGB, hat sich abgespalten und strebt nun die Weltherrschaft an.",
-        "name": "Leviathan-Soldat",
-        "text": "Zähigkeit.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Leviathan-Soldat den Plan vorangetrieben hat, füge der Identität des Spielers im Kampf mit ihm 1 Schaden zu.",
-        "traits": "Leviathan."
-    },
-    {
-        "code": "50063",
-        "name": "Kälteschlaf",
-        "text": "<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck und den Ablagestapel nach einem [[Leviathan]] -Schergen und bringe ihn mit dir im Kampf ins Spiel. <i>(Mische.)</i> Ansonsten nimm 2 Schaden.\n<hr />\n[star] <b>Boost</b>:Nimm 1 Schaden."
-    }
+	{
+		"code": "50029",
+		"name": "Pressekonferenz",
+		"text": "<b><i>Gib dies dem Spieler von Maria Hill.</i></b>\n<b>Erzwungene Reaktion</b>: Nachdem die Spielerphase beendet ist, entferne 1 Universalmarker von jedem Vorteil unter deiner Kontrolle.\n<b>Alter Ego — Aktion</b>: Erschöpfe deine Identität → lege diese Karte ab."
+	},
+	{
+		"code": "50030",
+		"name": "Controller",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Controller gegen dich aktiviert worden ist, entferne 1 Universalmarker von einem Vorteil. Falls Kontrollierte Unschuldige im Spiel ist, bringe die oberste Karte deines Decks verdeckt als [[Kontrolliert]]-Schergen mit dir im Kampf ins Spiel.\n<i>(Maria Hills Erzfeind-Scherge.)</i>",
+		"traits": "Elite. Psionisch."
+	},
+	{
+		"code": "50031",
+		"name": "Armee der Kontrollierten",
+		"text": "<b>Sobald aufgedeckt</b>: Finde die Umgebung Kontrollierte Unschuldige und bringe sie ins Spiel.\n<b>Sobald besiegt</b>: Lege jeden [[Kontrolliert]]-Schergen ab. Platziere für jeden auf diese Weise abgelegten Schergen 1 Universalmarker auf einem Vorteil."
+	},
+	{
+		"code": "50032",
+		"name": "Kontrollierte Unschuldige",
+		"text": "Jeder verdeckte [[Kontrolliert]]-Scherge, der mit einem Spieler im Kampf ist, hat einen PLA-Basiswert von 1, einen ANG-Basiswert von 1 und 1 Basis-Lebenspunkt.\n<b>Erzwungene Reaktion</b>: Nachdem ein [[Kontrolliert]]-Scherge besiegt worden ist, platziere die Karte auf dem Ablagestapel ihres Besitzers und platziere 1 Bedrohung auf dem Hauptplan."
+	},
+	{
+		"code": "50033",
+		"name": "Diabolische Scheiben",
+		"text": "Nachrüsten.\n<b>Sobald aufgedeckt</b>: Entferne 1 Universalmarker von einem Vorteil. Falls Kontrollierte Unschuldige im Spiel ist, bringe die oberste Karte deines Decks verdeckt als [[Kontrolliert]]-Schergen mit dir im Kampf ins Spiel."
+	},
+	{
+		"code": "50059",
+		"name": "Entdeckt",
+		"text": "<b><i>Gib dies dem Spieler von Nick Fury.</i></b>\n<b>Sobald aufgedeckt</b>: Wechsle in deine Kampfmodus-Anzuggestalt. Falls keine Bedrohung auf deinem Anzuggestalt-Upgrade liegt, erhält diese Karte Nachrüsten. Ansonsten wähle eines: Nimm entweder 1 Schaden für jede Bedrohung auf deinem Anzuggestalt-Upgrade oder entferne alle Bedrohung von deinem Anzuggestalt-Upgrade. Lege diese Karte in beiden Fällen ab."
+	},
+	{
+		"code": "50060",
+		"name": "Orion",
+		"text": "Zähigkeit.\nOrion kann beliebig viele Zäh-Statuskarten haben.\n<b>Erzwungene Reaktion</b>: Nachdem Orion eine beliebige Menge an Schaden genommen hat, gib ihm eine Zäh-Statuskarte.\n<i>(Nick Furys Erzfeind-Scherge.)</i>",
+		"traits": "Leviathan."
+	},
+	{
+		"code": "50061",
+		"name": "Die Infinity-Formel beschaffen",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem Nick Fury eine beliebige Menge an Schaden genommen hat, gib Orion eine Zäh-Statuskarte. Falls Orion nicht im Spiel ist, finde ihn und bringe ihn mit dem Spieler von Nick Fury im Kampf ins Spiel."
+	},
+	{
+		"code": "50062",
+		"flavor": "Leviathan, früher eine geheime Abteilung des KGB, hat sich abgespalten und strebt nun die Weltherrschaft an.",
+		"name": "Leviathan-Soldat",
+		"text": "Zähigkeit.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Leviathan-Soldat den Plan vorangetrieben hat, füge der Identität des Spielers im Kampf mit ihm 1 Schaden zu.",
+		"traits": "Leviathan."
+	},
+	{
+		"code": "50063",
+		"name": "Kälteschlaf",
+		"text": "<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck und den Ablagestapel nach einem [[Leviathan]]-Schergen und bringe ihn mit dir im Kampf ins Spiel. <i>(Mische.)</i> Ansonsten nimm 2 Schaden.\n<hr />\n[star] <b>Boost</b>: Nimm 1 Schaden."
+	},
+	{
+		"code": "50064",
+		"name": "Black Widow",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald ein Charakter unter deiner Kontrolle Black Widow angreift, entferne 1 Bedrohung vom Hauptplan <i>(ignoriere dabei alle Krisensymbole im Spiel)</i> → lege die oberste Karte des Begegnungsdecks ab und handle jede \"<b>Vorbereitung</b>\"-Fähigkeit auf der Karte ab.",
+		"traits": "Spion."
+	},
+	{
+		"code": "50065",
+		"name": "Black Widow",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere 2[per_hero] Bedrohung auf dem Hauptplan.\n<b>Erzwungene Unterbrechung</b>: Sobald ein Charakter unter deiner Kontrolle Black Widow angreift, entferne 1 Bedrohung vom Hauptplan → lege die oberste Karte des Begegnungsdecks ab und handle jede \"<b>Vorbereitung</b>\"-Fähigkeit auf der Karte ab.",
+		"traits": "Spion."
+	},
+	{
+		"code": "50066",
+		"name": "Black Widow",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere 3[per_hero] Bedrohung auf dem Hauptplan.\n<b>Erzwungene Unterbrechung</b>: Sobald ein Charakter unter deiner Kontrolle Black Widow angreift, entferne 1 Bedrohung vom Hauptplan → lege die oberste Karte des Begegnungsdecks ab und handle jede \"<b>Vorbereitung</b>\"-Fähigkeit auf der Karte ab.",
+		"traits": "Spion."
+	},
+	{
+		"back_link": "50067b",
+		"code": "50067a",
+		"name": "Im Netz der Witwe",
+		"text": "<b>Inhalt</b>: Black Widow (I) und (II) <i>(stattdessen Black Widow (II) und (III) im Expertenmodus)</i>. \"Black Widow\"- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(A.I.M.-Entführung und A.I.M.-Wissenschaft)</i>.\n<b>Spielaufbau</b>: Jeder Spieler durchsucht das Begegnungsdeck nach einem Schergen und bringt ihn mit sich im Kampf ins Spiel. <i>(Mische.)</i>"
+	},
+	{
+		"code": "50067b",
+		"flavor": "Ihr verfolgt die Spur der vermissten S.H.I.E.L.D.-Spezialistin zu einem stillgelegten U-Bahn-Tunnel und entdeckt die Operationsbasis ihrer Entführer.",
+		"name": "Im Netz der Witwe",
+		"text": "X ist die Nummer von Black Widows Schurkenabschnitt.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"code": "50068",
+		"name": "Black Widows Armreif",
+		"text": "Hänge diese Karte an Black Widow an.\nBlack Widow erhält Vergeltung 1.\n<b>Held — Reaktion</b>: Nachdem ein Charakter unter deiner Kontrolle Black Widow angegriffen hat und falls keine <b>\"Vorbereitung\"</b>-Fähigkeit abgehandelt wurde, lege diese Karte ab <i>(nach der Abhandlung des Schlüsselworts Vergeltung)</i>.\n<hr />\n<b>Vorbereitung</b>: Hänge diese Karte an Black Widow an.",
+		"traits": "Tech. Waffe."
+	},
+	{
+		"code": "50069",
+		"name": "Greifhaken",
+		"text": "Hänge diese Karte an Black Widow an.\n<b>Erzwungene Unterbrechung</b>: Sobald ein Spieler eine Ereigniskarte spielt, hebe die Effekte der Ereigniskarte auf und lege sie ab. Dann lege diese Karte ab.\n<hr />\n<b>Vorbereitung</b>: Lege 1 Ereigniskarte von deiner Hand ab.",
+		"traits": "Gegenstand."
+	},
+	{
+		"code": "50070",
+		"name": "Nachtsichtbrille",
+		"text": "Hänge diese Karte an Black Widow an.\nJede Begegnungskarte ohne aufgedruckte \"<b>Vorbereitung</b>\"-Fähigkeit erhält \"<b>Vorbereitung</b>: Verhindere allen Schaden durch diesen Angriff. Lege dann Nachtsichtbrille ab.\"\n<hr />\n<b>Vorbereitung</b>: Hänge diese Karte an Black Widow an.",
+		"traits": "Gegenstand."
+	},
+	{
+		"code": "50071",
+		"name": "Betäubungsnetz",
+		"text": "Hänge diese Karte an deine Identität an.\nDer Charakter mit diesem Anhang kann nicht angreifen.\n<b>Held — Aktion</b>: Erschöpfe einen Charakter unter deiner Kontrolle → lege diese Karte ab. Jeder Spieler darf diese Fähigkeit auslösen.\n<hr />\n<b>Vorbereitung</b>: Hänge diese Karte nach diesem Angriff an den angreifenden Charakter an.",
+		"traits": "Gegenstand."
+	},
+	{
+		"code": "50072",
+		"name": "A.I.M.-Kommandosoldat",
+		"text": "Erstschlag.\n<hr />\n<b>Vorbereitung</b>: Bringe diesen Schergen nach diesem Angriff mit dir im Kampf ins Spiel.",
+		"traits": "A.I.M."
+	},
+	{
+		"code": "50073",
+		"name": "A.I.M.-Infanterist",
+		"text": "Wache.\n<hr />\n<b>Vorbereitung</b>: Bringe diesen Schergen mit dir im Kampf ins Spiel. Handle dann diesen Angriff stattdessen gegen A.I.M.-Infanterist ab.",
+		"traits": "A.I.M."
+	},
+	{
+		"code": "50074",
+		"name": "Automatisches Verteidigungssystem",
+		"text": "Hindernis 1[per_hero].\nJede Begegnungskarte ohne aufgedruckte \"<b>Vorbereitung</b>\"-Fähigkeit erhält \"<b>Vorbereitung</b>: Füge dem angreifenden Charakter 1 Schaden zu.\""
+	},
+	{
+		"code": "50075",
+		"name": "Beweise vernichten",
+		"text": "Hindernis 2[per_hero].\nJede andere Begegnungskarte erhält Anstacheln 1. <i>(Sobald aufgedeckt, platziere 1 Bedrohung auf dem Hauptplan.)</i>"
+	},
+	{
+		"code": "50076",
+		"name": "Angriffsakrobatik",
+		"text": "<b>Sobald aufgedeckt</b>: Falls du in deiner Alter-Ego-Gestalt bist, wechsle in deine Heldengestalt. Black Widow greift dich an. Gib ihr für diesen Angriff 1 zusätzliche Boost-Karte.\n<hr />\n<b>Vorbereitung</b>: Verhindere allen Schaden durch diesen Angriff. Füge dem angreifenden Charakter im Expertenmodus so viel Schaden zu."
+	},
+	{
+		"code": "50077",
+		"name": "Verdeckter Einsatz",
+		"text": "<b>Sobald aufgedeckt</b>: Du wirst verwirrt. Black Widow treibt den Plan voran.\n<hr />\n<b>Vorbereitung</b>: Platziere 1 Bedrohung auf jedem Plan."
+	},
+	{
+		"code": "50078",
+		"name": "Todestanz",
+		"text": "<b>Sobald aufgedeckt</b>: Füge einem Charakter unter deiner Kontrolle 1 Schaden zu. Füge einem zweiten Charakter unter deiner Kontrolle 2 Schaden zu. Füge einem dritten Charakter unter deiner Kontrolle 3 Schaden zu.\n<hr />\n<b>Vorbereitung</b>: Füge jedem Charakter unter deiner Kontrolle 1 Schaden zu."
+	},
+	{
+		"code": "50079",
+		"name": "Witwenbiss",
+		"text": "<b>Sobald aufgedeckt</b>: Du wirst betäubt. Nimm 1 Schaden (2 Schaden stattdessen, falls du bereits betäubt bist).\n<hr />\n<b>Vorbereitung</b>: Betäube den angreifenden Charakter nach diesem Angriff."
+	},
+	{
+		"code": "50080",
+		"name": "A.I.M.-Entführer",
+		"text": "<b>Sobald aufgedeckt</b>: Schiebe den Verbündeten unter deiner Kontrolle mit den meisten verbleibenden Lebenspunkten unter den Nebenplan Superhumans entführen. Platziere ansonsten 2 Bedrohung auf Superhumans entführen. Falls der Nebenplan Superhumans entführen nicht im Spiel ist, finde ihn und bringe ihn ins Spiel.",
+		"traits": "A.I.M."
+	},
+	{
+		"code": "50081",
+		"name": "Superhumans entführen",
+		"text": "Nachrüsten.\n<b>Erzwungene Unterbrechung</b>: Sobald ein Verbündeter das Spiel verlässt, schiebe ihn unter diese Karte und platziere hier Bedrohung in Höhe seiner Kosten. Dann platziere hier 1 Beschleunigungsmarker.\n<b>Sobald besiegt</b>: Bringe jeden Verbündeten, der unter diese Karte geschoben ist, unter der Kontrolle seines Besitzers ins Spiel."
+	},
+	{
+		"code": "50082",
+		"name": "Erwischt!",
+		"text": "<b>Sobald aufgedeckt</b>: Falls der Nebenplan Superhumans entführen nicht im Spiel ist, finde ihn und bringe ihn ins Spiel. Lege Karten von deinem Deck ab, bis ein Verbündeter abgelegt wird, und schiebe ihn unter Superhumans entführen. Platziere Bedrohung in Höhe seiner Kosten und 1 Beschleunigungsmarker auf Superhumans entführen."
+	},
+	{
+		"code": "50083",
+		"name": "A.I.M.-Wissenschaftler",
+		"text": "Nachrüsten. Anfällig. <i>(Lege diesen Charakter ab, falls er betäubt oder verwirrt wird.)</i>\nSolange der Spieler im Kampf mit diesem Schergen mit einem weiteren Schergen im Kampf ist, kann A.I.M.-Wissenschaftler nicht angegriffen werden.",
+		"traits": "A.I.M."
+	},
+	{
+		"code": "50084",
+		"name": "A.I.M.-Soldat",
+		"text": "Patrouille.\n<b>Sobald aufgedeckt</b>: Finde A.I.M.-Wissenschaftler und bringe ihn mit dir im Kampf ins Spiel. <i>(Falls er bereits im Spiel ist, verwickelt er dich in einen Kampf.)</i> Falls A.I.M.-Wissenschaftler auf diese Weise nicht ins Spiel gekommen ist, platziere 1 Bedrohung auf dem Hauptplan.",
+		"traits": "A.I.M."
+	},
+	{
+		"code": "50085",
+		"flavor": "Die Mitglieder von Advanced Idea Mechanics, abfällig auch als \"Bienenzüchter\" bezeichnet, sind brillant, aber auch rücksichtslos und streben die Weltherrschaft durch technologische Macht an.",
+		"name": "Verrückte Wissenschaft",
+		"text": "Hindernis 2[per_hero].\nJeder [[A.I.M.]]-Scherge erhält 1 Beschleunigungssymbol ([acceleration])."
+	},
+	{
+		"back_link": "50086b",
+		"code": "50086a",
+		"name": "Batroc",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Batroc angegriffen hat, platziere 1 Bedrohung auf Alarmstufe.\n<b>Erzwungene Unterbrechung</b>: Sobald Batroc besiegt werden würde, setze stattdessen seine Lebenspunkte auf 8 zurück. Entferne dann 6 Bedrohung vom Hauptplan.",
+		"traits": "Batroc's Brigade. Söldner."
+	},
+	{
+		"code": "50086b",
+		"name": "Batroc",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Batroc angegriffen hat, platziere 1 Bedrohung auf Alarmstufe.\n<b>Erzwungene Unterbrechung</b>: Sobald Batroc besiegt werden würde, setze stattdessen seine Lebenspunkte auf 12 zurück. Entferne dann 6 Bedrohung vom Hauptplan.",
+		"traits": "Batroc's Brigade. Söldner."
+	},
+	{
+		"back_link": "50087b",
+		"code": "50087a",
+		"name": "Botschaft von A.I.M. Island infiltrieren",
+		"text": "<b>Inhalt</b>: Batroc (A) <i>(stattdessen Batroc (B) im Expertenmodus.)</i> Batroc- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(A.I.M.-Wissenschaft und Batroc's Brigade)</i>.\n<b>Spielaufbau</b>: Lege jeden \"Befreiter Gefangener\"-Verbündeten beiseite. Bringe die Umgebung Alarmstufe mit der [[NIEDRIG]]-Seite nach oben ins Spiel. Platziere im Expertenmodus 2[per_hero] Bedrohung auf Alarmstufe."
+	},
+	{
+		"code": "50087b",
+		"flavor": "Auf der Suche nach der entführten S.H.I.E.L.D.-Spezialistin Sarah Garza schleicht ihr euch in die Botschaft von A.I.M. Island ein. Dort steht ihr dem Söldner Batroc gegenüber, auch bekannt als Leaper.",
+		"name": "Botschaft von A.I.M. Island infiltrieren",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald die letzte Bedrohung von diesem Plan entfernt wird, rücke zu Abschnitt 2A vor. <i>(Ihr müsst vorrücken, um gewinnen zu können.)</i>\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "50088b",
+		"code": "50088a",
+		"flavor": "Nachdem ihr in die Botschaft eingedrungen seid, müsst ihr Garza ausfindig machen. Im Keller der Botschaft entdeckt ihr mehrere Gefängniszellen. Hoffentlich befindet sich in einer davon die entführte Spezialistin.",
+		"name": "Vermisste Person lokalisieren"
+	},
+	{
+		"code": "50088b",
+		"name": "Vermisste Person lokalisieren",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald die letzte Bedrohung von diesem Plan entfernt wird, bringe 1 beiseitegelegten \"Befreiter Gefangener\"-Verbündeten unter der Kontrolle eines beliebigen Spielers erschöpft ins Spiel. Die Spieler dürfen zu Abschnitt 3A vorrücken. Falls sie nicht vorrücken, platziere hier 3[per_hero] Bedrohung. <i>(Ihr müsst vorrücken, um gewinnen zu können. Dabei muss mind. 1 Befreiter Gefangener überleben.)</i>\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "50089b",
+		"code": "50089a",
+		"flavor": "Ihr habt zwar Garza nicht gefunden, aber dafür mehrere andere gefangene Zivilisten. Ihr müsst sie sicher nach draußen bringen.",
+		"name": "Gefangene extrahieren",
+		"text": "<b>Sobald aufgedeckt</b>: Falls Alarmstufe auf ihrer [[Hoch]]-Seite liegt, teile jedem Spieler 1 verdeckte Begegnungskarte zu. Entferne ansonsten alle Bedrohung von Alarmstufe und drehe sie auf die [[Hoch]]-Seite um. Platziere im Expertenmodus in beiden Fällen 2[per_hero] Bedrohung auf Alarmstufe."
+	},
+	{
+		"code": "50089b",
+		"name": "Gefangene extrahieren",
+		"text": "Im Expertenmodus erhält jeder Scherge Erstschlag.\n<b>Erzwungene Unterbrechung</b>: Sobald ein Gegner angreift, greift er stattdessen einen \"Befreiter Gefangener\"-Verbündeten an.\n<b>Falls hier keine Bedrohung liegt, gewinnen die Spieler das Spiel.</b>\n<b>Falls dieser Abschnitt vollendet ist oder kein Befreiter Gefangener mehr im Spiel ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "50090b",
+		"code": "50090a",
+		"name": "Alarmstufe",
+		"text": "Falls hier mindestens 4[per_hero] Bedrohung liegt, entferne alle Bedrohung von dieser Karte und drehe sie um.\n<b>Erzwungene Reaktion</b>: Nachdem ein Charakter besiegt worden ist (außer durch Folgeschaden), platziere hier 1 Bedrohung.\n<b>Held — Aktion</b>: Gib 1 beliebige Ressource aus → entferne 1 Bedrohung von dieser Karte.",
+		"traits": "Niedrig."
+	},
+	{
+		"code": "50090b",
+		"name": "Alarmstufe",
+		"text": "Batroc bekommt +1 PLA und +1 ANG.\n<b>Falls hier mindestens 4[per_hero] Bedrohung liegt, verlieren die Spieler das Spiel.</b>\n<b>Erzwungene Reaktion</b>: Nachdem ein Charakter besiegt worden ist (außer durch Folgeschaden), platziere hier 1 Bedrohung.\n<b>Held — Aktion</b>: Gib 1 beliebige Ressource aus → entferne 1 Bedrohung von dieser Karte.",
+		"traits": "Hoch."
+	},
+	{
+		"code": "50091",
+		"name": "Befreiter Gefangener",
+		"text": "Sieg —1.\nZählt nicht gegen dein Verbündetenlimit. Dieser Verbündete kann nicht durch Kartenfähigkeiten aus dem Spiel entfernt werden.\n<b>Held — Aktion</b>: Erschöpfe Befreiter Gefangener → entferne 1[per_hero] Bedrohung vom Hauptplan.",
+		"traits": "Zivilist."
+	},
+	{
+		"code": "50092",
+		"name": "Gesteigerte Reflexe",
+		"text": "Hänge diese Karte an Batroc an.\nAnwendungen (4 Sprungmarker).\n<b>Erzwungene Unterbrechung</b>: Sobald Batroc eine beliebige Menge an Schaden nehmen würde, verhindere 2 Schaden davon und entferne 1 Sprungmarker von dieser Karte.\n<hr/>\n[star] <b>Boost</b>: Hänge diese Karte an Batroc an.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "50093",
+		"name": "Botschaftswache",
+		"text": "Wache. Anfällig. <i>(Lege diesen Charakter ab, falls er betäubt oder verwirrt wird.)</i>\nFalls Alarmstufe mit der [[HOCH]]-Seite nach oben liegt, erhält diese Karte Nachrüsten.\n<b>Sobald besiegt</b>: Platziere 1 Bedrohung auf Alarmstufe.",
+		"traits": "A.I.M."
+	},
+	{
+		"code": "50094",
+		"name": "Botschaftspatrouille",
+		"text": "Patrouille. Anfällig. <i>(Lege diesen Charakter ab, falls er betäubt oder verwirrt wird.)</i>\nFalls Alarmstufe mit der [[Hoch]]-Seite nach oben liegt, erhält diese Karte Anstacheln 1.\n<b>Sobald besiegt</b>: Platziere 1 Bedrohung auf Alarmstufe.",
+		"traits": "A.I.M."
+	},
+	{
+		"code": "50095",
+		"name": "Sicherheitsbüro übernehmen",
+		"text": "<b>Sobald aufgedeckt</b>: Falls Alarmstufe mit der [[HOCH]]-Seite nach oben liegt, platziere hier 1 Beschleunigungsmarker.\n<b>Sobald besiegt</b>: Entferne 1[per_hero] Bedrohung von Alarmstufe."
+	},
+	{
+		"code": "50096",
+		"name": "Sprungtritt",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Batroc treibt den Plan voran.\n<b>Sobald aufgedeckt (Held)</b>: Batroc greift den Verbündeten mit den meisten verbleibenden Lebenspunkten an. Dieser Angriff erhält Overkill. Falls keine Verbündeten im Spiel sind, greift Batroc dich an."
+	},
+	{
+		"code": "50097",
+		"name": "Sicherheitskameras",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Entferne 1 Bedrohung von Alarmstufe. Diese Karte erhält Nachrüsten.\n<b>Sobald aufgedeckt (Held)</b>: Wähle für jeden Charakter unter deiner Kontrolle: Erschöpfe entweder den Charakter oder platziere 1 Bedrohung auf Alarmstufe (2 Bedrohung stattdessen, falls Alarmstufe mit der [[HOCH]]-Seite nach oben liegt)."
+	},
+	{
+		"code": "50098",
+		"flavor": "Mit dem Ableben eines Machete geht der Titel an das nächste Mitglied der Familie Lopez über.",
+		"name": "Machete",
+		"text": "Nachrüsten. Anfällig.\n[star] Machetes Angriffe erhalten Durchdringend.\n<b>Sobald besiegt</b>: Mische Machete in das Begegnungsdeck.",
+		"traits": "Batroc's Brigade. Söldner."
+	},
+	{
+		"code": "50099",
+		"name": "Rapido",
+		"text": "[star] Rapidos Angriffe erhalten Fernkampf und fügen indirekten Schaden zu.\n<b>Sobald aufgedeckt</b>: Füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.\n<hr />\n[star] <b>Boost</b>: Füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.",
+		"traits": "Batroc's Brigade. Söldner."
+	},
+	{
+		"code": "50100",
+		"name": "Zaran",
+		"text": "[star] Zaran bekommt +X ANG. X sind die aufgedruckten Ressourcenkosten der unter ihn geschobenen Karte.\n<b>Sobald aufgedeckt</b>: Schiebe ein [[WAFFE]]-Upgrade unter deiner Kontrolle unter Zaran. Ansonsten schiebe die oberste Karte deines Decks unter Zaran.",
+		"traits": "Batroc's Brigade. Söldner."
+	},
+	{
+		"code": "50101",
+		"flavor": "\"Mit Geld lässt sich Loyalität nicht kaufen, aber es kann helfen.\" —Batroc",
+		"name": "Batroc's Brigade",
+		"text": "Jeder Scherge erhält Zähigkeit.\n<b>Sobald aufgedeckt</b>: Gib jedem Gegner eine Zäh-Statuskarte.\n<b>Held — Unterbrechung</b>: Sobald du einen Nicht-[[Elite]]-Schergen aufdeckst, gib 3 beliebige Ressourcen aus → hebe die Effekte des Schergen auf und lege ihn ab."
+	},
+	{
+		"code": "50102",
+		"name": "Glücksritter",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle:\n• Gib 3 beliebige Ressourcen aus.\n• Finde einen [[SÖLDNER]]-Schergen und decke ihn auf. Falls auf diese Weise kein Scherge ins Spiel gekommen ist, erhält diese Karte Nachrüsten.\n<hr />\n[star] <b>Boost</b>: Wähle: Gib entweder 1 beliebige Ressource aus oder diese Karte erhält [boost][boost][boost]."
+	},
+	{
+		"back_link": "50103b",
+		"code": "50103a",
+		"name": "M.O.D.O.K.",
+		"text": "Vergeltung 1.\n<b>Erzwungene Unterbrechung</b>: Sobald M.O.D.O.K. besiegt werden würde und falls eine Gefängniszelle im Spiel ist, entferne stattdessen 2 Schließmarker von ihr und setze M.O.D.O.K.s Lebenspunkte auf 10 zurück. Ansonsten <b>gewinnen die Spieler das Spiel</b>.",
+		"traits": "Cyborg. Fliegend. Psionisch."
+	},
+	{
+		"code": "50103b",
+		"name": "M.O.D.O.K.",
+		"text": "Vergeltung 2. Standhaft.\n<b>Erzwungene Unterbrechung</b>: Sobald M.O.D.O.K. besiegt werden würde und falls eine Gefängniszelle im Spiel ist, entferne stattdessen 2 Schließmarker von ihr und setze M.O.D.O.K.s Lebenspunkte auf 14 zurück. Ansonsten <b>gewinnen die Spieler das Spiel.</b>",
+		"traits": "Cyborg. Fliegend. Psionisch."
+	},
+	{
+		"back_link": "50104b",
+		"code": "50104a",
+		"name": "Upgrade der Adaptoiden",
+		"text": "<b>Inhalt</b>: M.O.D.O.K. (A) <i>(stattdessen M.O.D.O.K. (B) im Expertenmodus)</i>. M.O.D.O.K.- und Standard-Begegnungssets. Ein modulares Begegnungsset <i>(Oberster Wissenschaftler)</i>.\n<b>Spielaufbau</b>: Erschaffe das Gefängniszellendeck <i>(siehe S. 13 im Regelheft)</i>. Bringe 1 zufällige [[ADAPTOID]]-Umgebung ins Spiel (2 Umgebungen stattdessen im Expertenmodus) und lege die anderen beiseite. Jeder Spieler durchsucht das Begegnungsdeck nach einem Exemplar von Adaptoid und deckt es auf."
+	},
+	{
+		"code": "50104b",
+		"name": "Upgrade der Adaptoiden",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald dieser Abschnitt vollendet werden würde, bringe stattdessen 1 zufällige beiseitegelegte [[Adaptoid]]-Umgebung ins Spiel. <b>Falls es dann keine beiseitegelegten [[Adaptoid]]-Umgebungen mehr gibt, verlieren die Spieler das Spiel.</b> Entferne ansonsten alle Bedrohung von dieser Karte und mische jeden Adaptoid-Schergen im Begegnungs-Ablagestapel in das Begegnungsdeck."
+	},
+	{
+		"back_link": "50105b",
+		"code": "50105a",
+		"name": "Gefängniszelle",
+		"text": "Gefängniszelle kommt mit 2[per_hero] Schließmarkern ins Spiel.\n<b>Erzwungene Unterbrechung</b>: Sobald der letzte Schließmarker von dieser Karte entfernt wird, drehe diese Karte um und bringe Fliegender Inhuman unter der Kontrolle eines beliebigen Spielers ins Spiel.\n<b>Held — Aktion</b>: Gib [energy] [energy]-Ressourcen oder 3 beliebige Ressourcen aus → entferne 1 Schließmarker von dieser Karte."
+	},
+	{
+		"code": "50105b",
+		"name": "Fliegender Inhuman",
+		"text": "Zählt nicht gegen dein Verbündetenlimit.\n[star] <b>Reaktion</b>: Nachdem dieser Verbündete Widerstand geleistet hat, entferne 1 Bedrohung von einem anderen Plan.\n<b>Erzwungene Reaktion</b>: Nachdem diese Karte das Spiel verlassen hat, drehe sie um und platziere sie unter dem Gefängniszellendeck.",
+		"traits": "Fliegend. Gerettet. Inhuman."
+	},
+	{
+		"back_link": "50106b",
+		"code": "50106a",
+		"name": "Gefängniszelle",
+		"text": "Gefängniszelle kommt mit 2[per_hero] Schließmarkern ins Spiel.\n<b>Erzwungene Unterbrechung</b>: Sobald der letzte Schließmarker von dieser Karte entfernt wird, drehe diese Karte um und bringe Psionischer Inhuman unter der Kontrolle eines beliebigen Spielers ins Spiel.\n<b>Held — Aktion</b>: Gib [mental] [mental]-Ressourcen oder 3 beliebige Ressourcen aus → entferne 1 Schließmarker von dieser Karte."
+	},
+	{
+		"code": "50106b",
+		"name": "Psionischer Inhuman",
+		"text": "Zählt nicht gegen dein Verbündetenlimit.\n[star] <b>Reaktion</b>: Nachdem dieser Verbündete Widerstand geleistet hat, entferne 1 Schließmarker von einer Gefängniszelle.\n<b>Erzwungene Reaktion</b>: Nachdem diese Karte das Spiel verlassen hat, drehe sie um und platziere sie unter dem Gefängniszellendeck.",
+		"traits": "Gerettet. Inhuman. Psionisch."
+	},
+	{
+		"back_link": "50107b",
+		"code": "50107a",
+		"name": "Gefängniszelle",
+		"text": "Gefängniszelle kommt mit 2[per_hero] Schließmarkern ins Spiel.\n<b>Erzwungene Unterbrechung</b>: Sobald der letzte Schließmarker von dieser Karte entfernt wird, drehe diese Karte um und bringe Sarah Garza unter der Kontrolle eines beliebigen Spielers ins Spiel.\n<b>Held — Aktion</b>: Gib eine [wild]-Ressource oder 3 beliebige Ressourcen aus → entferne 1 Schließmarker von dieser Karte."
+	},
+	{
+		"code": "50107b",
+		"name": "Sarah Garza",
+		"text": "Zählt nicht gegen dein Verbündetenlimit.\n[star] Sarah Garzas Angriffe erhalten Overkill und Fernkampf.\n<b>Erzwungene Reaktion</b>: Nachdem diese Karte das Spiel verlassen hat, drehe sie um und platziere sie unter dem Gefängniszellendeck.",
+		"traits": "Gerettet. Inhuman. S.H.I.E.L.D."
+	},
+	{
+		"back_link": "50108b",
+		"code": "50108a",
+		"name": "Gefängniszelle",
+		"text": "Gefängniszelle kommt mit 2[per_hero] Schließmarkern ins Spiel.\n<b>Erzwungene Unterbrechung</b>: Sobald der letzte Schließmarker von dieser Karte entfernt wird, drehe diese Karte um und bringe Starke Inhuman unter der Kontrolle eines beliebigen Spielers ins Spiel.\n<b>Held — Aktion</b>: Gib [physical][physical]-Ressourcen oder 3 beliebige Ressourcen aus → entferne 1 Schließmarker von dieser Karte."
+	},
+	{
+		"code": "50108b",
+		"name": "Starke Inhuman",
+		"text": "Zähigkeit.\nZählt nicht gegen dein Verbündetenlimit.\n<b>Erzwungene Reaktion</b>: Nachdem diese Karte das Spiel verlassen hat, drehe sie um und platziere sie unter dem Gefängniszellendeck.",
+		"traits": "Gerettet. Inhuman."
+	},
+	{
+		"code": "50109",
+		"flavor": "\"Sie fliegen jetzt?\"\n\"Sie fliegen jetzt.\"\n— Maria Hill und Nick Fury",
+		"name": "Flug-Upgrade",
+		"text": "Jeder Adaptoid bekommt +1 PLA, erhält Anstacheln 1 und erhält das Merkmal [[FLIEGEND]].",
+		"traits": "Adaptoid."
+	},
+	{
+		"code": "50110",
+		"flavor": "\"Denken Sie an Ihr Training zur Abwehr psionischer Kräfte!\" — Maria Hill",
+		"name": "Psionik-Upgrade",
+		"text": "Jeder Adaptoid erhält Schurkisch und das Merkmal [[PSIONISCH]].",
+		"traits": "Adaptoid."
+	},
+	{
+		"code": "50111",
+		"flavor": "\"Das ist ja großartig. Diese Dinger können meine Kräfte besser kontrollieren als ich!\" —Sarah Garza",
+		"name": "Sarah-Garza-Upgrade",
+		"text": "Jeder Adaptoid erhält das Merkmal [[Elite]].\nJeder Adaptoid bekommt +1 ANG und seine Angriffe erhalten Overkill und Fernkampf.",
+		"traits": "Adaptoid."
+	},
+	{
+		"code": "50112",
+		"flavor": "\"Ich glaube nicht, dass wir sie wütend erleben wollen!\" — Quake",
+		"name": "Stärke-Upgrade",
+		"text": "Jeder Adaptoid bekommt +1 ANG, erhält Zähigkeit und erhält das Merkmal [[SCHLÄGER]].",
+		"traits": "Adaptoid."
+	},
+	{
+		"code": "50113",
+		"name": "Adaptoid",
+		"text": "[star] <i>(Überprüfe die [[ADAPTOID]]-Umgebungen auf Modifikatoren für diese Werte.)</i>\n<b>Sobald besiegt</b>: Entferne 1 Universalmarker von einer Umgebung.\n<hr />\n[star] <b>Boost</b>: Mische Adaptoid nach dieser Aktivierung in das Begegnungsdeck.",
+		"traits": "Adaptoid."
+	},
+	{
+		"code": "50114",
+		"flavor": "\"Ich werde dich zerquetschen wie einen Käfer!\" — M.O.D.O.K.",
+		"name": "Automatisierte mobile Einheit",
+		"text": "Hänge diese Karte an M.O.D.O.K. an.\nM.O.D.O.K. bekommt +5 Lebenspunkte.\n<b>Erzwungene Reaktion</b>: Nachdem M.O.D.O.K.s Lebenspunkte zurückgesetzt worden sind, lege diese Karte ab."
+	},
+	{
+		"code": "50115",
+		"flavor": "M.O.D.O.K. kanalisiert seine psionischen Kräfte mithilfe des Kristalls auf seiner riesigen Stirn.",
+		"name": "Fokuskristall",
+		"text": "Hänge diese Karte an M.O.D.O.K. an.\n<b>Erzwungene Reaktion</b>: Nachdem M.O.D.O.K.s Lebenspunkte zurückgesetzt worden sind, lege diese Karte ab."
+	},
+	{
+		"code": "50116",
+		"flavor": "Mikroskopisch kleine Maschinen halten den Doomsday Chair in Betrieb.",
+		"name": "Nanobots",
+		"text": "Hänge diese Karte an M.O.D.O.K. an.\n[star] <b>Erzwungene Reaktion</b>: Nachdem M.O.D.O.K. aktiviert worden ist, heile 1 Schaden von ihm.\n<b>Erzwungene Reaktion</b>: Nachdem M.O.D.O.K.s Lebenspunkte zurückgesetzt worden sind, lege diese Karte ab.",
+		"traits": "Tech."
+	},
+	{
+		"code": "50117",
+		"name": "Psionisches Kraftfeld",
+		"text": "Hänge diese Karte an M.O.D.O.K. an.\nDer Gegner mit diesem Anhang erhält Gestählt.\n<b>Erzwungene Unterbrechung</b>: Sobald der Gegner mit diesem Anhang eine beliebige Menge an Schaden nehmen würde, platziere den Schaden stattdessen hier. Falls hier dann mindestens 5 Schaden liegt, lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Hänge diese Karte an den aktivierenden Gegner an."
+	},
+	{
+		"code": "50118",
+		"name": "Psionische Macheten",
+		"text": "Hänge diese Karte an M.O.D.O.K. an.\n[star] M.O.D.O.K.s Angriffe erhalten Durchdringend.\n<b>Erzwungene Reaktion</b>: Nachdem M.O.D.O.K.s Lebenspunkte zurückgesetzt worden sind, lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, erhält er Durchdringend."
+	},
+	{
+		"code": "50119",
+		"name": "Nachbau",
+		"text": "Hänge diese Karte an M.O.D.O.K. an.\n[star] X sind die aufgedruckten Kosten der unter diese Karte geschobenen Karte.\n<b>Sobald aufgedeckt</b>: Schiebe ein Upgrade unter deiner Kontrolle unter diese Karte. Ansonsten schiebe die oberste Karte deines Decks unter diese Karte.\n<b>Erzwungene Reaktion</b>: Nachdem M.O.D.O.K.s Lebenspunkte zurückgesetzt worden sind, lege diese Karte ab."
+	},
+	{
+		"code": "50120",
+		"name": "A.I.M.-Gefängniswärter",
+		"text": "Wache.\n<b>Sobald aufgedeckt</b>: A.I.M.-Gefängniswärter greift den [[Gerettet]]-Verbündeten mit den wenigsten verbleibenden Lebenspunkten an. Platziere ansonsten 1 Schließmarker auf einer Gefängniszelle.",
+		"traits": "A.I.M."
+	},
+	{
+		"code": "50121",
+		"name": "Geiselnahme",
+		"text": "M.O.D.O.K. kann keinen Schaden nehmen.\n<b>Sobald aufgedeckt</b>: Hänge 1 [[GERETTET]]-Verbündeten offen an diese Karte an. Der angehängte Verbündete ist nicht unter der Kontrolle eines Spielers <i>(aber immer noch im Spiel)</i>.\n<b>Sobald besiegt</b>: Der Spieler, der den Plan besiegt hat, übernimmt die Kontrolle über den hier angehängten Verbündeten."
+	},
+	{
+		"code": "50122",
+		"name": "Psionische Verstärkung",
+		"text": "Hindernis 1[per_hero].\n<hr />\n[star] <b>Boost</b>: Gib dem aktivierenden Gegner 1 zusätzliche Boost-Karte."
+	},
+	{
+		"code": "50123",
+		"name": "\"Es lebt!\"",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Spieler durchsucht das Begegnungsdeck und den Ablagestapel nach einem [[ADAPTOID]]-Schergen und deckt ihn auf. <i>(Mische.)</i> Teile jedem Spieler, der nicht auf diese Weise mit einem Schergen in einen Kampf verwickelt wurde, 1 verdeckte Begegnungskarte zu."
+	},
+	{
+		"code": "50124",
+		"name": "Psionischer Strahl",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Du wirst verwirrt. M.O.D.O.K. treibt den Plan voran.\n<b>Sobald aufgedeckt (Held)</b>: Nimm X indirekten Schaden. X ist M.O.D.O.K.s PLA-Wert. Verwirre jeden Charakter, der auf diese Weise Schaden nimmt."
+	},
+	{
+		"code": "50125",
+		"flavor": "Der Oberste Wissenschaftler trägt einen Hightech-Anzug und verfügt über große körperliche und politische Macht.",
+		"name": "Oberster Wissenschaftler",
+		"text": "Sieg -1. Schurkisch. Anfällig. <i>(Lege diesen Charakter ab, falls er betäubt oder verwirrt wird.)</i>\n[star] Die Angriffe dieses Schergen erhalten Durchdringend und Fernkampf.",
+		"traits": "A.I.M. Genie."
+	},
+	{
+		"code": "50126",
+		"flavor": "Als stellvertretende Leiterin von A.I.M. hat es Monica auf den Titel des Obersten Wissenschaftlers abgesehen.",
+		"name": "Monica Rappaccini",
+		"text": "Sieg —1. Anfällig. <i>(Lege diesen Charakter ab, falls er betäubt oder verwirrt wird.)</i>\nSolange Oberster Wissenschaftler im Siegpunktestapel ist, erhält Monica Rappaccini Schurkisch.",
+		"traits": "A.I.M. Genie."
+	},
+	{
+		"code": "50127",
+		"flavor": "Ein Angriff auf das Staatsoberhaupt einer souveränen Nation ist politisch riskant. Ihr müsst gegen den Obersten Wissenschaftler mit Bedacht vorgehen.",
+		"name": "Diplomatische Immunität",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere für jeden [[A.I.M.]]-Schergen im Siegpunktestapel 1 Beschleunigungsmarker auf dieser Karte."
+	},
+	{
+		"code": "50128",
+		"name": "Diplomatische Sanktionen",
+		"text": "Nachrüsten.\n<b>Sobald aufgedeckt</b>: Lege für jeden [[A.I.M.]]-Schergen im Siegpunktestapel 1 Karte von deiner Hand ab.\n<hr />\n[star] <b>Boost</b>: Diese Karte erhält für jeden [[A.I.M.]]-Schergen im Siegpunktestapel 1 [boost]."
+	},
+	{
+		"back_link": "50129b",
+		"code": "50129a",
+		"name": "Citizen V",
+		"text": "Citizen V kann nicht besiegt werden, es sei denn, es ist mindestens 1[per_hero] [[THUNDERBOLT]]-Scherge im Siegpunktestapel.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Citizen V im zweiten Schritt der Schurkenphase gegen dich aktiviert werden würde und falls du mit einem [[THUNDERBOLT]]-Schergen im Kampf bist, wird Citizen V nicht aktiviert und heilt stattdessen 4 Schaden.",
+		"traits": "Thunderbolt."
+	},
+	{
+		"code": "50129b",
+		"name": "Citizen V",
+		"text": "Citizen V kann nicht besiegt werden, es sei denn, es ist mindestens 1[per_hero] [[Thunderbolt]]-Scherge im Siegpunktestapel.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Citizen V im zweiten Schritt der Schurkenphase gegen dich aktiviert werden würde und falls du mit einem [[Thunderbolt]]-Schergen im Kampf bist, wird Citizen V nicht aktiviert und heilt stattdessen 6 Schaden.",
+		"traits": "Thunderbolt."
+	},
+	{
+		"back_link": "50130b",
+		"code": "50130a",
+		"name": "Festnahme abtrünniger Agenten",
+		"text": "<b>Inhalt</b>: Citizen V (A) <i>(stattdessen Citizen V (B) im Expertenmodus)</i>. Thunderbolts- und Standard-Begegnungssets.\n<b>Spielaufbau</b>: Wähle 1 modulares Set plus 1[per_hero] zusätzliches modulares Set mit jeweils einem Schergen mit den Merkmalen [[ELITE]] und [[THUNDERBOLT]]. Lege jeden dieser Schergen beiseite und mische den Rest seines Sets in das Begegnungsdeck. Decke die Umgebung Blitzschnelle Gerechtigkeit auf."
+	},
+	{
+		"code": "50130b",
+		"flavor": "\"Wir können das hier auf die einfache Art lösen — oder auf die unterhaltsame.\" — Citizen V",
+		"name": "Festnahme abtrünniger Agenten",
+		"text": "Jeder [[Thunderbolt]]-Scherge erhält Wache.\n<b>Erzwungene Reaktion</b>: Nachdem ein Spieler einen [[Thunderbolt]]-Schergen angegriffen hat, verwickelt der Scherge den Spieler in einen Kampf.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "50131b",
+		"code": "50131a",
+		"flavor": "\"Die Gerechtigkeit sollte schnell sein wie ein Blitz;\nWenigen Menschen zum Verderben, aber allen Menschen zur Furcht.\" — Thomas Randolph",
+		"name": "Blitzschnelle Gerechtigkeit",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Spieler deckt einen zufälligen beiseitegelegten [[THUNDERBOLT]]-Schergen auf. Decke den verbleibenden beiseitegelegten [[THUNDERBOLT]]-Schergen auf und hänge ihn offen hier an. Gib jedem dieser Schergen im Expertenmodus eine Zäh-Statuskarte. Drehe diese Karte um."
+	},
+	{
+		"code": "50131b",
+		"name": "Thunderbolt-Verstärkung",
+		"text": "<i>(Der hier angehängte Scherge ist im Spiel und kann Ziel von Angriffen und Fähigkeiten sein.)</i>\n<b>Erzwungene Unterbrechung</b>: Sobald die Runde endet, hänge den [[Thunderbolt]]-Schergen mit dem meisten Schaden hier an (tausche ihn ggf. mit dem Schergen, der bereits hier angehängt ist). Heile 1[per_hero] Schaden von dem Schergen, der hier angehängt ist. Heile im Expertenmodus 1[per_hero] zusätzlichen Schaden von jenem Schergen und gib ihm eine Zäh-Statuskarte."
+	},
+	{
+		"code": "50132",
+		"name": "Citizen Vs Schwert",
+		"text": "<b>Sobald aufgedeckt</b>: Hänge diese Karte an Citizen V an. Er wird gegen dich aktiviert.\n<b>Held — Reaktion</b>: Nachdem du Citizen V angegriffen und ihm Schaden zugefügt hast, gib [physical] [physical]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Waffe."
+	},
+	{
+		"code": "50133",
+		"name": "Jolt",
+		"text": "Schurkisch.\n<b>Sobald besiegt</b>: Platziere 3 Bedrohung auf dem Hauptplan.\n<b>Held — Aktion</b>: Erschöpfe deinen Helden → platziere 1 Verhandlungsmarker auf Jolt. Falls hier 3 oder mehr Verhandlungsmarker liegen, entferne Jolt aus dem Spiel. <i>(Sie ist nicht besiegt.)</i>",
+		"traits": "Thunderbolt."
+	},
+	{
+		"code": "50134",
+		"name": "Unschuldige Passanten",
+		"text": "Anwendungen (4 Passantenmarker).\n<b>Erzwungene Reaktion</b>: Nachdem du einen Gegner angegriffen oder ein Gegner dich angegriffen hat, gib entweder 1 beliebige Ressource aus oder platziere 1 Bedrohung auf dem Hauptplan (2 Bedrohung stattdessen im Expertenmodus). Entferne 1 Passantenmarker von dieser Karte."
+	},
+	{
+		"code": "50135",
+		"flavor": "\"Thunderbolts, lasst uns diese Vigilanten ihrer gerechten Strafe zuführen!\" — Songbird",
+		"name": "Der aufziehende Sturm",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Spieler verwickelt jeden Schergen in einen Kampf, der mit dem Spieler zu seiner Linken im Kampf ist."
+	},
+	{
+		"code": "50136",
+		"name": "Rollender Donner",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Spieler verwickelt jeden Schergen in einen Kampf, der mit dem Spieler zu seiner Linken im Kampf ist."
+	},
+	{
+		"code": "50137",
+		"name": "Am Boden, aber nicht am Ende",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle einen zufälligen [[THUNDERBOLT]]-Schergen im Siegpunktestapel und decke ihn auf. Platziere so viel Schaden auf dem Schergen, bis er 5 verbleibende Lebenspunkte hat. Entferne dann diese Karte aus dem Spiel. Falls auf diese Weise kein Scherge ins Spiel gekommen ist, erhält diese Karte Nachrüsten."
+	},
+	{
+		"code": "50138",
+		"flavor": "\"Keine Sorge, Batroc. Ich übernehme das.\" — Moonstone",
+		"name": "Einspringen",
+		"text": "<b>Sobald aufgedeckt</b>: Verwickle den [[THUNDERBOLT]]-Schergen mit dem wenigsten Schaden, der nicht mit dir im Kampf ist, in einen Kampf. Der Scherge wird gegen dich aktiviert. Falls auf diese Weise kein Scherge aktiviert wurde, wird Citizen V gegen dich aktiviert."
+	},
+	{
+		"code": "50139",
+		"flavor": "\"Fang!\"",
+		"name": "Moonstone",
+		"text": "Schurkisch. Sieg 1.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Moonstone aktiviert worden ist, gib ihr eine Zäh-Statuskarte.",
+		"traits": "Elite. Fliegend. Thunderbolt."
+	},
+	{
+		"code": "50140",
+		"name": "Den Himmel beherrschen",
+		"text": "Jeder [[FLIEGEND]]-Charakter bekommt +1 ANG.\n<hr />\n[star] <b>Boost</b>: Falls der aktivierende Gegner das Merkmal [[FLIEGEND]] hat, gib ihm 1 zusätzliche Boost-Karte."
+	},
+	{
+		"code": "50141",
+		"name": "Gravitationskraft",
+		"text": "<b>Sobald aufgedeckt</b>: Finde Moonstone und decke sie auf. <i>(Falls sie bereits im Spiel ist, verwickelt sie dich in einen Kampf.)</i> Moonstone wird gegen dich aktiviert. Falls auf diese Weise kein Gegner aktiviert worden ist, erhält diese Karte Nachrüsten.\n<hr />\n[star] <b>Boost</b>: Erschöpfe einen Charakter unter deiner Kontrolle."
+	},
+	{
+		"code": "50142",
+		"name": "Psychologische Manipulation",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Lege einen Verbündeten oder Vorteil unter deiner Kontrolle ab. Ansonsten erhält diese Karte Nachrüsten.\n<b>Sobald aufgedeckt (Held)</b>: Füge dem befreundeten Charakter mit den wenigsten verbleibenden Lebenspunkten X Schaden zu. X ist der ANG-Wert deines Helden."
+	},
+	{
+		"code": "50143",
+		"flavor": "\"Ich bin der Ton, der die Musik macht!\"",
+		"name": "Songbird",
+		"text": "Schurkisch. Sieg 1.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Songbird aktiviert wird, gib ihr für diese Aktivierung 1 zusätzliche Boost-Karte.",
+		"traits": "Elite. Fliegend. Thunderbolt."
+	},
+	{
+		"code": "50144",
+		"name": "Feste Schallkonstrukte",
+		"text": "Hänge diese Karte an Songbird an. Hänge sie ansonsten an den Schurken an.\nDer Gegner mit diesem Anhang verliert Gestählt.\n<b>Erzwungene Unterbrechung</b>: Sobald der Gegner mit diesem Anhang eine Verwirrt- oder Betäubt-Statuskarte erhalten würde, lege stattdessen diese Karte ab.",
+		"traits": "Waffe."
+	},
+	{
+		"code": "50145",
+		"name": "Fesseln aus festem Schall",
+		"text": "Hänge diese Karte an deine Identität an.\n<b>Erzwungene Unterbrechung</b>: Sobald du angreifen würdest, lege stattdessen Fesseln aus festem Schall ab. Dann wirst du betäubt.\n<hr />\n[star] <b>Boost</b>: Du wirst betäubt. Falls du bereits betäubt bist, gib dem aktivierenden Gegner 1 zusätzliche Boost-Karte."
+	},
+	{
+		"code": "50146",
+		"flavor": "\"Hier kommst du nicht rein!\" — Songbird",
+		"name": "Schallblase",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald einem Gegner eine beliebige Menge an Schaden zugefügt werden würde, entferne stattdessen so viel Bedrohung von dieser Karte."
+	},
+	{
+		"code": "50147",
+		"name": "Fester Schall",
+		"text": "<b>Sobald aufgedeckt</b>: Finde Songbird und decke sie auf. <i>(Falls sie bereits im Spiel ist, verwickelt sie dich in einen Kampf.)</i> Songbird wird gegen dich aktiviert. Falls auf diese Weise kein Gegner aktiviert wurde, erhält diese Karte Nachrüsten.\n<hr/>\n[star] <b>Boost</b>: Gib dem aktivierenden Gegner 1 zusätzliche Boost-Karte."
+	},
+	{
+		"code": "50148",
+		"name": "Black Widow",
+		"text": "Vergeltung 1. Schurkisch. Sieg 1.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Black Widow den Plan gegen dich vorangetrieben hat, durchsuche das Begegnungsdeck und den Ablagestapel nach einem Exemplar von Handstandüberschlag und hänge es an sie an. <i>(Mische.)</i> Ansonsten wirst du verwirrt.",
+		"traits": "Elite. Thunderbolt."
+	},
+	{
+		"code": "50149",
+		"flavor": "\"Das hat Spaß gemacht.\" — Black Widow",
+		"name": "Handstandüberschlag",
+		"text": "Hänge diese Karte an Black Widow an. Hänge sie ansonsten an den Schurken an.\n<b>Erzwungene Unterbrechung</b>: Sobald der Gegner mit diesem Anhang durch einen Angriff Schaden nehmen würde, füge den Schaden stattdessen dem angreifenden Charakter zu. Lege diese Karte ab.",
+		"traits": "Vorbereitung."
+	},
+	{
+		"code": "50150",
+		"flavor": "Nachdem Yelena Belova ihren Jahrgang im Red Room dominiert hatte, wollte sie sich als die beste Black Widow beweisen.",
+		"name": "Stolz des Red Rooms",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere hier für jede [[VORBEREITUNG]]-Karte im Spiel 1 zusätzliche Bedrohung."
+	},
+	{
+		"code": "50151",
+		"name": "Blasse kleine Spinne",
+		"text": "<b>Sobald aufgedeckt</b>: Finde Black Widow und decke sie auf. <i>(Falls sie bereits im Spiel ist, verwickelt sie dich in einen Kampf.)</i> Black Widow wird gegen dich aktiviert. Falls auf diese Weise kein Gegner aktiviert wurde, erhält diese Karte Nachrüsten.\n<hr />\n[star] <b>Boost</b>: Du wirst verwirrt. Falls du bereits verwirrt bist, platziere 1 Bedrohung auf dem Hauptplan."
+	},
+	{
+		"code": "50152",
+		"flavor": "\"Auf geht's, machen wir sie nieder!\"",
+		"name": "Radioactive Man",
+		"text": "Schurkisch. Sieg 1.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Radioactive Man gegen dich aktiviert worden ist, füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.",
+		"traits": "Elite. Thunderbolt."
+	},
+	{
+		"code": "50153",
+		"name": "Strahlenbelastung",
+		"text": "Hänge diese Karte an deine Identität an.\n[star] Falls die Identität mit diesem Anhang das Merkmal [[Gamma]] hat, gibt dieser Anhang stattdessen +1 ANG.\n<b>Erzwungene Reaktion</b>: Nachdem du dich erholt hast, lege 1 Karte von deiner Hand ab → lege diese Karte ab.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "50154",
+		"name": "Unkontrollierbare Kernreaktion",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem Radioactive Man eine beliebige Menge an Schaden zugefügt worden ist, platziere genauso viel Bedrohung auf dieser Karte. Falls hier dann 10 oder mehr Bedrohung liegt, füge jedem Charakter 10 Schaden zu und lege Unkontrollierbare Kernreaktion ab."
+	},
+	{
+		"code": "50155",
+		"name": "Kraft des Atoms",
+		"text": "<b>Sobald aufgedeckt</b>: Finde Radioactive Man und decke ihn auf. <i>(Falls er bereits im Spiel ist, verwickelt er dich in einen Kampf.)</i> Radioactive Man wird gegen dich aktiviert. Falls auf diese Weise kein Gegner aktiviert wurde, erhält diese Karte Nachrüsten.\n<hr />\n[star] <b>Boost</b>: Nimm 2 indirekten Schaden."
+	},
+	{
+		"code": "50156",
+		"flavor": "\"Ich habe alle Waffen eines Kampfjets — und noch ein paar mehr.\"",
+		"name": "MACH-IV",
+		"text": "Schurkisch. Sieg 1.\n[star] Charaktere ohne das Merkmal [[Fliegend]] können nicht mit ihrer Basiskraft gegen MACH-IVs Angriffe verteidigen.",
+		"traits": "Elite. Fliegend. Thunderbolt."
+	},
+	{
+		"code": "50157",
+		"name": "Blaster",
+		"text": "Hänge diese Karte an MACH-IV an. Hänge sie ansonsten an den Gegner mit dem höchsten ANG-Wert an.\n[star] Die Angriffe des Gegners mit diesem Anhang erhalten Overkill und Fernkampf.\n<b>Held — Reaktion</b>: Nachdem du den Gegner mit diesem Anhang angegriffen und ihm Schaden zugefügt hast, gib [energy] [energy]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Tech. Waffe."
+	},
+	{
+		"code": "50158",
+		"name": "Wärmesuchende Raketen",
+		"text": "Hänge diese Karte an MACH-IV an. Hänge sie ansonsten an den Schurken an.\nAnwendungen (4 Raketenmarker).\n[star] <b>Erzwungene Reaktion</b>: Nachdem der Gegner mit diesem Anhang dich angegriffen hat, entferne 1 Raketenmarker von dieser Karte und nimm 2 indirekten Schaden.",
+		"traits": "Tech. Waffe."
+	},
+	{
+		"code": "50159",
+		"name": "Duell in den Lüften",
+		"text": "Hindernis 2[per_hero].\nSenke den Schaden, den jeder [[Fliegend]]-Charakter durch jeden Angriff nimmt, um 2, es sei denn, der Angreifer oder Angriff hat das Merkmal [[Fliegend]] oder der Angriff hat Fernkampf.\n[hazard]"
+	},
+	{
+		"code": "50160",
+		"name": "Überschall",
+		"text": "<b>Sobald aufgedeckt</b>: Finde MACH-IV und decke ihn auf. <i>(Falls er bereits im Spiel ist, verwickelt er dich in einen Kampf.)</i> MACH-IV wird gegen dich aktiviert. Falls auf diese Weise kein Gegner aktiviert wurde, erhält diese Karte Nachrüsten.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, erhält er Overkill und Fernkampf."
+	},
+	{
+		"code": "50161",
+		"flavor": "\"On se revoit. En garde!\"",
+		"name": "Batroc",
+		"text": "Schurkisch. Sieg 1.\n<b>Erzwungene Unterbrechung</b>: Sobald Batroc dich in einen Kampf verwickelt, lege 1 Karte von deiner Hand ab.",
+		"traits": "Elite. Thunderbolt."
+	},
+	{
+		"code": "50162",
+		"name": "Coup de Foudre",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald ein Scherge einen Spieler in einen Kampf verwickelt, legt der Spieler die obersten X Karten seines Decks ab. X ist die Anzahl der Boost-Symbole ([boost]) auf dem Schergen. Platziere hier für jede auf diese Weise abgelegte aufgedruckte [energy]-Ressource 1 Bedrohung."
+	},
+	{
+		"code": "50163",
+		"name": "Batroc, der Springer",
+		"text": "<b>Sobald aufgedeckt</b>: Finde Batroc und decke ihn auf. <i>(Falls er bereits im Spiel ist, verwickelt er dich in einen Kampf.)</i> Batroc wird gegen dich aktiviert. Falls auf diese Weise kein Gegner aktiviert wurde, erhält diese Karte Nachrüsten.\n<hr />\n[star] <b>Boost</b>: Lege 1 Karte von deiner Hand ab."
+	},
+	{
+		"code": "50164",
+		"name": "Parcours du Combattant",
+		"text": "Nachrüsten.\n<b>Sobald aufgedeckt</b>: Jeder Spieler verwickelt jeden Schergen in einen Kampf, der mit dem Spieler zu seiner Linken im Kampf ist.\n<hr />\n[star] <b>Boost</b>: Nachdem dieser Angriff abgehandelt worden ist, verwickle einen Schergen im Spiel in einen Kampf, der nicht bereits mit dir im Kampf ist."
+	},
+	{
+		"back_link": "50165b",
+		"code": "50165a",
+		"flavor": "\"Verhaftet sie auf Befehl des Direktoriums!\"",
+		"name": "Baron Zemo",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald Baron Zemo besiegt werden würde, setze stattdessen seine Lebenspunkte auf 12 zurück. Entferne insgesamt 3 Geheimnismarker von [[Direktoriumsmitglied]]-Umgebungen.",
+		"traits": "Thunderbolt."
+	},
+	{
+		"code": "50165b",
+		"name": "Baron Zemo",
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Baron Zemo gegen dich aktiviert wird, platziere entweder 1 Geheimnismarker auf einer [[Direktoriumsmitglied]]-Karte oder gib Baron Zemo für diese Aktivierung 1 zusätzliche Boost-Karte.",
+		"traits": "Demaskiert. Thunderbolt."
+	},
+	{
+		"back_link": "50166b",
+		"code": "50166a",
+		"flavor": "\"Verhaftet sie auf Befehl des Direktoriums!\"",
+		"name": "Baron Zemo",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald Baron Zemo besiegt werden würde, setze stattdessen seine Lebenspunkte auf 16 zurück. Entferne insgesamt 3 Geheimnismarker von [[Direktoriumsmitglied]]-Umgebungen.",
+		"traits": "Thunderbolt."
+	},
+	{
+		"code": "50166b",
+		"name": "Baron Zemo",
+		"text": "Standhaft.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Baron Zemo gegen dich aktiviert wird, platziere entweder 2 Geheimnismarker auf einer [[Direktoriumsmitglied]]-Karte oder gib Baron Zemo für diese Aktivierung 1 zusätzliche Boost-Karte.",
+		"traits": "Demaskiert. Thunderbolt."
+	},
+	{
+		"back_link": "50167b",
+		"code": "50167a",
+		"name": "Zemos Manipulationen",
+		"text": "<b>Inhalt</b>: Baron Zemo (A1) <i>(stattdessen Baron Zemo (B1) im Expertenmodus)</i>. \"Baron Zemo\"-, S.H.I.E.L.D.-Direktorium-, \"Beweise gegen das Direktorium\"- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Oberster Wissenschaftler und S.H.I.E.L.D.)</i>.\n<b>Spielaufbau</b>: Bereite die Beweise vor <i>(siehe Regelheft S. 18)</i>. Bringe jede [[Direktoriumsmitglied]]-Umgebung ins Spiel. Falls nicht im Kampagnenmodus gespielt wird, platziere 2 Geheimnismarker auf jeder [[Direktoriumsmitglied]]-Umgebung."
+	},
+	{
+		"code": "50167b",
+		"name": "Zemos Manipulationen",
+		"text": "<b>Reaktion</b>: Nachdem die Spielerphase beendet ist, darf der Startspieler 2 Geheimnismarker auf einer [[Direktoriumsmitglied]]-Umgebung ohne Geheimnismarker platzieren, um 2 Karten aus dem S.H.I.E.L.D.-Umschlag zu erhalten (1 Karte stattdessen im Kampagnenmodus). Die Spieler dürfen zu Abschnitt 2A vorrücken, um ihre Anschuldigung vorzubringen.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "50168b",
+		"code": "50168a",
+		"flavor": "Ihr habt alle Beweise gesammelt, die ihr finden konntet. Jetzt bleibt nur noch, eure Anschuldigungen vorzubringen.",
+		"name": "Die Anschuldigung",
+		"text": "<b>Sobald aufgedeckt</b>: Äußere eine Anschuldigung, indem du ein Mittel, ein Motiv und eine Gelegenheit nennst, zusammen mit dem Direktoriumsmitglied, das im Kampagnenlogbuch mit dieser Kombination verknüpft ist. Dieses Direktoriumsmitglied ist der Angeklagte <i>(siehe Regelheft S. 19)</i>."
+	},
+	{
+		"code": "50168b",
+		"name": "Die Anschuldigung",
+		"text": "<b>Sobald aufgedeckt</b>: Tue Folgendes:\n1. Identifiziere mithilfe der Karten im A.I.M.-Umschlag den Maulwurf.\n2. Platziere für jede falsche Vermutung 1 Geheimnismarker auf jeder [[Direktoriumsmitglied]]-Karte.\n3. Falls das falsche Direktoriumsmitglied angeschuldigt wurde, platziere 3 Geheimnismarker auf dem Angeklagten.\n4. Rücke zu Abschnitt 3A vor."
+	},
+	{
+		"back_link": "50169b",
+		"code": "50169a",
+		"flavor": "Ihr entlarvt Zemos Machenschaften und deckt die Identität seines Komplizen auf.",
+		"name": "Zemo bekämpfen",
+		"text": "<b>Sobald aufgedeckt</b>: Drehe Baron Zemo auf seine [[DEMASKIERT]]-Seite um und setze seine Lebenspunkte auf den aufgedruckten Lebenspunktewert zurück. Finde Baron Zemos Schwert und hänge es an ihn an."
+	},
+	{
+		"code": "50169b",
+		"flavor": "Zieht Baron Zemo und seinen Komplizen zur Rechenschaft!",
+		"name": "Zemo bekämpfen",
+		"text": "<b>Sobald aufgedeckt</b>: Drehe den Maulwurf auf seine Anhang-Seite um und hänge ihn an Baron Zemo an. Platziere hier 1[per_hero] Bedrohung für jeden Geheimnismarker auf jedem [[Direktoriumsmitglied]]-Anhang.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"code": "50170",
+		"name": "Baron Zemos Schwert",
+		"text": "Hänge diese Karte an Baron Zemo an.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Baron Zemo einen Charakter angegriffen und besiegt hat, platziere 1 Geheimnismarker auf der [[DIREKTORIUMSMITGLIED]]-Umgebung mit den wenigsten Geheimnismarkern.\n<b>Held — Aktion</b>: Gib [physical] [physical] [physical]- oder [energy] [energy] [energy]-Ressourcen aus → entferne 1 Geheimnismarker von einer [[DIREKTORIUMSMITGLIED]]-Umgebung und lege diese Karte ab.",
+		"traits": "Waffe."
+	},
+	{
+		"code": "50171",
+		"name": "Feind wider Willen",
+		"text": "Behandle den Helden mit diesem Anhang als [[ELITE]]-Schergen, dessen PLA-Wert dem aufgedruckten WID-Wert entspricht. Ersetze sein aufgedrucktes Textfeld durch: \"Schurkisch. <b>Sobald besiegt</b>: Entferne diesen Helden und Feind wider Willen aus dem Spiel.\"\n<b>Sobald aufgedeckt</b>: Durchsuche deine Sammlung nach einem Helden, dessen Name nicht mit einem Charakter im Spiel übereinstimmt, und bringe ihn mit dir im Kampf ins Spiel. Hänge diese Karte an ihn an."
+	},
+	{
+		"code": "50172",
+		"name": "S.H.I.E.L.D.-Agent",
+		"text": "Erstschlag. Anfällig.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald S.H.I.E.L.D.-Agent aktiviert oder besiegt wird, füge der [[Direktoriumsmitglied]]-Umgebung mit den wenigsten Geheimnismarkern 1 Geheimnismarker hinzu.",
+		"traits": "S.H.I.E.L.D."
+	},
+	{
+		"code": "50173",
+		"name": "Geteilte Loyalität",
+		"text": "Hindernis 1[per_hero].\nAls zusätzliche Kosten, damit ein Spieler mit einem Verbündeten angreifen, Widerstand leisten oder verteidigen kann, muss der Spieler 1 beliebige Ressource ausgeben.\n<b>Sobald besiegt</b>: Entferne insgesamt 1[per_hero] Geheimnismarker von [[DIREKTORIUMSMITGLIED]]-Umgebungen."
+	},
+	{
+		"code": "50174",
+		"flavor": "\"S.H.I.E.L.D. folgt jetzt meinen Befehlen!\"\n— Baron Zemo",
+		"name": "Ressourcen abschneiden",
+		"text": "Hindernis 1[per_hero].\nAls zusätzliche Kosten, damit ein Spieler einen Vorteil spielbereit machen kann, muss der Spieler 1 beliebige Ressource ausgeben.\n<b>Sobald besiegt</b>: Entferne insgesamt 1[per_hero] Geheimnismarker von [[DIREKTORIUMSMITGLIED]]-Umgebungen."
+	},
+	{
+		"code": "50175",
+		"name": "Geistiger Wettstreit",
+		"text": "<b>Sobald aufgedeckt</b>: Baron Zemo treibt den Plan voran. Falls diese Aktivierung Bedrohung auf dem Hauptplan platzieren würde, darfst du X [mental]-Ressourcen ausgeben, um X Bedrohung davon zu verhindern und insgesamt X Geheimnismarker von [[Direktoriumsmitglied]]-Umgebungen zu entfernen."
+	},
+	{
+		"code": "50176",
+		"name": "Macht geht vor Recht",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Platziere 2 Geheimnismarker auf der [[DIREKTORIUMSMITGLIED]]-Umgebung mit den wenigsten Geheimnismarkern.\n<b>Sobald aufgedeckt (Held)</b>: Baron Zemo greift dich an. Falls kein Charakter Schaden durch diesen Angriff nimmt, entferne insgesamt 3 Geheimnismarker von [[DIREKTORIUMSMITGLIED]]-Umgebungen."
+	},
+	{
+		"code": "50177",
+		"name": "Der Zweck heiligt die Mittel",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle:\n• Baron Zemo besiegt den Schergen mit den wenigsten verbleibenden Lebenspunkten. Baron Zemo treibt den Plan voran.\n• Lege einen Verbündeten oder Vorteil unter deiner Kontrolle ab → entferne Geheimnismarker von [[DIREKTORIUMSMITGLIED]]-Umgebungen in Höhe der aufgedruckten Ressourcenkosten der abgelegten Karte."
+	},
+	{
+		"code": "50178",
+		"flavor": "\"Kommen Sie freiwillig mit und niemand wird verletzt.\"",
+		"name": "S.H.I.E.L.D.-Truppler",
+		"text": "Patrouille. Anfällig.\n<b>Sobald besiegt</b>: Der Spieler im Kampf mit diesem Schergen legt 1 [[S.H.I.E.L.D.]]-Verbündeten oder -Vorteil unter seiner Kontrolle ab. Platziere ansonsten 2 Bedrohung auf dem Hauptplan.",
+		"traits": "S.H.I.E.L.D."
+	},
+	{
+		"code": "50179",
+		"name": "Haftbefehl",
+		"text": "<b>Alter Ego — Aktion</b>: Erschöpfe deine Identität oder 1 [[S.H.I.E.L.D.]]-Karte unter deiner Kontrolle → durchsuche das Begegnungsdeck und den Ablagestapel nach einem [[S.H.I.E.L.D.]]-Schergen und decke ihn auf. <i>(Mische.)</i> Lege diese Karte ab.",
+		"traits": "S.H.I.E.L.D."
+	},
+	{
+		"code": "50180",
+		"flavor": "Das S.H.I.E.L.D.-Direktorium hat jegliche Kenntnis eurer Aktivitäten geleugnet und euch von allen Ressourcen abgeschnitten.",
+		"name": "Verleugnet",
+		"text": "Erhöhe die Ressourcenkosten, um [[S.H.I.E.L.D.]]-Karten zu spielen, um 1.\n<b>Sobald aufgedeckt</b>: Platziere hier für jede [[S.H.I.E.L.D.]]-Karte im Spiel 1 Bedrohung.",
+		"traits": "S.H.I.E.L.D."
+	},
+	{
+		"back_link": "50181b",
+		"code": "50181a",
+		"name": "Medizinische Leitung",
+		"text": "Spielaufbau.\nFalls hier 4 oder mehr Geheimnismarker liegen (stattdessen 3 oder mehr im Expertenmodus), drehe diese Karte um.\n<b>Held — Aktion</b>: Gib [energy] [energy]-Ressourcen aus → entferne 1 Geheimnismarker von dieser Karte. Heile dann 1 Schaden von einem befreundeten Charakter.",
+		"traits": "Direktoriumsmitglied."
+	},
+	{
+		"code": "50181b",
+		"name": "Medizinische Unterstützung",
+		"text": "Hänge diese Karte an den Schurken an. Dauerhaft.\n<b>Erzwungene Reaktion</b>: Nachdem hier ein Geheimnismarker platziert worden ist, heile entweder 2 Schaden vom Schurken oder füge dem befreundeten Charakter mit den wenigsten verbleibenden Lebenspunkten 1 Schaden zu.\n<b>Falls 3 [[Direktoriumsmitglied]]-Anhänge im Spiel sind, verlieren die Spieler das Spiel.</b>",
+		"traits": "Direktoriumsmitglied."
+	},
+	{
+		"back_link": "50182b",
+		"code": "50182a",
+		"name": "Leitung der Überwachung",
+		"text": "Spielaufbau.\nFalls hier 4 oder mehr Geheimnismarker liegen (stattdessen 3 oder mehr im Expertenmodus), drehe diese Karte um.\n<b>Held — Aktion</b>: Gib [mental] [mental]-Ressourcen aus → entferne 1 Geheimnismarker von dieser Karte. Entferne dann 2 Bedrohung von einem Plan.",
+		"traits": "Direktoriumsmitglied."
+	},
+	{
+		"code": "50182b",
+		"name": "Überwachungsunterstützung",
+		"text": "Hänge diese Karte an den Schurken an. Dauerhaft.\n<b>Erzwungene Reaktion</b>: Nachdem hier ein Geheimnismarker platziert worden ist, platziere 2 Bedrohung auf dem Hauptplan.\n<b>Falls 3 [[Direktoriumsmitglied]]-Anhänge im Spiel sind, verlieren die Spieler das Spiel.</b>",
+		"traits": "Direktoriumsmitglied."
+	},
+	{
+		"back_link": "50183b",
+		"code": "50183a",
+		"name": "Taktische Leitung",
+		"text": "Spielaufbau.\nFalls hier 4 oder mehr Geheimnismarker liegen (stattdessen 3 oder mehr im Expertenmodus), drehe diese Karte um.\n<b>Held — Aktion</b>: Gib [physical][physical]-Ressourcen aus → entferne 1 Geheimnismarker von dieser Karte. Füge dann einem Gegner 2 Schaden zu.",
+		"traits": "Direktoriumsmitglied."
+	},
+	{
+		"code": "50183b",
+		"name": "Taktische Unterstützung",
+		"text": "Hänge diese Karte an den Schurken an. Dauerhaft.\n<b>Erzwungene Reaktion</b>: Nachdem hier ein Geheimnismarker platziert worden ist, füge einem befreundeten Charakter 2 Schaden zu.\n<b>Falls 3 [[Direktoriumsmitglied]]-Anhänge im Spiel sind, verlieren die Spieler das Spiel.</b>",
+		"traits": "Direktoriumsmitglied."
+	},
+	{
+		"code": "50184a",
+		"name": "A.I.M.-Einmischung ([energy])",
+		"text": "Anstacheln 1.\n<b>Sobald aufgedeckt</b>: Platziere 1 Geheimnismarker auf jeder [[DIREKTORIUMSMITGLIED]]-Karte. Du darfst X [energy]-Ressourcen ausgeben, um zu verhindern, dass X dieser Marker platziert werden.\n<hr />\n[star] <b>Boost</b>: Handle die \"<b>Sobald aufgedeckt</b>\"-Fähigkeit dieser Karte ab."
+	},
+	{
+		"code": "50184b",
+		"name": "A.I.M.-Einmischung ([mental])",
+		"text": "Anstacheln 1.\n<b>Sobald aufgedeckt</b>: Platziere 1 Geheimnismarker auf jeder [[DIREKTORIUMSMITGLIED]]-Karte. Du darfst X [mental]-Ressourcen ausgeben, um zu verhindern, dass X dieser Marker platziert werden.\n<hr />\n[star] <b>Boost</b>: Handle die \"<b>Sobald aufgedeckt</b>\"-Fähigkeit dieser Karte ab."
+	},
+	{
+		"code": "50184c",
+		"name": "A.I.M.-Einmischung ([physical])",
+		"text": "Anstacheln 1.\n<b>Sobald aufgedeckt</b>: Platziere 1 Geheimnismarker auf jeder [[Direktoriumsmitglied]]-Karte. Du darfst X [physical]-Ressourcen ausgeben, um zu verhindern, dass X dieser Marker platziert werden.\n<hr />\n[star] <b>Boost</b>: Handle die \"<b>Sobald aufgedeckt</b>\"-Fähigkeit dieser Karte ab."
+	},
+	{
+		"code": "50185",
+		"name": "Medizinische Unterlagen",
+		"text": "<b>Spielaufbau</b>: Jeder Spieler darf einer [[DIREKTORIUMSMITGLIED]]-Umgebung 1 Geheimnismarker hinzufügen, um seine Sammlung nach einem unterschiedlichen <b>Schutz-Verbündeten</b> zu durchsuchen und ihn in sein Deck zu mischen. Jeder Spieler darf dem Hauptplan 1 Bedrohung hinzufügen, um sein Deck nach einem <b>Schutz-Verbündeten</b> zu durchsuchen und ihn auf die Hand zu nehmen. <i>(Mische.)</i>"
+	},
+	{
+		"code": "50186",
+		"name": "Abhördaten",
+		"text": "<b>Spielaufbau</b>: Jeder Spieler darf einer [[Direktoriumsmitglied]]-Umgebung 1 Geheimnismarker hinzufügen, um seine Sammlung nach einem unterschiedlichen <b>Gerechtigkeit-Verbündeten</b> zu durchsuchen und ihn in sein Deck zu mischen. Jeder Spieler darf dem Hauptplan 1 Bedrohung hinzufügen, um sein Deck nach einem <b>Gerechtigkeit-Verbündeten</b> zu durchsuchen und ihn auf die Hand zu nehmen. <i>(Mische.)</i>"
+	},
+	{
+		"code": "50187",
+		"name": "Sicherheitsscanner",
+		"text": "<b>Spielaufbau</b>: Jeder Spieler darf einer [[DIREKTORIUMSMITGLIED]]-Umgebung 1 Geheimnismarker hinzufügen, um seine Sammlung nach einem unterschiedlichen <b>Aggression-Verbündeten</b> zu durchsuchen und ihn in sein Deck zu mischen. Jeder Spieler darf dem Hauptplan 1 Bedrohung hinzufügen, um sein Deck nach einem <b>Aggression-Verbündeten</b> zu durchsuchen und ihn auf die Hand zu nehmen. <i>(Mische.)</i>"
+	},
+	{
+		"code": "50188",
+		"name": "Geld",
+		"text": "<b>Spielaufbau</b>: Jeder Spieler darf einer [[Direktoriumsmitglied]]-Umgebung 1 Geheimnismarker hinzufügen, um seine Sammlung nach einem unterschiedlichen <b>Schutz-Upgrade</b> zu durchsuchen und es in sein Deck zu mischen. Jeder Spieler darf dem Hauptplan 1 Bedrohung hinzufügen, um sein Deck nach einem <b>Schutz-Upgrade</b> zu durchsuchen und es auf die Hand zu nehmen. <i>(Mische.)</i>"
+	},
+	{
+		"code": "50189",
+		"name": "Erpressung",
+		"text": "<b>Spielaufbau</b>: Jeder Spieler darf einer [[DIREKTORIUMSMITGLIED]]-Umgebung 1 Geheimnismarker hinzufügen, um seine Sammlung nach einem unterschiedlichen <b>Gerechtigkeit-Upgrade</b> zu durchsuchen und es in sein Deck zu mischen. Jeder Spieler darf dem Hauptplan 1 Bedrohung hinzufügen, um sein Deck nach einem <b>Gerechtigkeit-Upgrade</b> zu durchsuchen und es auf die Hand zu nehmen. <i>(Mische.)</i>"
+	},
+	{
+		"code": "50190",
+		"name": "Ideologie",
+		"text": "<b>Spielaufbau</b>: Jeder Spieler darf einer [[Direktoriumsmitglied]]-Umgebung 1 Geheimnismarker hinzufügen, um seine Sammlung nach einem unterschiedlichen <b>Aggression-Upgrade</b> zu durchsuchen und es in sein Deck zu mischen. Jeder Spieler darf dem Hauptplan 1 Bedrohung hinzufügen, um sein Deck nach einem <b>Aggression-Upgrade</b> zu durchsuchen und es auf die Hand zu nehmen. <i>(Mische.)</i>"
+	},
+	{
+		"code": "50191",
+		"name": "Sicherheitsfreigabe",
+		"text": "<b>Spielaufbau</b>: Jeder Spieler darf einer [[Direktoriumsmitglied]]-Umgebung 1 Geheimnismarker hinzufügen, um seine Sammlung nach einem unterschiedlichen <b>Schutz-Vorteil</b> zu durchsuchen und ihn in sein Deck zu mischen. Jeder Spieler darf dem Hauptplan 1 Bedrohung hinzufügen, um sein Deck nach einem <b>Schutz-Vorteil</b> zu durchsuchen und ihn auf die Hand zu nehmen. <i>(Mische.)</i>"
+	},
+	{
+		"code": "50192",
+		"name": "Dienstreise",
+		"text": "<b>Spielaufbau</b>: Jeder Spieler darf einer [[Direktoriumsmitglied]]-Umgebung 1 Geheimnismarker hinzufügen, um seine Sammlung nach einem unterschiedlichen <b>Gerechtigkeit-Vorteil</b> zu durchsuchen und ihn in sein Deck zu mischen. Jeder Spieler darf dem Hauptplan 1 Bedrohung hinzufügen, um sein Deck nach einem <b>Gerechtigkeit-Vorteil</b> zu durchsuchen und ihn auf die Hand zu nehmen. <i>(Mische.)</i>"
+	},
+	{
+		"code": "50193",
+		"name": "Machtbefugnis",
+		"text": "<b>Spielaufbau</b>: Jeder Spieler darf einer [[DIREKTORIUMSMITGLIED]]-Umgebung 1 Geheimnismarker hinzufügen, um seine Sammlung nach einem unterschiedlichen <b>Aggression-Vorteil</b> zu durchsuchen und ihn in sein Deck zu mischen. Jeder Spieler darf dem Hauptplan 1 Bedrohung hinzufügen, um sein Deck nach einem <b>Aggression-Vorteil</b> zu durchsuchen und ihn auf die Hand zu nehmen. <i>(Mische.)</i>"
+	}
 ]

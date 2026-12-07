@@ -2,7 +2,7 @@
 	{
 		"code": "27025",
 		"name": "Besorgter Vater",
-		"text": "<b>Gib dies dem Spieler von Gwen Stacy.</b>\nDurchsuche dein Deck, deine Hand, deinen Ablagestapel und deine Spielzone nach George Stacy und lege ihn beiseite. Hänge diese Verpflichtung an ihn an.\n<b>Alter-Ego Aktion</b>: Erschöpfe Gwen Stacy and entferne diese Verpflichtung aus dem Spiel → nimm George Stacy auf deine Hand."
+		"text": "<b><i>Gib dies dem Spieler von Gwen Stacy.</i></b>\nDurchsuche dein Deck, deine Hand, deinen Ablagestapel und deine Spielzone nach George Stacy und lege ihn beiseite. Hänge diese Verpflichtung an ihn an.\n<b>Alter Ego — Aktion</b>: Erschöpfe Gwen Stacy and entferne diese Verpflichtung aus dem Spiel → nimm George Stacy auf deine Hand."
 	},
 	{
 		"code": "27026",
@@ -30,8 +30,8 @@
 	},
 	{
 		"code": "27056",
-		"name": "Persönliches Geheimnis",
-		"text": "<b>Gib dies dem Spieler von Miles Morales.</b>\nDu darfst in deine Alter-Ego-Gestalt wechseln. Wähle eines:\n\u2022 Erschöpfe Miles Morales → entferne Persönliche Geheimnisse aus dem Spiel.\n\u2022 Lege Ganke Lee und Jefferson Davis aus dem Spiel ab. Falls auf diese Weise keiner von beiden abgelegt wurde, erhält diese Karte Nachrüsten. Lege diese Verpflichtung ab."
+		"name": "Persönliche Geheimnisse",
+		"text": "<b>Gib dies dem Spieler von Miles Morales.</b>\nDu darfst in deine Alter-Ego-Gestalt wechseln. Wähle eines:\n• Erschöpfe Miles Morales → entferne Persönliche Geheimnisse aus dem Spiel.\n• Lege Ganke Lee und Jefferson Davis aus dem Spiel ab. Falls auf diese Weise keiner von beiden abgelegt wurde, erhält diese Karte Nachrüsten. Lege diese Verpflichtung ab."
 	},
 	{
 		"code": "27057",
@@ -60,565 +60,737 @@
 	},
 	{
 		"code": "27061",
+		"flavor": "\"Der Sandman ist mächtiger als jeder von euch Spinnern!\"",
 		"name": "Sandman",
-		"traits": "Criminal."
+		"text": "<i>Sandstrahl</i> — [star] <b>Erzwungene Unterbrechung</b>: Sobald Sandman dich angreift, fügt der Angriff indirekten Schaden zu. Falls deine Identität durch den Angriff eine beliebige Menge an Schaden nimmt, handle die <i>\"Sandflut\"</i>-Fähigkeit auf Straßen der Stadt ab.",
+		"traits": "Krimineller."
 	},
 	{
 		"code": "27062",
 		"name": "Sandman",
-		"traits": "Criminal."
+		"text": "<b>Sobald aufgedeckt</b>: Handle die \"<i>Sandflut</i>\"-Fähigkeit auf Straßen der Stadt ab.\n<i>Sandstrahl</i> — [star] <b>Erzwungene Unterbrechung</b>: Sobald Sandman dich angreift, fügt der Angriff indirekten Schaden zu. Falls deine Identität durch den Angriff eine beliebige Menge an Schaden nimmt, handle die \"<i>Sandflut</i>\"-Fähigkeit auf Straßen der Stadt ab.",
+		"traits": "Krimineller."
 	},
 	{
 		"code": "27063",
 		"name": "Sandman",
-		"traits": "Criminal."
+		"text": "<b>Sobald aufgedeckt</b>: Platziere 1 Sandmarker auf Straßen der Stadt. Handle die \"<i>Sandflut</i>\"-Fähigkeit auf der Karte ab.\n<i>Sandwelle</i> — [star] <b>Erzwungene Unterbrechung</b>: Sobald Sandman dich angreift, erhält der Angriff Overkill. Falls deine Identität durch den Angriff eine beliebige Menge an Schaden nimmt, handle die \"<i>Sandflut</i>\"-Fähigkeit auf Straßen der Stadt ab.",
+		"traits": "Krimineller."
 	},
 	{
+		"back_link": "27064b",
 		"code": "27064a",
-		"name": "Hapless Pedestrians"
+		"name": "Hilflose Passanten",
+		"text": "<b>Inhalt</b>: Sandman (I) und (II) <i>(stattdessen Sandman (II) und (III) im Expertenmodus)</i>. Sandman-, \"Stadt im Chaos\"- und Standard-Begegnungssets. Ein modulares Begegnungsset <i>(Bodenständig)</i>.\n<b>Spielaufbau</b>: Durchsuche das Begegnungsdeck nach der Umgebung Straßen der Stadt und bringe sie ins Spiel. Platziere 4 Sandmarker auf ihr."
 	},
 	{
 		"code": "27064b",
-		"name": "Hapless Pedestrians"
+		"flavor": "Sandman flutet die Straßen der Stadt mit Wellen aus Sand und bringt unschuldige Passanten in große Gefahr!",
+		"name": "Hilflose Passanten",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem ein Beschleunigungsmarker auf diesem Plan platziert worden ist, füge dem Startspieler 3 indirekten Schaden zu.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
 	},
 	{
 		"code": "27065",
-		"name": "City Streets",
-		"traits": "Location."
+		"name": "Straßen der Stadt",
+		"text": "<i>Sandflut</i> — <b>Spezial</b>: Platziere hier 1 Sandmarker. Lege so viele Karten vom Begegnungsdeck ab, wie hier Sandmarker liegen.\n<b>Held — Aktion</b>: Erschöpfe einen Charakter unter deiner Kontrolle → entferne Sandmarker in Höhe seines ANG-Wertes von hier. (Nur ein Mal pro Runde pro Spieler.)",
+		"traits": "Ort."
 	},
 	{
 		"code": "27066",
-		"name": "Sand Form",
-		"traits": "Condition."
+		"name": "Sandform",
+		"text": "Hänge diese Karte an Sandman an.\n<b>Erzwungene Unterbrechung</b>: Sobald du Sandman eine beliebige Menge an Schaden zufügen würdest, lege stattdessen Sandform ab → handle die <i>\"Sandflut\"</i>-Fähigkeit auf Straßen der Stadt ab.\n<hr />\n[star] <b>Boost</b>: Decke diese Karte auf.",
+		"traits": "Zustand."
 	},
 	{
 		"code": "27067",
-		"name": "Sand Clone"
+		"flavor": "\"Wenn du mich kriegen willst, musst du erst durch … MICH … durch!\" —Sandman",
+		"name": "Sandklon",
+		"text": "X ist die Anzahl an Sandmarkern auf Straßen der Stadt.\n<b>Sobald besiegt</b>: Handle die <i>\"Sandflut\"</i>-Fähigkeit auf Straßen der Stadt ab."
 	},
 	{
 		"code": "27068",
-		"name": "Dirt Trap"
+		"flavor": "Eine beigefarbene Welle überflutet die Straßen. Egal, wohin ihr auch schaut: Der Sandman wartet schon auf euch.",
+		"name": "Dreckige Falle",
+		"text": "<b>Sobald besiegt</b>: Handle die \"<i>Sandflut</i>\"-Fähigkeit auf Straßen der Stadt ab. Handle sie ein weiteres Mal ab."
 	},
 	{
 		"code": "27069",
-		"name": "Tidal Sands"
+		"name": "Auftürmender Sand",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere hier X zusätzliche Bedrohung. X ist die Anzahl an Sandmarkern auf Straßen der Stadt."
 	},
 	{
 		"code": "27070",
-		"name": "Sandslide"
+		"name": "Sandrutsch",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere 2 Sandmarker auf Straßen der Stadt. Handle dann die \"<i>Sandflut</i>\"-Fähigkeit darauf ab. Falls auf diese Weise mindestens 1 Sandman-Karte abgelegt wurde, wirst du betäubt.\n<hr />\n[star] <b>Boost</b>: Handle die \"<b>Sobald aufgedeckt</b>\"-Fähigkeit dieser Karte ab."
 	},
 	{
 		"code": "27071",
-		"name": "Sand Storm"
+		"name": "Sandsturm",
+		"text": "<b>Sobald aufgedeckt</b>: Füge unter allen Spielern X indirekten Schaden zu <i>(aufgeteilt nach deiner Wahl)</i>. X ist die Anzahl an Sandmarkern auf Straßen der Stadt. Falls keine Sandmarker auf Straßen der Stadt liegen, platziere 3 Sandmarker auf jener Karte und mische diese Karte in das Begegnungsdeck."
 	},
 	{
 		"code": "27072",
-		"name": "Sand Smash"
+		"flavor": "\"Ich werde dich begraben!\"",
+		"name": "Sandschlag",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Handle die \"<i>Sandflut</i>\"-Fähigkeit auf Straßen der Stadt ab. Diese Karte erhält Nachrüsten.\n<b>Sobald aufgedeckt (Held)</b>: Sandman greift dich mit +1 ANG an."
 	},
 	{
 		"code": "27073",
 		"name": "Venom",
-		"traits": "Symbiote."
+		"text": "Zähigkeit. <i>(Dieser Charakter kommt mit einer Zäh-Statuskarte ins Spiel)</i>\n<i>Rache</i> — <b>Erzwungene Reaktion</b>: Nachdem du Venom mit einer Karte unter deiner Kontrolle angegriffen und ihm Schaden zugefügt hast, platziere 1 verdeckte Boost-Karte auf deiner Identität.",
+		"traits": "Symbiont."
 	},
 	{
 		"code": "27074",
 		"name": "Venom",
-		"traits": "Symbiote."
+		"text": "Standhaft. Zähigkeit.\n<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck und den Ablagestapel nach dem Nebenplan Mit Zähnen und Klauen und bringe ihn ins Spiel. <i>(Mische.)</i>\n<i>Rache</i> — <b>Erzwungene Reaktion</b>: Nachdem du Venom mit einer Karte unter deiner Kontrolle angegriffen und ihm Schaden zugefügt hast, platziere 1 verdeckte Boost-Karte auf deiner Identität.",
+		"traits": "Symbiont."
 	},
 	{
 		"code": "27075",
 		"name": "Venom",
-		"traits": "Symbiote."
+		"text": "Standhaft. Vergeltung 1. Zähigkeit.\n<b>Sobald aufgedeckt</b>: Platziere 2 verdeckte Boost-Karten auf jeder Identität.\n<i>Die Abrechnung!</i> — <b>Erzwungene Reaktion</b>: Nachdem du Venom mit einer Karte unter deiner Kontrolle angegriffen und ihm Schaden zugefügt hast, platziere 1 verdeckte Boost-Karte auf deiner Identität (2 verdeckte Boost-Karten stattdessen, falls dies der erste Angriff in dieser Runde ist).",
+		"traits": "Symbiont."
 	},
 	{
+		"back_link": "27076b",
 		"code": "27076a",
-		"name": "\"Leave Us Alone!\""
+		"name": "\"Lasst uns in Ruhe!\"",
+		"text": "<b>Inhalt</b>: Venom (I) und (II) <i>(stattdessen Venom (II) und (III) im Expertenmodus)</i>. Venom-, \"Symbiotische Stärke\"- und Standard-Begegnungssets. Ein modulares Begegnungsset <i>(Bodenständig)</i>.\n<b>Spielaufbau</b>: Bringe die Umgebung Glockenturm mit der [[Leise]]-Seite nach oben ins Spiel."
 	},
 	{
 		"code": "27076b",
-		"name": "\"Leave Us Alone!\""
+		"flavor": "Nachdem er euch entdeckt hat, gerät Venom in einen Rausch, attackiert euch ohne Gnade und richtet in der ganzen Stadt Chaos an.",
+		"name": "\"Lasst uns in Ruhe!\"",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald Venom gegen dich aktiviert worden ist, verschiebe jede verdeckte Boost-Karte von deiner Identität auf Venom.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
 	},
 	{
+		"back_link": "27077b",
 		"code": "27077a",
-		"name": "Bell Tower",
-		"traits": "Location. Quiet."
+		"flavor": "Der Venom-Symbiont ist sehr empfindlich gegenüber lauten Geräuschen ...",
+		"name": "Glockenturm",
+		"text": "Falls hier mindestens 3[per_hero] Glockenmarker liegen, drehe diese Karte um.\n<b>Unterbrechung</b>: Sobald ein Angriff Venom eine beliebige Menge an Schaden zufügen würde, darfst du hier stattdessen so viele Glockenmarker platzieren.",
+		"traits": "Leise. Ort."
 	},
 	{
 		"code": "27077b",
-		"name": "Bell Tower",
-		"traits": "Location. Ringing."
+		"name": "Glockenturm",
+		"text": "Erhöhe allen Schaden, den Venom nimmt, um 1.\nFalls hier keine Glockenmarker liegen, drehe diese Karte um.\n<b>Erzwungene Unterbrechung</b>: Sobald Venoms Angriff einer Identität eine beliebige Menge an Schaden zufügen würde, entferne so viele Glockenmarker von dieser Karte. Verhindere für jeden auf diese Weise entfernten Glockenmarker 1 Schaden davon.",
+		"traits": "Läutend. Ort."
 	},
 	{
 		"code": "27078",
-		"name": "\"Now We're Angry!\"",
-		"traits": "Condition."
+		"name": "\"Jetzt sind wir wütend!\"",
+		"text": "Hänge diese Karte an Venom an.\nAnwendungen (2 Wutmarker).\n[star] Venoms Angriffe erhalten Overkill.\n<b>Erzwungene Reaktion</b>: Nachdem Venom durch einen Angriff eine beliebige Menge an Schaden genommen hat, entferne 1 Wutmarker von hier.\n<hr />\n[star] <b>Boost</b>: Decke diese Karte auf.",
+		"traits": "Zustand."
 	},
 	{
 		"code": "27079",
-		"name": "Guard the Bell Tower"
+		"name": "Den Glockenturm bewachen",
+		"text": "Behandle das aufgedruckte Textfeld des Glockenturms, als ob es leer wäre <i>(mit Ausnahme von [[Merkmalen]])</i>.\n<b>Sobald aufgedeckt</b>: Entferne alle Glockenmarker vom Glockenturm und drehe ihn auf seine [[Leise]]-Seite um."
 	},
 	{
 		"code": "27080",
-		"name": "Lashing Out"
+		"name": "Peitschenangriff",
+		"text": "<b>Reaktion</b>: Nachdem Venom durch einen Angriff eine beliebige Menge an Schaden genommen hat, entferne die gleiche Menge an Bedrohung von dieser Karte.\n[acceleration]\n<hr/>\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, nimm 2 indirekten Schaden."
 	},
 	{
 		"code": "27081",
-		"name": "Tooth and Nail"
+		"name": "Mit Zähnen und Klauen",
+		"text": "<b>Reaktion</b>: Nachdem Venom durch einen Angriff eine beliebige Menge an Schaden genommen hat, entferne die gleiche Menge an Bedrohung von dieser Karte.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, erhält er Durchdringend."
 	},
 	{
 		"code": "27082",
-		"name": "Biting Retort"
+		"name": "Bissige Antwort",
+		"text": "<b>Sobald aufgedeckt</b>: Venom wird gegen dich aktiviert. Jede Boost-Karte, die während dieser Aktivierung auf die offene Seite gedreht wird, bekommt +1 Boost-Symbol ([boost]).\n<hr />\n[star] <b>Boost</b>: Entferne 1 Glockenmarker vom Glockenturm."
 	},
 	{
 		"code": "27083",
-		"name": "For Whom the Bell Tolls"
+		"name": "Wem die Stunde schlägt",
+		"text": "<b>Sobald aufgedeckt</b>: Entferne 2 Glockenmarker vom Glockenturm. Falls der Glockenturm auf der [[LEISE]]-Seite ist, nimm 1 Schaden. Falls er auf der [[LÄUTEND]]-Seite ist, entferne 1 Bedrohung vom Hauptplan.\n<hr />\n[star] <b>Boost</b>: Handle die \"<b>Sobald aufgedeckt</b>\"-Fähigkeit dieser Karte ab."
 	},
 	{
 		"code": "27084",
+		"flavor": "\"Willkommen in deinem Albtraum!\"",
 		"name": "Mysterio",
-		"traits": "Criminal."
+		"text": "<i>Saat der Angst</i> — [star] <b>Erzwungene Reaktion</b>: Nachdem du während Mysterios Aktivierung eine Boost-Karte abgehandelt hast, lege die Karte auf deinen Ablagestapel, falls sie das Merkmal [[Illusion]] hat.",
+		"traits": "Krimineller."
 	},
 	{
 		"code": "27085",
 		"name": "Mysterio",
-		"traits": "Criminal."
+		"text": "<b>Sobald aufgedeckt</b>: Mische in Spielerreihenfolge die oberste Karte des Begegnungsdecks in jedes Spielerdeck.\n<i>Schleichende Angst</i> — [star] <b>Erzwungene Reaktion</b>: Nachdem du während Mysterios Aktivierung eine Boost-Karte abgehandelt hast, lege die Karte unter dein Deck, falls sie das Merkmal [[ILLUSION]] hat.",
+		"traits": "Krimineller."
 	},
 	{
 		"code": "27086",
 		"name": "Mysterio",
-		"traits": "Criminal."
+		"text": "<b>Sobald aufgedeckt</b>: Lege die obersten 5 Karten jedes Spielerdecks ab.\n<i>Von Angst bestimmt</i> — [star] <b>Erzwungene Reaktion</b>: Nachdem du während Mysterios Aktivierung eine Boost-Karte abgehandelt hast, lege die Karte auf dein Deck, falls sie das Merkmal [[Illusion]] hat.",
+		"traits": "Krimineller."
 	},
 	{
+		"back_link": "27087b",
 		"code": "27087a",
-		"name": "Maze of Mirrors"
+		"name": "Spiegellabyrinth",
+		"text": "<b>Inhalt</b>: Mysterio (I) und (II) <i>(stattdessen Mysterio (II) und (III) im Expertenmodus)</i>. Mysterio-, \"Persönlicher Albtraum\"- und Standard-Begegnungssets. Ein modulares Begegnungsset <i>(Flüsternde Paranoia)</i>.\n<b>Spielaufbau</b>: Bringe je einen Schergen Wechselnde Erscheinung im Kampf mit jedem Spieler ins Spiel. <i>(Mische.)</i>"
 	},
 	{
 		"code": "27087b",
-		"name": "Maze of Mirrors"
+		"flavor": "Hinter jeder Ecke lauern unzählige Kopien von euch selbst. Zerbrochene Scheiben fügen sich nahtlos zu einem Ganzen zusammen. Und jeder Versuch, das Labyrinth zu umgehen, zwingt euch noch tiefer hinein. Mysterio zu besiegen, könnte der einzige Ausweg sein.",
+		"name": "Spiegellabyrinth",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald du eine Begegnungskarte von deinem Deck ziehen oder ablegen würdest, teile sie dir selbst als verdeckte Begegnungskarte zu → ziehe 1 Karte."
 	},
 	{
+		"back_link": "27088b",
 		"code": "27088a",
-		"name": "Edge of Reality"
+		"flavor": "Mysterios Manipulation des Geistes hat seinen Tribut gefordert und eure Wahrnehmung von Realität und Fantasie verwischt.",
+		"name": "Am Rande der Realität",
+		"text": "<b>Sobald aufgedeckt</b>: Mische in Spielerreihenfolge die obersten 2 Karten des Begegnungsdecks in jedes Spielerdeck."
 	},
 	{
 		"code": "27088b",
-		"name": "Edge of Reality"
+		"flavor": "Wenn ihr euch nicht beeilt, könnten die Halluzinationen zu einem dauerhaften Teil eurer Psyche werden und euch für immer in einem Albtraum gefangen halten!",
+		"name": "Am Rande der Realität",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald du eine Begegnungskarte von deinem Deck ziehen oder ablegen würdest, teile sie dir selbst als eine verdeckte Begegnungskarte zu → ziehe 1 Karte.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
 	},
 	{
 		"code": "27089",
-		"name": "Humongous Hallucination",
+		"flavor": "\"Zeit, dich wie das Insekt zu zerquetschen, das du bist!\" — Mysterio",
+		"name": "Gigantische Halluzination",
+		"text": "Hänge diese Karte an Mysterio an.\n<b>Held — Aktion</b>: Gib 1 beliebige Ressource aus und mische die obersten 2 Karten des Begegnungsdecks in dein Deck → lege diese Karte ab.",
 		"traits": "Illusion."
 	},
 	{
 		"code": "27090",
-		"name": "Masterful Mirage",
+		"name": "Meisterhaftes Trugbild",
+		"text": "Hänge diese Karte an Mysterio an.\n<b>Erzwungene Unterbrechung</b>: Sobald du Mysterio eine beliebige Menge an Schaden zufügen würdest, lege stattdessen die obersten 4 Karten deines Decks ab. Lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Gib Mysterio für diese Aktivierung 1 zusätzliche Boost-Karte.",
 		"traits": "Illusion."
 	},
 	{
 		"code": "27091",
-		"name": "Shifting Apparition",
+		"name": "Wechselnde Erscheinung",
+		"text": "Wache.\n<b>Sobald besiegt</b>: Falls dieser Scherge mit überschüssigem Schaden besiegt wurde, mischt der Spieler, der den Schergen besiegt hat, die oberste Karte des Begegnungsdecks in sein Deck.",
 		"traits": "Illusion."
 	},
 	{
 		"code": "27092",
-		"name": "Déjà Vu"
+		"name": "Déjà-vu",
+		"text": "Wagnis.\n<b>Sobald aufgedeckt</b>: Wähle: Nimm entweder 1 Schaden oder platziere 1 Bedrohung auf dem Hauptplan. Mische Déjà-vu in das Deck eines beliebigen Spielers.\n<hr />\n[star] <b>Boost</b>: Decke diese Karte auf."
 	},
 	{
 		"code": "27093",
-		"name": "Fearmonger"
+		"name": "Angstmacher",
+		"text": "Nachrüsten.\n<b>Sobald aufgedeckt</b>: Lege deine Hand ab. Ziehe bis zu deinem Handlimit nach.\n<hr />\n[star] <b>Boost</b>: Wähle: Gib entweder [mental] [mental]-Ressourcen aus oder teile dir selbst diese Karte als verdeckte Begegnungskarte zu."
 	},
 	{
 		"code": "27094",
 		"name": "Doctor Octopus",
-		"traits": "Activation Order 1"
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Doctor Octopus dich angegriffen und dir Schaden zugefügt hat, platziere 1 Bedrohung auf jedem Plan. Verschiebe den Aktivmarker auf den nächsten Schurken in der Aktivierungsreihenfolge.\n<b>Sobald besiegt</b>: Entferne 4 Bedrohung von einem Nebenplan (7 Bedrohung stattdessen, falls kein anderer Schurke im Spiel ist). Lege diesen Schurken beiseite.",
+		"traits": "Aktivierungsreihenfolge 1"
 	},
 	{
 		"code": "27095",
 		"name": "Electro",
-		"traits": "Activation Order 2"
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Electro dich angegriffen und dir Schaden zugefügt hat, lege die obersten 7 Karten deines Decks ab. Verschiebe den Aktivmarker auf den nächsten Schurken in der Aktivierungsreihenfolge.\n<b>Sobald besiegt</b>: Entferne 4 Bedrohung von einem Nebenplan (7 Bedrohung stattdessen, falls kein anderer Schurke im Spiel ist). Lege diesen Schurken beiseite.",
+		"traits": "Aktivierungsreihenfolge 2"
 	},
 	{
 		"code": "27096",
 		"name": "Hobgoblin",
-		"traits": "Activation Order 3"
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Hobgoblin dich angegriffen und dir Schaden zugefügt hat, nimm 2 indirekten Schaden. Verschiebe den Aktivmarker auf den nächsten Schurken in der Aktivierungsreihenfolge.\n<b>Sobald besiegt</b>: Entferne 4 Bedrohung von einem Nebenplan (7 Bedrohung stattdessen, falls kein anderer Schurke im Spiel ist). Lege diesen Schurken beiseite.",
+		"traits": "Aktivierungsreihenfolge 3"
 	},
 	{
 		"code": "27097",
-		"name": "Kraven the Hunter",
-		"traits": "Activation Order 4"
+		"name": "Kraven der Jäger",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Kraven der Jäger dich angegriffen und dir Schaden zugefügt hat, wähle 1 Vorteil oder Upgrade unter deiner Kontrolle und lege jene Karte ab. Verschiebe den Aktivmarker auf den nächsten Schurken in der Aktivierungsreihenfolge.\n<b>Sobald besiegt</b>: Entferne 4 Bedrohung von einem Nebenplan (7 Bedrohung stattdessen, falls kein anderer Schurke im Spiel ist). Lege diesen Schurken beiseite.",
+		"traits": "Aktivierungsreihenfolge 4"
 	},
 	{
 		"code": "27098",
 		"name": "Scorpion",
-		"traits": "Activation Order 5"
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Scorpion dich angegriffen und dir Schaden zugefügt hat, betäube einen Charakter unter deiner Kontrolle. Verschiebe den Aktivmarker auf den nächsten Schurken in der Aktivierungsreihenfolge.\n<b>Sobald besiegt</b>: Entferne 4 Bedrohung von einem Nebenplan (7 Bedrohung stattdessen, falls kein anderer Schurke im Spiel ist). Lege diesen Schurken beiseite.",
+		"traits": "Aktivierungsreihenfolge 5"
 	},
 	{
 		"code": "27099",
 		"name": "Vulture",
-		"traits": "Activation Order 6"
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Vulture dich angegriffen und dir Schaden zugefügt hat, wähle 1 Karte von deiner Hand und lege sie ab. Verschiebe den Aktivmarker auf den nächsten Schurken in der Aktivierungsreihenfolge.\n<b>Sobald besiegt</b>: Entferne 4 Bedrohung von einem Nebenplan (7 Bedrohung stattdessen, falls kein anderer Schurke im Spiel ist). Lege diesen Schurken beiseite.",
+		"traits": "Aktivierungsreihenfolge 6"
 	},
 	{
+		"back_link": "27100b",
 		"code": "27100a",
-		"name": "Sinister Synchonization"
+		"name": "Sinister Synchonization",
+		"text": "<b>Inhalt</b>: Doctor Octopus, Electro, Hobgoblin, Kraven der Jäger, Scorpion und Vulture. \"Die Sinister Six\"-, Guerillataktik- und Standard-Begegnungssets.\n<b>Spielaufbau</b>: Wähle zufällig X Schurken. X ist die Anzahl der Spieler plus 1. Bringe diese Schurken ins Spiel, platziere den Aktivmarker auf dem Schurken mit dem niedrigsten Aktivierungsreihenfolge-Wert und lege die nicht gewählten Schurken beiseite. Bringe den Nebenplan Das Licht am Ende des Tunnels mit der [[FALLE!]]-Seite nach oben ins Spiel."
 	},
 	{
 		"code": "27100b",
-		"name": "Sinister Synchonization"
+		"name": "Sinistres Zusammenspiel",
+		"text": "<i>Hinterhalt!</i> — <b>Spezial</b>: Wähle zufällig einen beiseitegelegten Schurken, bringe ihn ins Spiel und platziere den Aktivmarker auf ihm. (Platziere im Expertenmodus 2 Bedrohung auf Das Licht am Ende des Tunnels).\n<b>Erzwungene Unterbrechung</b>: Sobald ein Schurke aktiviert werden würde, aber keiner im Spiel ist, handle die \"<i>Hinterhalt!</i>\"-Fähigkeit dieser Karte ab. Fahre mit der Aktivierung fort."
 	},
 	{
+		"back_link": "27101b",
 		"code": "27101a",
-		"name": "Sinister Beatdown"
+		"flavor": "Die sechs Schurken sind gemeinsam selbstbewusster denn je und entschlossen, euch ein für alle Mal zu erledigen.",
+		"name": "Sinistre Tracht Prügel",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle zufällig einen beiseitegelegten Schurken, bringe ihn ins Spiel und platziere den Aktivmarker auf ihm. Falls auf diese Weise kein Schurke ins Spiel gebracht wurde oder ihr im Expertenmodus spielt, teile dem Startspieler 1 verdeckte Begegnungskarte zu."
 	},
 	{
 		"code": "27101b",
-		"name": "Sinister Beatdown"
+		"name": "Sinistre Tracht Prügel",
+		"text": "<i>Hinterhalt!</i> — <b>Spezial</b>: Wähle zufällig einen beiseitegelegten Schurken, bringe ihn ins Spiel und platziere den Aktivmarker auf ihm. (Platziere im Expertenmodus 2 Bedrohung auf Das Licht am Ende des Tunnels).\n<b>Erzwungene Unterbrechung</b>: Sobald ein Schurke aktiviert werden würde, aber keiner im Spiel ist, handle die \"<i>Hinterhalt!</i>\"-Fähigkeit dieser Karte ab. Fahre mit der Aktivierung fort.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
 	},
 	{
+		"back_link": "27102b",
 		"code": "27102a",
-		"name": "Light at the End",
-		"traits": "Trap!"
+		"name": "Das Licht am Ende des Tunnels",
+		"text": "Dauerhaft. Hindernis 10[per_hero].\nDie Spieler können nur gewinnen, indem sie entkommen.\n<b>Erzwungene Unterbrechung</b>: Sobald die letzte Bedrohung von diesem Plan entfernt worden ist, handle die <i>\"Hinterhalt!\"</i>-Fähigkeit auf dem Hauptplan ab. Drehe diese Karte um. <i>(Ihr könnt auf der anderen Seite entkommen.)</i>",
+		"traits": "Falle!"
 	},
 	{
 		"code": "27102b",
-		"name": "Light at the End",
-		"traits": "Chase!"
+		"name": "Das Licht am Ende des Tunnels",
+		"text": "Dauerhaft. Hindernis 10[per_hero].\nDie Spieler können nur gewinnen, indem sie entkommen.\n<b>Erzwungene Unterbrechung</b>: Sobald die letzte Bedrohung von diesem Plan entfernt worden ist, entkommen die Spieler und gewinnen das Spiel.",
+		"traits": "Verfolgung!"
 	},
 	{
 		"code": "27103",
-		"name": "Heightened Morale",
-		"traits": "Condition."
+		"name": "Gesteigerte Moral",
+		"text": "Hänge diese Karte an den Schurken mit dem höchsten Aktivierungsreihenfolge-Wert an. Falls du das nicht kannst, handle die \"<i>Hinterhalt!</i>\"-Fähigkeit auf dem Hauptplan ab. Hänge dann diese Karte an den aktiven Schurken an.\nX ist die Anzahl an Schurken im Spiel.",
+		"traits": "Zustand."
 	},
 	{
 		"code": "27104",
-		"name": "Taunting Presence",
-		"traits": "Condition."
+		"name": "Verhöhnendes Auftreten",
+		"text": "Hänge diese Karte an den Schurken mit den meisten verbleibenden Lebenspunkten an. Falls du das nicht kannst, handle die \"<i>Hinterhalt!</i>\"-Fähigkeit auf dem Hauptplan ab. Hänge dann diese Karte an den aktiven Schurken an.\nVom Nebenplan Das Licht am Ende des Tunnels kann keine Bedrohung entfernt werden.",
+		"traits": "Zustand."
 	},
 	{
 		"code": "27105",
-		"name": "Team Leader",
-		"traits": "Title."
+		"name": "Anführer",
+		"text": "Hänge diese Karte an den Schurken mit dem niedrigsten Aktivierungsreihenfolge-Wert an. Falls du das nicht kannst, handle die \"<i>Hinterhalt!</i>\"-Fähigkeit auf dem Hauptplan ab. Hänge dann diese Karte an den aktiven Schurken an.",
+		"traits": "Titel."
 	},
 	{
 		"code": "27106",
-		"name": "Take One for the Team"
+		"name": "Fürs Team den Kopf hinhalten",
+		"text": "Hänge diese Karte an den Schurken mit dem höchsten ANG-Wert an. Falls du das nicht kannst, handle die <i>\"Hinterhalt!\"</i>-Fähigkeit auf dem Hauptplan ab. Hänge dann diese Karte an den aktiven Schurken an.\nDu kannst andere Schurken ohne diesen Anhang nicht angreifen."
 	},
 	{
 		"code": "27107",
-		"name": "Brute Force Barricade"
+		"name": "Barrikade aus roher Gewalt",
+		"text": "Sieg 1. <i>(Sobald besiegt, füge diese Karte dem Siegpunktestapel hinzu.)</i>\nVon anderen Nebenplänen kann keine Bedrohung entfernt werden.\n<hr />\n[star] <b>Boost</b>: Gib dem Schurken für diese Aktivierung 1 zusätzliche Boost-Karte."
 	},
 	{
 		"code": "27108",
-		"name": "Frequent Flyers"
+		"name": "Vielflieger",
+		"text": "Im Expertenmodus erhält diese Karte Anstacheln 1 und kann nicht aufgehoben werden.\n<b>Sobald aufgedeckt</b>: Bringe die beiseitegelegten Schurken Hobgoblin und Vulture ins Spiel. Falls Hobgoblin bereits im Spiel ist, nimm 2 indirekten Schaden. Falls Vulture bereits im Spiel ist, lege 1 zufällige Karte von deiner Hand ab."
 	},
 	{
 		"code": "27109",
-		"name": "High Fashion"
+		"name": "Stil-Ikonen",
+		"text": "Im Expertenmodus erhält diese Karte Anstacheln 1 und kann nicht aufgehoben werden.\n<b>Sobald aufgedeckt</b>: Bringe die beiseitegelegten Schurken Electro und Kraven der Jäger ins Spiel. Falls Electro bereits im Spiel ist, lege die Karte mit den höchsten Kosten unter deiner Kontrolle ab. Falls Kraven der Jäger bereits im Spiel ist, lege die Karte mit den niedrigsten Kosten unter deiner Kontrolle ab."
 	},
 	{
 		"code": "27110",
-		"name": "Robotic Enhancements"
+		"name": "Robotische Verbesserungen",
+		"text": "Im Expertenmodus erhält diese Karte Anstacheln 1 und kann nicht aufgehoben werden.\n<b>Sobald aufgedeckt</b>: Bringe die beiseitegelegten Schurken Doctor Octopus und Scorpion ins Spiel. Falls Doctor Octopus bereits im Spiel ist, verwirre einen Charakter unter deiner Kontrolle. Falls Scorpion bereits im Spiel ist, betäube einen Charakter unter deiner Kontrolle."
 	},
 	{
 		"code": "27111",
-		"name": "Partnership of Pain"
+		"name": "Partnerschaft des Schmerzes",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Der Schurke mit dem niedrigsten Aktivierungsreihenfolge-Wert treibt den Plan mit +X PLA voran. X ist die Summe der PLA-Werte aller anderen Schurken im Spiel.\n<b>Sobald aufgedeckt (Held)</b>: Der Schurke mit dem höchsten Aktivierungsreihenfolge-Wert greift dich mit +X ANG an. X ist die Summe der ANG-Werte aller anderen Schurken im Spiel."
 	},
 	{
 		"code": "27112",
-		"name": "Surprise!"
+		"flavor": "\"...\" — Spider-Man",
+		"name": "Überraschung!",
+		"text": "Im Expertenmodus erhält diese Karte Nachrüsten und kann nicht aufgehoben werden.\n<b>Sobald aufgedeckt</b>: Handle die \"<i>Hinterhalt!</i>\"-Fähigkeit auf dem Hauptplan ab. Falls auf diese Weise kein Schurke ins Spiel gebracht wurde, platziere 3 Bedrohung auf dem Nebenplan Das Licht am Ende des Tunnels."
 	},
 	{
 		"code": "27113",
 		"name": "Venom Goblin",
-		"traits": "Goblin. Symbiote."
+		"text": "Standhaft.\n<i>Die Stadt verseuchen</i> — [star] <b>Erzwungene Reaktion</b>: Nachdem Venom Goblin gegen dich aktiviert worden ist, verschiebe den Gleitermarker auf den Hauptplan mit der wenigsten Bedrohung. Wähle: Platziere entweder 2 Bedrohung auf dem Plan oder handle seine \"<b>Spezial</b>\"-Fähigkeit ab.",
+		"traits": "Goblin. Symbiont."
 	},
 	{
 		"code": "27114",
 		"name": "Venom Goblin",
-		"traits": "Goblin. Symbiote."
+		"text": "Standhaft. Zähigkeit.\n<b>Sobald aufgedeckt</b>: Teile jedem Spieler 2 verdeckte Begegnungskarten zu.\n<i>Den Thron besteigen</i> — [star] <b>Erzwungene Reaktion</b>: Nachdem Venom Goblin gegen dich aktiviert worden ist, verschiebe den Gleitermarker auf den Hauptplan mit der wenigsten Bedrohung. Handle seine \"<b>Spezial</b>\"-Fähigkeit ab.",
+		"traits": "Goblin. Symbiont."
 	},
 	{
 		"code": "27115",
 		"name": "Venom Goblin",
-		"traits": "Goblin. Symbiote."
+		"text": "Gestählt. Vergeltung 1. Zähigkeit.\n<b>Sobald aufgedeckt</b>: Teile jedem Spieler 3 verdeckte Begegnungskarten zu.\n<i>Schreckensherrschaft</i> — [star] <b>Erzwungene Reaktion</b>: Nachdem Venom Goblin gegen dich aktiviert worden ist, verschiebe den Gleitermarker auf den Hauptplan mit der wenigsten Bedrohung. Platziere 1 Bedrohung auf dem Plan und handle seine \"<b>Spezial</b>\"-Fähigkeit ab.",
+		"traits": "Goblin. Symbiont."
 	},
 	{
+		"back_link": "27116b",
 		"code": "27116a",
-		"name": "Skies Over New York"
+		"name": "Der Himmel über New York",
+		"text": "<b>Inhalt</b>: Venom Goblin (I) und (II) <i>(stattdessen Venom Goblin (II) und (III) im Expertenmodus)</i>. \"Venom Goblin\"-, \"Symbiotische Stärke\"- und Standard-Begegnungssets. Ein modulares Begegnungsset <i>(Goblin-Ausrüstung)</i>.\n<b>Spielaufbau</b>: Bringe die Hauptpläne Lower Manhattan, Midtown Manhattan und Upper Manhattan ins Spiel. Platziere den Gleitermarker auf Midtown Manhattan. Drehe diese Karte um und lege sie beiseite."
 	},
 	{
 		"code": "27116b",
-		"name": "Skies Over New York"
+		"name": "Der Himmel über New York",
+		"text": "• Spielerkarten, die \"den Hauptplan\" betreffen, können auf einen beliebigen Hauptplan angewandt werden.\n• Begegnungskarten, die \"den Hauptplan\" betreffen, können nur auf den Plan mit dem Gleitermarker angewandt werden (einschließlich der Platzierung von Beschleunigungsmarkern).\n• Jeder Hauptplan erhält jede Runde Bedrohung entsprechend seinem Beschleunigungswert und allen Beschleunigungsmarkern auf dem Plan."
 	},
 	{
+		"back_link": "27117b",
 		"code": "27117a",
-		"name": "Lower Manhattan"
+		"flavor": "Lower Manhattan ist ein globaler Knotenpunkt des Handels. Hier sind die Bürger stets nur auf das Ergebnis fokussiert und daher so abgelenkt, dass sie von Venom Goblins Versuch, die Stadt an sich zu reißen, nichts mitbekommen.",
+		"name": "Lower Manhattan",
+		"text": "<b>Spezial</b>: Platziere 1 Bedrohung auf jedem Plan. Falls eine [[Symbiont]]-Umgebung im Spiel ist, platziere 1 zusätzliche Bedrohung auf diesem Plan."
 	},
 	{
 		"code": "27117b",
 		"name": "Lower Manhattan",
-		"traits": "Location. Symbiote."
+		"text": "<b>Sobald aufgedeckt</b>: Verschiebe den Gleitermarker und jeden Beschleunigungsmarker von hier auf den Hauptplan mit der wenigsten Bedrohung.\n<b>Falls mindestens 2 [[Symbiont]]-Umgebungen im Spiel sind, verlieren die Spieler das Spiel.</b>",
+		"traits": "Ort. Symbiont."
 	},
 	{
+		"back_link": "27118b",
 		"code": "27118a",
-		"name": "Midtown Manhattan"
+		"flavor": "Die ikonischen Gebäude und belebten Straßen von Midtown Manhattan lassen Venom Goblin unbemerkt seine Kreise am Himmel ziehen.",
+		"name": "Midtown Manhattan",
+		"text": "<b>Spezial</b>: Nimm 2 indirekten Schaden. Falls eine [[Symbiont]]-Umgebung im Spiel ist, nimm 1 zusätzlichen indirekten Schaden."
 	},
 	{
 		"code": "27118b",
 		"name": "Midtown Manhattan",
-		"traits": "Location. Symbiote."
+		"text": "<b>Sobald aufgedeckt</b>: Verschiebe den Gleitermarker und jeden Beschleunigungsmarker von hier auf den Hauptplan mit der wenigsten Bedrohung.\n<b>Falls mindestens 2 [[Symbiont]]-Umgebungen im Spiel sind, verlieren die Spieler das Spiel.</b>",
+		"traits": "Ort. Symbiont."
 	},
 	{
+		"back_link": "27119b",
 		"code": "27119a",
-		"name": "Upper Manhattan"
+		"flavor": "Die Bewohner von Upper Manhattan genießen einen sonnigen Tag rund um den Central Park und Harlem und ahnen nichts von Venom Goblins Plan, ihre Nachbarschaft zu verseuchen.",
+		"name": "Upper Manhattan",
+		"text": "<b>Spezial</b>: Lege 1 Karte von deiner Hand ab. Falls eine [[SYMBIONT]]-Umgebung im Spiel ist, lege die obersten 4 Karten deines Decks ab."
 	},
 	{
 		"code": "27119b",
 		"name": "Upper Manhattan",
-		"traits": "Location. Symbiote."
+		"text": "<b>Sobald aufgedeckt</b>: Verschiebe den Gleitermarker und jeden Beschleunigungsmarker von hier auf den Hauptplan mit der wenigsten Bedrohung.\n<b>Falls mindestens 2 [[Symbiont]]-Umgebungen im Spiel sind, verlieren die Spieler das Spiel.</b>",
+		"traits": "Ort. Symbiont."
 	},
 	{
 		"code": "27120",
-		"name": "We Are One"
+		"flavor": "\"Green Goblin war erbärmlich und schwach. Aber WIR sind mächtiger, als er sich je erträumt hat.\"",
+		"name": "Wir sind eins",
+		"text": "Hänge diese Karte an Venom Goblin an.\n<b>Held — Aktion</b>: Gib aufgedruckte [energy] [mental] [physical]-Ressourcen aus → lege diese Karte ab."
 	},
 	{
 		"code": "27121",
-		"name": "Symbiotic Berserker",
-		"traits": "Symbiote."
+		"name": "Symbiotischer Berserker",
+		"text": "[star] Solange eine [[SYMBIONT]]-Umgebung im Spiel ist, erhält Symbiotischer Berserker Erstschlag.\n<hr />\n[star] <b>Boost</b>: Verschiebe den Gleitermarker auf den Hauptplan mit der meisten Bedrohung. Platziere 1 Bedrohung auf dem Plan.",
+		"traits": "Symbiont."
 	},
 	{
 		"code": "27122",
-		"name": "Symbiotic Monstrosity",
-		"traits": "Elite. Symbiote."
+		"name": "Symbiotische Monstrosität",
+		"text": "Standhaft. Vergeltung 1. Zähigkeit.\n[star] Solange eine [[Symbiont]]-Umgebung im Spiel ist, bekommt Symbiotische Monstrosität +3 Lebenspunkte.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, fügt dieser Angriff indirekten Schaden zu.",
+		"traits": "Elite. Symbiont."
 	},
 	{
 		"code": "27123",
-		"name": "Symbiotic Thrall",
-		"traits": "Symbiote."
+		"name": "Symbiotischer Lakai",
+		"text": "Wache.\nSolange eine [[SYMBIONT]]-Umgebung im Spiel ist, erhält Symbiotischer Lakai Patrouille.\n<hr />\n[star] <b>Boost</b>: Platziere 1 Bedrohung auf jedem Hauptplan ohne Gleitermarker.",
+		"traits": "Symbiont."
 	},
 	{
 		"code": "27124",
-		"name": "Festering Mass"
+		"name": "Faulige Masse",
+		"text": "Solange keine anderen [[SYMBIONT]]-Umgebungen im Spiel sind, gilt diese Karte als [[SYMBIONT]]-Umgebung.\n<hr />\n[star] <b>Boost</b>: Decke diese Karte auf."
 	},
 	{
 		"code": "27125",
-		"name": "Joy Ride"
+		"name": "Vergnügungstour",
+		"text": "Hindernis 2[per_hero].\n<b>Sobald aufgedeckt</b>: Verschiebe den Gleitermarker auf den Hauptplan mit der meisten Bedrohung. Handle die \"<b>Spezial</b>\"-Fähigkeit jenes Plans ab."
 	},
 	{
 		"code": "27126",
-		"name": "Spreading Panic"
+		"name": "Panik verbreiten",
+		"text": "Nachrüsten.\n<b>Sobald aufgedeckt</b>: Handle die \"<b>Spezial</b>\"-Fähigkeit auf dem Plan mit dem Gleitermarker ab.\n<hr />\n[star] <b>Boost</b>: Handle die \"<b>Spezial</b>\"-Fähigkeit auf dem Plan mit dem Gleitermarker ab."
 	},
 	{
 		"code": "27127",
-		"name": "Panic in the Streets"
+		"name": "Panik auf den Straßen",
+		"text": "Behandle das aufgedruckte Textfeld jedes [[ORT]]- und [[PERSON]]-Vorteils, als ob es leer wäre <i>(mit Ausnahme von [[MERKMALEN]])</i>."
 	},
 	{
 		"code": "27128",
 		"name": "Rhino",
-		"traits": "Criminal. Elite."
+		"text": "Standhaft.\n[star] Rhinos Angriffe erhalten Overkill und Durchdringend.",
+		"traits": "Elite. Krimineller."
 	},
 	{
 		"code": "27129",
-		"name": "Calling in Favors"
+		"flavor": "\"Ich helfe nur, wenn du mich Sachen hauen und klauen lässt.\" — Rhino",
+		"name": "Gefallen einfordern",
+		"text": "<b>Sobald aufgedeckt</b>: Rhino treibt den Plan mit +2 PLA voran. Falls Rhino nicht im Spiel ist, durchsuche das Begegnungsdeck und den Ablagestapel nach dem Schergen Rhino und bringe ihn mit dir im Kampf ins Spiel. <i>(Mische.)</i>"
 	},
 	{
 		"code": "27130",
-		"name": "Now or Never"
+		"name": "Jetzt oder nie",
+		"text": "Wagnis.\n<b>Sobald aufgedeckt</b>: Wähle:\n• Platziere 1 Beschleunigungsmarker auf dem Hauptplan.\n• Erschöpfe einen Charakter unter deiner Kontrolle und gib 1 beliebige Ressource aus."
 	},
 	{
 		"code": "27131",
-		"name": "Common Criminal",
-		"traits": "Criminal."
+		"name": "Gewöhnliche Kriminelle",
+		"text": "Nachrüsten.\n<b>Alter Ego — Aktion</b>: Gib eine [physical]-Ressource aus → füge Gewöhnliche Kriminelle 3 Schaden zu. Falls dieser Scherge auf diese Weise besiegt wird, wähle: Ziehe entweder 1 Karte oder entferne 3 Bedrohung von einem Nebenplan.",
+		"traits": "Krimineller."
 	},
 	{
 		"code": "27132",
-		"name": "Friends and Family"
+		"flavor": "\"Du musst tun, was du tun musst, das weiß ich. Und ich werde dich nicht davon abhalten. Aber du kannst mich nicht davon abhalten, mir Sorgen um mein Baby zu machen.\" — Ronnie Williams",
+		"name": "Freunde und Familie",
+		"text": "Solange du in Heldengestalt bist, erhöhe die Ressourcenkosten jedes Ereignisses, das du spielst, um 1.\n<b>Alter Ego — Aktion</b>: Lege 1 identitätsspezifische Karte von deiner Hand ab → lege diese Verpflichtung ab."
 	},
 	{
 		"code": "27133",
-		"name": "Volunteer Work"
+		"name": "Freiwilligenarbeit",
+		"text": "Du kannst gegen diesen Plan keinen Widerstand leisten.\n<b>Alter Ego — Aktion</b>: Gib 2 beliebige Ressourcen aus → entferne Bedrohung in Höhe des ERH-Wertes deines Alter Egos von diesem Plan. Falls deine Identität das Merkmal [[ZIVILIST]] hat, ziehe 1 Karte."
 	},
 	{
 		"code": "27134",
-		"name": "\"Threat or Menace?\""
+		"flavor": "\"Ich weiß es und Sie wissen es! Spinnenmenschen sind nichts als lausige Gauner! Wenn man sein Gesicht verstecken muss, führt man ganz sicher nichts Gutes im Schilde.\" — J. Jonah Jameson",
+		"name": "\"Gefahr oder Bedrohung?\"",
+		"text": "<b>Sobald aufgedeckt</b>: Du darfst deine Gestalt wechseln. Falls du in Heldengestalt bist, platziere 2 Bedrohung auf dem Hauptplan. Falls du in Alter-Ego-Gestalt bist, kannst du deine Gestalt während deines nächsten Zuges nicht wechseln."
 	},
 	{
 		"code": "27135",
-		"name": "Loose Ends"
+		"name": "Unerledigte Dinge",
+		"text": "<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck, den Ablagestapel, die beiseitegelegten Karten und die aus dem Spiel entfernten Karten nach einem Exemplar deiner Verpflichtung. Dann decke sie auf. Falls du während des Aufdeckens in deine Alter-Ego-Gestalt wechselst, lege 1 zufällige Karte von deiner Hand ab. Falls deine Verpflichtung nicht auf diese Weise aufgedeckt wurde, erhält diese Karte Nachrüsten."
 	},
 	{
 		"code": "27136",
-		"name": "Advanced Glider",
-		"traits": "Item. Tech."
+		"name": "Verbesserter Gleiter",
+		"text": "Hänge diese Karte an den Schurken an.\n<b>Erzwungene Reaktion</b>: Nachdem der Schurke mit diesem Anhang gegen dich aktiviert worden ist, wird er ein weiteres Mal gegen dich aktiviert. (Nur ein Mal pro Runde pro Spieler.)\n<b>Held — Aktion</b>: Lege [[Angriff]]-Karten mit Ressourcenkosten von insgesamt 3 oder mehr von deiner Hand ab → lege diese Karte ab.",
+		"traits": "Gegenstand. Tech."
 	},
 	{
 		"code": "27137",
-		"name": "Concussive Bombs",
-		"traits": "Tech. Weapon."
+		"flavor": "Die erzeugte Erschütterungskraft ist stark genug, um Stahl zu brechen.",
+		"name": "Erschütterungsbomben",
+		"text": "Hänge diese Karte an den Schurken an.\nAnwendungen (2 Bombenmarker).\n[star] <b>Erzwungene Reaktion</b>: Nachdem der Schurke dich angegriffen hat, entferne 1 Bombenmarker von hier → erschöpfe 1 Upgrade und 1 Vorteil unter deiner Kontrolle.",
+		"traits": "Tech. Waffe."
 	},
 	{
 		"code": "27138",
-		"name": "Incendiary Bombs",
-		"traits": "Tech. Weapon."
+		"flavor": "Gefüllt mit hochentzündlichem Material, das eine sengende Hitze erzeugt.",
+		"name": "Brandbomben",
+		"text": "Hänge diese Karte an den Schurken an.\nAnwendungen (2 Bombenmarker).\n[star] <b>Erzwungene Reaktion</b>: Nachdem der Schurke dich angegriffen hat, entferne 1 Bombenmarker von hier → nimm 2 indirekten Schaden.",
+		"traits": "Tech. Waffe."
 	},
 	{
 		"code": "27139",
-		"name": "Smoke Bombs",
-		"traits": "Tech. Weapon."
+		"flavor": "Der dichte, giftige Rauch dieser Bomben kann selbst die härtesten Gegner schnell außer Gefecht setzen.",
+		"name": "Rauchbomben",
+		"text": "Hänge diese Karte an den Schurken an.\nAnwendungen (2 Bombenmarker).\n[star] <b>Erzwungene Reaktion</b>: Nachdem der Schurke dich angegriffen hat, entferne 1 Bombenmarker von hier → lege das Ereignis mit den niedrigsten Kosten von deiner Hand ab.",
+		"traits": "Tech. Waffe."
 	},
 	{
 		"code": "27140",
-		"name": "Limitless Supply"
+		"flavor": "Norman Osborn hat fleißig Technik-Ausrüstung gebastelt und gebunkert. Er und seine Verbündeten haben nun ein enormes Arsenal an Gadgets und Waffen zur Verfügung.",
+		"name": "Unbegrenzter Vorrat",
+		"text": "Jeder [[Tech]]-Anhang erhält Nachrüsten."
 	},
 	{
 		"code": "27141",
-		"name": "Remote Navigation"
+		"name": "Fernsteuerung",
+		"text": "<b>Sobald aufgedeckt</b>: Falls Verbesserter Gleiter im Spiel ist, wird der Schurke gegen dich aktiviert. Falls er nicht im Spiel ist, durchsuche das Begegnungsdeck und den Ablagestapel nach Verbesserter Gleiter und decke ihn auf.\n<hr />\n[star] <b>Boost</b>: Gib dem Schurken für diese Aktivierung 2 zusätzliche Boost-Karten."
 	},
 	{
 		"code": "27142",
-		"name": "Life-Size Decoy"
+		"name": "Lebensgroßer Köder",
+		"text": "Im Expertenmodus erhält Lebensgroßer Köder Zähigkeit.\nDer Spieler im Kampf mit diesem Schergen kann keinen Widerstand gegen Nebenpläne leisten.\n<hr />\n[star] <b>Boost</b>: Bringe diesen Schergen mit dir im Kampf ins Spiel."
 	},
 	{
 		"code": "27143",
-		"name": "Coordinated Effort"
+		"name": "Koordiniertes Vorgehen",
+		"text": "Jeder Gegner erhält 1 Beschleunigungssymbol ([acceleration]).\n<hr />\n[star] <b>Boost</b>: Platziere 1 Bedrohung auf jedem Plan. (Platziere im Expertenmodus 1 zusätzliche Bedrohung auf dem Hauptplan.)"
 	},
 	{
 		"code": "27144",
-		"name": "Hidden in Shadow"
+		"name": "Im Schatten verborgen",
+		"text": "Jeder Gegner erhält 1 Gefahrensymbol ([hazard]).\n<hr/>\n[star] <b>Boost</b>: Füge jedem Spieler 1 indirekten Schaden zu. (Füge im Expertenmodus dem Startspieler 1 zusätzlichen indirekten Schaden zu.)"
 	},
 	{
 		"code": "27145",
-		"name": "Teamwork Makes the Dream Work"
+		"name": "Traumhaftes Teamwork",
+		"text": "Jeder Gegner bekommt +1 PLA und +1 ANG.\n<hr />\n[star] <b>Boost</b>: Im Expertenmodus bekommt diese Karte für diese Aktivierung +2 Boost-Symbole ([boost][boost])."
 	},
 	{
 		"code": "27146",
-		"name": "From Every Direction"
+		"flavor": "Die Dunkelheit tanzt mit finsteren Absichten.",
+		"name": "Aus allen Richtungen",
+		"text": "Im Expertenmodus erhält diese Karte Nachrüsten.\n<b>Sobald aufgedeckt</b>: Platziere für jeden Gegner im Spiel 1 Bedrohung auf dem Hauptplan."
 	},
 	{
 		"code": "27147",
-		"name": "Arm Cannon",
-		"traits": "Tech. Weapon."
+		"name": "Armkanone",
+		"text": "Nachrüsten.\nHänge diese Karte an den Schurken an.\n[star] Die Angriffe des Schurken mit diesem Anhang erhalten Overkill und Durchdringend.\n<b>Held — Aktion</b>: Lege das Upgrade mit den höchsten Kosten unter deiner Kontrolle ab → lege diese Karte ab.",
+		"traits": "Tech. Waffe."
 	},
 	{
 		"code": "27148",
-		"name": "Ionic Boots",
-		"traits": "Item. Tech."
+		"name": "Ionenstiefel",
+		"text": "Nachrüsten.\nHänge diese Karte an den Schurken an.\n[star] <b>Erzwungene Reaktion</b>: Nachdem der Schurke mit diesem Anhang deine Identität angegriffen und dir Schaden zugefügt hat, platziere 2 Bedrohung auf dem Hauptplan.\n<b>Held — Aktion</b>: Gib [energy][mental][physical]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Gegenstand. Tech."
 	},
 	{
 		"code": "27149",
-		"name": "Kinetic Armor",
-		"traits": "Armor. Tech."
+		"name": "Kinetische Rüstung",
+		"text": "Nachrüsten.\nHänge diese Karte an den Schurken an.\nDer Schurke mit diesem Anhang erhält Vergeltung 1.\n<b>Held — Aktion</b>: Nimm 3 indirekten Schaden → lege diese Karte ab.",
+		"traits": "Rüstung. Tech."
 	},
 	{
 		"code": "27150",
-		"name": "Neocarbon Scales",
-		"traits": "Armor. Tech."
+		"name": "Neocarbon-Schuppenpanzer",
+		"text": "Nachrüsten.\nHänge diese Karte an den Schurken an.\nSenke die Menge an Schaden, die der Schurke mit diesem Anhang durch jeden Angriff nimmt, um 1.\n<b>Held — Aktion</b>: Gib dem Schurken eine Zäh-Statuskarte und 1 verdeckte Boost-Karte → lege diese Karte ab.",
+		"traits": "Rüstung. Tech."
 	},
 	{
 		"code": "27151",
-		"name": "Spiked Gauntlet",
-		"traits": "Tech. Weapon."
+		"name": "Stachelhandschuh",
+		"text": "Nachrüsten.\nHänge diese Karte an den Schurken an.\n<b>Held — Aktion</b>: Der Schurke greift dich an. Nachdem der Angriff beendet ist und falls deine Identität durch den Angriff keinen Schaden genommen hat, lege diese Karte ab.",
+		"traits": "Tech. Waffe."
 	},
 	{
 		"code": "27152",
-		"name": "Tracking Display",
-		"traits": "Item. Tech."
+		"name": "Zielverfolgungsvisier",
+		"text": "Nachrüsten.\nHänge diese Karte an den Schurken an.\n[star] Charaktere können nicht gegen die Angriffe des Schurken mit diesem Anhang verteidigen.\n<b>Held — Aktion</b>: Erschöpfe einen Charakter unter deiner Kontrolle und lege 1 zufällige Karte von deiner Hand ab → lege diese Karte ab.",
+		"traits": "Gegenstand. Tech."
 	},
 	{
 		"code": "27153",
-		"name": "Induced Panic",
+		"name": "Ausgelöste Panik",
+		"text": "Hänge diese Karte an deine Identität an.\nDu kannst ausgelöste Fähigkeiten <i>(mit <b>fett gedruckten</b> Timing-Auslösern)</i> im aufgedruckten Textfeld deines Helden nicht abhandeln.\n<b>Alter Ego — Aktion</b>: Lege 1 zufällige identitätsspezifische Karte von deiner Hand ab → lege diese Karte ab.",
 		"traits": "Illusion."
 	},
 	{
 		"code": "27154",
-		"name": "Evil Doppelgänger",
+		"name": "Böser Doppelgänger",
+		"text": "Böser Doppelgänger bekommt +X PLA und +X ANG. X ist die Anzahl der identitätsspezifischen Karten auf der Hand des Spielers, mit dem dieser Scherge im Kampf ist.\n<hr />\n[star] <b>Boost</b>: Ziehe 3 Karten. Lege 3 zufällige Karten von deiner Hand ab.",
 		"traits": "Illusion."
 	},
 	{
 		"code": "27155",
-		"name": "Fool's Paradise"
+		"name": "Wolkenkuckucksheim",
+		"text": "Sieg 1.\nJede Identität bekommt +2 Handlimit."
 	},
 	{
 		"code": "27156",
-		"name": "Weakness from Within"
+		"flavor": "Als Meister der Ängste erhält Mysterio selbst durch das kleinste Zucken einen Einblick in die Phobien seines Opfers.",
+		"name": "Innere Schwäche",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere hier für jede Karte auf deiner Hand 1 zusätzliche Bedrohung."
 	},
 	{
 		"code": "27157",
-		"name": "Deepest Fears"
+		"name": "Tiefste Ängste",
+		"text": "Wagnis.\n<b>Sobald aufgedeckt</b>: Lege so viele Karten von deinem Deck ab, wie du Karten auf deiner Hand hast. Falls auf diese Weise mindestens 1 identitätsspezifische Karte abgelegt wurde, platziere 1 Bedrohung auf dem Hauptplan. Falls auf diese Weise keine identitätsspezifische Karte abgelegt wurde, nimm 1 Schaden."
 	},
 	{
 		"code": "27158",
+		"flavor": "\"Jetzt seht zu, wie ich eine Spinne in meinem eigenen Netz fange — in einem Netz aus meinen neu erfundenen Armen!\"",
 		"name": "Doctor Octopus",
-		"traits": "Elite. Genius."
+		"text": "Anstacheln 2. Schurkisch.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Doctor Octopus gegen dich aktiviert worden ist, platziere 1 Bedrohung auf jedem Plan.",
+		"traits": "Elite. Genie."
 	},
 	{
 		"code": "27159",
+		"flavor": "\"Mit meiner großen Kraft kann mich nichts aufhalten!\"",
 		"name": "Electro",
-		"traits": "Criminal. Elite."
+		"text": "Schurkisch. Vergeltung 1.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Electro dich in einen Kampf verwickelt hat oder gegen dich aktiviert worden ist, lege Karten von deinem Deck ab, bis du eine [energy]- oder [wild]-Ressource ablegst.",
+		"traits": "Elite. Krimineller."
 	},
 	{
 		"code": "27160",
+		"flavor": "\"Du kannst dir nicht vorstellen, wie sehr ich das hier genießen werde.\"",
 		"name": "Hobgoblin",
-		"traits": "Aerial. Elite."
+		"text": "Patrouille. Schurkisch.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Hobgoblin dich angegriffen hat, nimm 2 indirekten Schaden.",
+		"traits": "Elite. Fliegend."
 	},
 	{
 		"code": "27161",
-		"name": "Kraven the Hunter",
+		"flavor": "\"Meine Messer — und Fähigkeiten — sind gewetzt.\"",
+		"name": "Kraven der Jäger",
+		"text": "Schurkisch. Standhaft.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Kraven der Jäger einen Charakter unter deiner Kontrolle angegriffen und ihm Schaden zugefügt hat, lege 1 Upgrade oder Vorteil unter deiner Kontrolle ab.",
 		"traits": "Elite."
 	},
 	{
 		"code": "27162",
+		"flavor": "\"Spider-Mans letzter Kampf? Will ich um nichts in der Welt verpassen.\"",
 		"name": "Scorpion",
-		"traits": "Brute. Elite."
+		"text": "Schurkisch. Zähigkeit.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Scorpion einen Charakter angegriffen und ihm Schaden zugefügt hat, betäube den Charakter. Falls er bereits betäubt ist, füge ihm 2 Schaden zu.",
+		"traits": "Elite. Schläger."
 	},
 	{
 		"code": "27163",
+		"flavor": "\"Niemand hasst den Wandkrabbler so sehr wie ich!\"",
 		"name": "Vulture",
-		"traits": "Aerial. Elite."
+		"text": "Erstschlag. Schurkisch.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Vulture gegen dich aktiviert worden ist, lege 1 zufällige Karte von deiner Hand ab.",
+		"traits": "Elite. Fliegend."
 	},
 	{
 		"code": "27164",
-		"name": "Improvised Weapons"
+		"name": "Improvisierte Waffen",
+		"text": "Hänge diese Karte an den Schurken an.\n<b>Held — Aktion</b>: Gib [energy] [mental] [physical]-Ressourcen aus → lege diese Karte ab."
 	},
 	{
 		"code": "27165",
-		"name": "Violent Tendencies",
-		"traits": "Condition."
+		"flavor": "\"Mmm, Gehirn ...\"",
+		"name": "Hang zur Gewalt",
+		"text": "Hänge diese Karte an den Schurken an.\n<b>Erzwungene Reaktion</b>: Nachdem der Schurke mit diesem Anhang durch einen Angriff eine beliebige Menge an Schaden genommen hat, gib ihm 1 verdeckte Boost-Karte. Falls ihm der Angriff 3 oder mehr Schaden zugefügt hat, lege diese Karte ab.",
+		"traits": "Zustand."
 	},
 	{
 		"code": "27166",
-		"name": "Webbed Up",
-		"traits": "Condition."
+		"name": "Eingesponnen",
+		"text": "Hänge diese Karte an deine Identität an.\n<b>Erzwungene Unterbrechung</b>: Sobald dein Held angreifen würde, lege stattdessen Eingesponnen ab. Dann wirst du betäubt.\n<hr />\n[star] <b>Boost</b>: Du wirst betäubt. Falls du bereits betäubt bist, nimm 2 Schaden.",
+		"traits": "Zustand."
 	},
 	{
 		"code": "27167",
-		"name": "Enraged Symbiote",
-		"traits": "Symbiote."
+		"name": "Erzürnter Symbiont",
+		"text": "Patrouille. Wache.\n<hr />\n[star] <b>Boost</b>: Bringe Erzürnter Symbiont mit dir im Kampf ins Spiel.",
+		"traits": "Symbiont."
 	},
 	{
 		"code": "27168",
-		"name": "Swinging Assault"
+		"flavor": "\"Lernt ihr Verlierer denn nie was?!\" — Venom",
+		"name": "Schwingender Angriff",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Wechsle in deine Heldengestalt. Der Schurke greift dich an.\n<b>Sobald aufgedeckt (Held)</b>: Der Schurke greift dich an. Gib dem Schurken für diese Aktivierung 1 zusätzliche Boost-Karte."
 	},
 	{
 		"code": "27169",
-		"name": "Unstable Sentience"
+		"name": "Instabiles Bewusstsein",
+		"text": "Nachrüsten.\n<b>Sobald aufgedeckt</b>: Gib dem Schurken 1 verdeckte Boost-Karte.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, bekommt diese Karte für diesen Angriff +2 Boost-Symbole ([boost][boost]) und der Angriff erhält Overkill."
 	},
 	{
 		"code": "27170",
-		"name": "Delusion of Collusion",
+		"name": "Täuschungswahn",
+		"text": "Hänge diese Karte an deine Identität an.\nDu kannst Verbündete oder [[PERSON]]-Vorteile unter deiner Kontrolle nicht spielbereit machen.\n<b>Alter Ego — Aktion</b>: Lege einen Verbündeten oder [[PERSON]]-Vorteil unter deiner Kontrolle ab → lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Falls ein Verbündeter durch diesen Angriff besiegt wird, nimm indirekten Schaden in Höhe seiner aufgedruckten Kosten.",
 		"traits": "Illusion."
 	},
 	{
 		"code": "27171",
-		"name": "Manipulated Mind",
+		"name": "Manipulierter Verstand",
+		"text": "Behandle den Verbündeten mit diesem Anhang wie einen Schergen mit leerem Textfeld <i>(mit Ausnahme von [[MERKMALEN]])</i>. Der PLA-Wert des Schergen mit diesem Anhang entspricht seinem aufgedruckten WID-Wert und er nimmt keinen Folgeschaden.\n<b>Sobald aufgedeckt</b>: Hänge diese Karte an den Verbündeten unter deiner Kontrolle mit den niedrigsten Kosten an. Falls du das nicht kannst, erhält diese Karte Nachrüsten.",
 		"traits": "Illusion."
 	},
 	{
 		"code": "27172",
-		"name": "Old Grudge",
+		"name": "Alter Groll",
+		"text": "Der Scherge mit diesem Anhang bekommt +1 Lebenspunkt.\n<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck, den Ablagestapel und die beiseitegelegten Karten nach deinem Erzfeind-Schergen. Decke ihn dann auf und hänge Alter Groll an ihn an. <i>(Mische.)</i>\n<hr />\n[star] <b>Boost</b>: Füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.",
 		"traits": "Illusion."
 	},
 	{
 		"code": "27173",
-		"name": "Analysis Paralysis"
+		"name": "Analyse-Paralyse",
+		"text": "<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck, den Ablagestapel und die beiseitegelegten Karten nach deinem Erzfeind-Nebenplan. Decke ihn dann auf. Platziere hier X zusätzliche Bedrohung. X ist die Menge an Bedrohung auf jenem Nebenplan."
 	}
 ]
