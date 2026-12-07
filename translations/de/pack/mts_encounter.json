@@ -2,40 +2,40 @@
 	{
 		"code": "21026",
 		"name": "Kontrollverlust",
-		"text": "<b>Gib dies dem Spieler von Monica Rambeau.</b>\nDu kannst die Energiegestalt nicht wechseln.\n<b>Alter-Ego Aktion</b>: Erschöpfe Monica Rambeau → entferne Kontrollverlust aus dem Spiel."
+		"text": "<b><i>Gib dies dem Spieler von Monica Rambeau.</i></b>\nDu kannst die Energiegestalt nicht wechseln.\n<b>Alter Ego — Aktion</b>: Erschöpfe Monica Rambeau → entferne Kontrollverlust aus dem Spiel."
 	},
 	{
 		"code": "21027",
 		"name": "Radioactive Man",
-		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Radioactive Man gegen dich aktiviert worden ist, füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.\n<hr />\n[star] <b>Boost</b>: Füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Radioactive Man gegen dich aktiviert worden ist, füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.\n<i>(Spectrums Erzfeind-Scherge)</i>\n<hr />\n[star] <b>Boost</b>: Füge jedem Charakter unter deiner Kontrolle 1 Schaden zu.",
 		"traits": "Elite. Genie."
 	},
 	{
 		"code": "21028",
-		"flavor": "<b>Radioactive Man nutzt seine Kraft, um einen Atomreaktor zu überlasten!</b>",
+		"flavor": "Radioactive Man nutzt seine Kraft, um einen Atomreaktor zu überlasten!",
 		"name": "Kernschmelze",
 		"text": "<b>Sobald besiegt</b>: Füge jedem befreundeten Charakter im Spiel 1 Schaden zu."
 	},
 	{
 		"code": "21029",
 		"name": "Kräfte aufzehren",
-		"text": "Hänge diese Karte an deine Identität an.\n<b>Erzwungene Reaktion:</b>Nachdem dein Zug beendet ist, nimm 1 Schaden.\n<b>Alter-Ego Aktion</b>: Gib [energy][energy] Ressourcen aus → lege diese Karte ab."
+		"text": "Hänge diese Karte an deine Identität an.\n<b>Erzwungene Reaktion</b>: Nachdem dein Zug beendet ist, nimm 1 Schaden.\n<b>Alter Ego — Aktion</b>: Gib [energy][energy]-Ressourcen aus → lege diese Karte ab."
 	},
 	{
 		"code": "21030",
-		"flavor": "\"Du kannst diesen Kampf nicht gewinnen.\" -- Radioactive Man",
-		"name": "Radioactive Explosion",
-		"text": "<b>Sobald aufgedeckt (Alter-Ego)</b>: Platziere 2 Bedrohung auf dem Hauptplan.\n<b>Sobald aufgedeckt (Held)</b>: Nimm 2 Schaden."
+		"flavor": "\"Du kannst diesen Kampf nicht gewinnen.\" — Radioactive Man",
+		"name": "Radioaktive Explosion",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Platziere 2 Bedrohung auf dem Hauptplan.\n<b>Sobald aufgedeckt (Held)</b>: Nimm 2 Schaden."
 	},
 	{
 		"code": "21066",
 		"name": "Regenerationszyklus",
-		"text": "<b>Gib diese Karte dem Spieler von Adam Warlock.</b>\nDu darfst deine Identität auf deine Alter-Ego-Seite umdrehen. Wähle eines:\n-Erschöpfe dein Alter Ego → entferne diese Verpflichtung aus dem Spiel.\n-Lege die obersten 5 Karten deines Decks ab. Platziere für jeden auf diese Weise abgelegten unterschiedlichen Aspekt 1 Bedrohung auf dem Hauptplan. Lege diese Verpflichtung ab."
+		"text": "<b><i>Gib diese Karte dem Spieler von Adam Warlock.</i></b>\nDu darfst deine Identität auf deine Alter-Ego-Seite umdrehen. Wähle eines:\n• Erschöpfe dein Alter Ego → entferne diese Verpflichtung aus dem Spiel.\n• Lege die obersten 5 Karten deines Decks ab. Platziere für jeden auf diese Weise abgelegten unterschiedlichen Aspekt 1 Bedrohung auf dem Hauptplan. Lege diese Verpflichtung ab."
 	},
 	{
 		"code": "21067",
 		"name": "Magus",
-		"text": "Erstschlag. Zähigkeit.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Magus gegen dich aktiviert worden ist, lege die obersten 5 Karten deines Decks ab.",
+		"text": "Erstschlag. Zähigkeit.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Magus gegen dich aktiviert worden ist, lege die obersten 5 Karten deines Decks ab.\n<i>(Adam Warlocks Erzfeind-Scherge.)</i>",
 		"traits": "Elite. Mystiker."
 	},
 	{
@@ -45,9 +45,9 @@
 	},
 	{
 		"code": "21069",
-		"name": "Zealot der Wahrheit",
+		"name": "Zelot der Wahrheit",
 		"text": "Vom Nebenplan Kirche der universellen Wahrheit kann keine Bedrohung entfernt werden.\n<hr />\n[star] <b>Boost</b>: Bringe Zelot der Wahrheit mit dir im Kampf ins Spiel.",
-		"traits": "Mystiker"
+		"traits": "Mystiker."
 	},
 	{
 		"code": "21070",
@@ -56,172 +56,200 @@
 	},
 	{
 		"code": "21071",
-		"flavor": "<b><i>\"Your powers are quaint. Let me show you real magic.\"</i></b>",
+		"flavor": "<b><i>\"Deine Kräfte sind lächerlich. Lass mich dir wahre Magie zeigen.\"</i></b>",
 		"name": "Ebony Maw",
-		"text": "[star]<b>Forced Interrupt:</b> When Ebony Maw activates against you, remove an invocation counter from each [[Spell]] card in your play area.",
-		"traits": "Black Order. Mystic."
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Ebony Maw gegen dich aktiviert wird, entferne einen Beschwörungsmarker von jeder [[Zauber]]-Karte in deiner Spielzone.",
+		"traits": "Black Order. Mystiker."
 	},
 	{
 		"code": "21072",
 		"name": "Ebony Maw",
-		"text": "[star]<b>Forced Interrupt:</b> When Ebony Maw activates against you, remove an invocation counter from each [[Spell]] card in your play area.\n<b>When Revealed:</b> Each player discards cards from the top of the encounter deck until they discard a [[Spell]] card and puts that card into play in their play area.",
-		"traits": "Black Order. Mystic."
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Ebony Maw gegen dich aktiviert wird, entferne einen Beschwörungsmarker von jeder [[Zauber]]-Karte in deiner Spielzone.\n<b>Sobald aufgedeckt</b>: Jeder Spieler legt Karten vom Begegnungsdeck ab, bis er eine [[Zauber]]-Karte ablegt, und bringt die Karte in seiner Spielzone ins Spiel.",
+		"traits": "Black Order. Mystiker."
 	},
 	{
 		"code": "21073",
 		"name": "Ebony Maw",
-		"text": "[star]<b>Forced Interrupt:</b> When Ebony Maw activates against you, remove an invocation counter from each [[Spell]] card in your play area.\n<b>When Revealed:</b> Each player discards cards from the top of the encounter deck until they discard a [[Spell]] card and puts that card into play in their play area.",
-		"traits": "Black Order. Mystic."
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Ebony Maw gegen dich aktiviert wird, entferne einen Beschwörungsmarker von jeder [[Zauber]]-Karte in deiner Spielzone.\n<b>Sobald aufgedeckt</b>: Jeder Spieler legt Karten vom Begegnungsdeck ab, bis er eine [[Zauber]]-Karte ablegt, und bringt die Karte in seiner Spielzone ins Spiel.",
+		"traits": "Black Order. Mystiker."
 	},
 	{
+		"back_link": "21074b",
 		"code": "21074a",
-		"name": "Attack on Knowhere",
-		"text": "<b>Contents:</b> Ebony Maw (I) and Ebony Maw (II). <i>(Ebony Maw (II) and Ebony Maw (III) instead for expert mode.)</i> Ebony Maw and Standard encounter sets. Two modular encounter set <i>(Armies of Titan and Black Order).</i>"
+		"flavor": "<i>Ebony Maw führt einen Angriff gegen Knowhere an, um den dort verwahrten Machtstein zu erbeuten.</i>",
+		"name": "Überfall auf Knowhere",
+		"text": "<b>Inhalt</b>: Ebony Maw (I) und (II) (stattdessen Ebony Maw (II) und (III) im Expertenmodus). \"Ebony Maw\"- und Standard-Begegnungssets. Zwei modulare Begegnungssets (Armeen von Titan und Black Order)."
 	},
 	{
 		"code": "21074b",
-		"name": "Attack on Knowhere",
-		"text": "<b>When Revealed:</b> Each player discards cards from the top of the encounter deck until they discard a [[Spell]] card and puts that card into play in their play area. Shuffle the encounter discard pile into the encounter deck."
+		"name": "Überfall auf Knowhere",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Spieler legt Karten vom Begegnungsdeck ab, bis er eine [[Zauber]]-Umgebung ablegt, und bringt sie in seiner Spielzone ins Spiel. Mische den Begegnungs-Ablagestapel in das Begegnungsdeck."
 	},
 	{
+		"back_link": "21075b",
 		"code": "21075a",
-		"name": "The Power Stone",
-		"text": "<b>When Revealed:</b> Shuffle the encounter discard pile into the encounter deck. Each player discards cards from the top of the encounter deck until they discard a [[Spell]] card and puts that card into play in their play area."
+		"name": "Der Machtstein",
+		"text": "<b>Sobald aufgedeckt</b>: Mische den Begegnungs-Ablagestapel in das Begegnungsdeck. Jeder Spieler legt Karten vom Begegnungsdeck ab, bis er eine [[Zauber]]-Umgebung ablegt, und bringt sie in seiner Spielzone ins Spiel."
 	},
 	{
 		"code": "21075b",
-		"flavor": "<b>Ebony Maw uses his powerful magic to occupy you while his agents search for the Power Stone.</b>",
-		"name": "The Power Stone",
-		"text": "<b>If this stage is completed, the players lose the game.</b>"
+		"flavor": "<b><i>Ebony Maw hält euch mit seiner mächtigen Magie beschäftigt, während seine Agenten nach dem Machtstein suchen.</i></b>",
+		"name": "Der Machtstein",
+		"text": "<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
 	},
 	{
 		"code": "21076",
-		"name": "Fireball",
-		"text": "Surge.\nEnters play with 4 invocation counters on it.\n<b>Forced Response:</b> After the last invocation counter is removed from Fireball, discard it → deal 4 damage to your identity.",
-		"traits": "Spell."
+		"name": "Feuerball",
+		"text": "Nachrüsten.\nDiese Karte kommt mit 4 Beschwörungsmarkern ins Spiel.\n<b>Erzwungene Reaktion</b>: Nachdem der letzte Beschwörungsmarker von Feuerball entfernt worden ist, lege diese Karte ab → füge deiner Identität 4 Schaden zu.",
+		"traits": "Zauber."
 	},
 	{
 		"code": "21077",
 		"name": "Manipulation",
-		"text": "Surge.\nEnters play with 2 invocation counters on it.\n<b>Forced Response:</b> After the last invocation counter is removed from Manipulation, discard it → discard 1 card at random from your hand. You are confused.",
-		"traits": "Spell."
+		"text": "Nachrüsten.\nDiese Karte kommt mit 2 Beschwörungsmarkern ins Spiel.\n<b>Erzwungene Reaktion</b>: Nachdem der letzte Beschwörungsmarker von Manipulation entfernt worden ist, lege diese Karte ab → lege 1 zufällige Karte von deiner Hand ab. Du wirst verwirrt.",
+		"traits": "Zauber."
 	},
 	{
 		"code": "21078",
-		"name": "Pacification",
-		"text": "Surge.\nEnters play with 3 invocation counters on it.\n<b>Forced Response:</b> After the last invocation counter is removed from Pacification, discard it → exhaust each upgrade you control. You are stunned.",
-		"traits": "Spell."
+		"name": "Befriedung",
+		"text": "Nachrüsten.\nDiese Karte kommt mit 3 Beschwörungsmarkern ins Spiel.\n<b>Erzwungene Reaktion</b>: Nachdem der letzte Beschwörungsmarker von Befriedung entfernt worden ist, lege diese Karte ab → erschöpfe jedes Upgrade unter deiner Kontrolle. Du wirst betäubt.",
+		"traits": "Zauber."
 	},
 	{
 		"code": "21079",
-		"name": "Rubblestorm",
-		"text": "Surge.\nEnters play with 3 invocation counters on it.\n<b>Forced Response:</b> After the last invocation counter is removed from Rubblestorm, discard it → deal 2 damage to each character you control.",
-		"traits": "Spell."
+		"name": "Geröllsturm",
+		"text": "Nachrüsten.\nDiese Karte kommt mit 3 Beschwörungsmarkern ins Spiel.\n<b>Erzwungene Reaktion</b>: Nachdem der letzte Beschwörungsmarker von Geröllsturm entfernt worden ist, lege diese Karte ab → füge jedem Charakter unter deiner Kontrolle 2 Schaden zu.",
+		"traits": "Zauber."
 	},
 	{
 		"code": "21080",
-		"name": "Agent of Thanos",
-		"text": "<b>When Revealed (Alter-Ego):</b> Place 1 threat on the main scheme for each [[Spell]] environment in your play area. If you place no threat this way, this card gains surge.\n<b>When Revealed (Hero):</b> Deal 1 damage to your hero for each [[Spell]] environment in your play area. If you take no damage this way, this card gains surge."
+		"name": "Agent von Thanos",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Platziere für jede [[Zauber]]-Umgebung in deiner Spielzone 1 Bedrohung auf dem Hauptplan. Falls du auf diese Weise keine Bedrohung platzierst, erhält diese Karte Nachrüsten.\n<b>Sobald aufgedeckt (Held)</b>: Füge deinem Helden für jede [[Zauber]]-Umgebung in deiner Spielzone 1 Schaden zu. Falls du auf diese Weise keinen Schaden nimmst, erhält diese Karte Nachrüsten."
 	},
 	{
 		"code": "21081",
-		"name": "Channeling Trance",
-		"text": "<b>When Revealed:</b> Remove 1 invocation counter from each [[Spell]] environment in your play area. If you have no [[Spell]] environments in your play area, discard cards from the top of the encounter deck until a [[Spell]] environment is discarded. Put that card into play in your play area."
+		"name": "Kanalisierende Trance",
+		"text": "<b>Sobald aufgedeckt</b>: Entferne 1 Beschwörungsmarker von jeder [[Zauber]]-Umgebung in deiner Spielzone. Falls du keine [[Zauber]]-Umgebung in deiner Spielzone hast, lege Karten vom Begegnungsdeck ab, bis du eine [[Zauber]]-Umgebung ablegst. Bringe die Karte in deiner Spielzone ins Spiel."
 	},
 	{
 		"code": "21082",
-		"name": "Abjuration",
-		"text": "Attach to Ebony Maw.\nPrevent all damage to Ebony Maw.\n<b>Forced Response:</b> After Abjuration prevents 2 or more damage from a single attack, discard it."
+		"name": "Widerrufung",
+		"text": "Hänge diese Karte an Ebony Maw an.\nVerhindere allen Schaden, der Ebony Maw zugefügt wird.\n<b>Erzwungene Reaktion</b>: Nachdem Widerrufung 2 oder mehr Schaden von einem einzelnen Angriff verhindert hat, lege diese Karte ab."
 	},
 	{
 		"code": "21083",
-		"flavor": "\"Shh. That's enough from you.\" - Ebony Maw",
-		"name": "Restrained",
-		"text": "Attach to a friendly character with the highest ATK and exhaust it.\nAttached character cannot ready.\n<b>Hero Action:</b> Spend [energy][physical] resources → discard this card."
+		"flavor": "\"Schhh. Ich habe genug von dir.\" — Ebony Maw",
+		"name": "Gebändigt",
+		"text": "Hänge diese Karte an den befreundeten Charakter mit dem höchsten ANG-Wert an und erschöpfe ihn.\nDer Charakter mit diesem Anhang kann nicht spielbereit gemacht werden.\n<b>Held — Aktion</b>: Gib [energy][physical]-Ressourcen aus → lege diese Karte ab."
 	},
 	{
 		"code": "21084",
-		"flavor": "<b><i>The Maw's troops have stormed Knowhere's engine room and set the station to overload.</i></b>",
-		"name": "Reactor Overload",
-		"text": "<b>When Revealed:</b> Each player must choose to either take 2 damage or place 2 threat here."
+		"flavor": "<b><i>Maws Truppen haben den Maschinenraum von Knowhere gestürmt und die Überladung der Station ausgelöst.</i></b>",
+		"name": "Reaktorüberladung",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Spieler muss wählen, ob er entweder 2 Schaden nimmt oder hier 2 Bedrohung platziert."
 	},
 	{
 		"code": "21085",
+		"flavor": "\"Black Dwarf ist ein stumpfsinniger Klotz, aber er hat seinen Nutzen.\" — Thanos",
 		"name": "Black Dwarf",
+		"text": "[star] Black Dwarfs Angriffe erhalten Overkill.",
 		"traits": "Black Order. Elite."
 	},
 	{
 		"code": "21086",
+		"flavor": "\"Man sagt, ich hätte meinen Verstand verloren, doch das macht nichts. Ich kann dafür deinen verschlingen.\"",
 		"name": "Supergiant",
+		"text": "Erstschlag.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Supergiant einen Charakter angegriffen und ihm Schaden zugefügt hat, wird der Charakter betäubt.",
 		"traits": "Black Order. Elite."
 	},
 	{
 		"code": "21087",
-		"name": "The Black Order"
+		"flavor": "Thanos hat die gefährlichsten Söldner der Galaxie für die Black Order rekrutiert.",
+		"name": "Die Black Order",
+		"text": "Solange ein [[BLACK ORDER]]-Scherge im Spiel ist, kann von diesem Nebenplan keine Bedrohung entfernt werden."
 	},
 	{
 		"code": "21088",
-		"name": "Blood to Spare"
+		"name": "Genug Blut für alle",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Scherge im Kampf mit einem Spieler wird gegen den Spieler aktiviert. Jeder Spieler, der nicht mit einem Schergen im Kampf ist, durchsucht das Begegnungsdeck und den Ablagestapel nach einem [[BLACK ORDER]]-Schergen und bringt ihn mit sich im Kampf ins Spiel. Mische das Begegnungsdeck."
 	},
 	{
 		"code": "21089",
-		"name": "Black Order Infantry",
+		"name": "Black-Order-Infanterie",
+		"text": "Wache.\n<b>Sobald besiegt</b>: Gib dem Schurken eine Zäh-Statuskarte.\n<hr />\n[star] <b>Boost</b>: Gib dem Schurken eine Zäh-Statuskarte.",
 		"traits": "Black Order."
 	},
 	{
 		"code": "21090",
+		"flavor": "Outrider sind gentechnisch veränderte Kreaturen, die ihrem Schöpfer völlig ergeben sind.",
 		"name": "Outrider",
+		"text": "<b>Sobald aufgedeckt</b>: Lege 1 zufällige Karte von deiner Hand ab.\n<hr />\n[star] <b>Boost</b>: Lege 1 zufällige Karte von deiner Hand ab.",
 		"traits": "Black Order."
 	},
 	{
 		"code": "21091",
-		"name": "Landing Craft"
+		"name": "Landefähre",
+		"text": "<b>Sobald besiegt</b>: Lege Karten vom Begegnungsdeck ab, bis ein Scherge abgelegt wird. Bringe den Schergen mit dem Spieler im Kampf ins Spiel, der diesen Plan besiegt hat."
 	},
 	{
 		"code": "21092",
 		"name": "Proxima Midnight",
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Proxima Midnight dich angreift, wähle: Füge entweder dem Avengers Tower 1 Schaden zu oder Proxima Midnight bekommt für diesen Angriff +2 ANG.\n<b>Proxima Midnight kann nicht besiegt werden, solange Corvus Glaive noch Lebenspunkte hat.</b>",
 		"traits": "Black Order."
 	},
 	{
 		"code": "21093",
 		"name": "Proxima Midnight",
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Proxima Midnight dich angreift, wähle: Füge entweder dem Avengers Tower 1 Schaden zu oder Proxima Midnight bekommt für diesen Angriff +2 ANG.\n<b>Proxima Midnight kann nicht besiegt werden, solange Corvus Glaive noch Lebenspunkte hat.</b>",
 		"traits": "Black Order."
 	},
 	{
 		"code": "21094",
 		"name": "Proxima Midnight",
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Proxima Midnight dich angreift, wähle: Füge entweder dem Avengers Tower 1 Schaden zu oder Proxima Midnight bekommt für diesen Angriff +2 ANG.\n<b>Proxima Midnight kann nicht besiegt werden, solange Corvus Glaive noch Lebenspunkte hat.</b>",
 		"traits": "Black Order."
 	},
 	{
 		"code": "21095",
 		"name": "Corvus Glaive",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Corvus Glaive einen unverteidigten Angriff durchgeführt hat, lege die oberste Karte des Begegnungsdecks ab → füge dem Avengers Tower für jedes Boost-Symbol ([boost]) auf der Karte 1 Schaden zu.\n<b>Corvus Glaive kann nicht besiegt werden, solange Proxima Midnight noch Lebenspunkte hat.</b>",
 		"traits": "Black Order."
 	},
 	{
 		"code": "21096",
 		"name": "Corvus Glaive",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Corvus Glaive einen unverteidigten Angriff durchgeführt hat, lege die oberste Karte des Begegnungsdecks ab → füge dem Avengers Tower für jedes Boost-Symbol ([boost]) auf der Karte 1 Schaden zu.\n<b>Corvus Glaive kann nicht besiegt werden, solange Proxima Midnight noch Lebenspunkte hat.</b>",
 		"traits": "Black Order."
 	},
 	{
 		"code": "21097",
 		"name": "Corvus Glaive",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Corvus Glaive einen unverteidigten Angriff durchgeführt hat, lege die oberste Karte des Begegnungsdecks ab → füge dem Avengers Tower für jedes Boost-Symbol ([boost]) auf der Karte 1 Schaden zu.\n<b>Corvus Glaive kann nicht besiegt werden, solange Proxima Midnight noch Lebenspunkte hat.</b>",
 		"traits": "Black Order."
 	},
 	{
+		"back_link": "21098b",
 		"code": "21098a",
-		"name": "Under Siege"
+		"name": "Belagerung",
+		"text": "<b>Inhalt</b>: Proxima Midnight (I) und (II) <i>(stattdessen Proxima Midnight (II) und (III) im Expertenmodus)</i>. Corvus Glaive (I) und (II) <i>(stattdessen Corvus Glaive (II) und (III) im Expertenmodus)</i>. Turmverteidigung- und Standard-Sets. Ein modulares Begegnungsset <i>(Armeen von Titan)</i>.\n<b>Spielaufbau</b>: Decke Abschnitt 2A auf und bringe ihn neben diesem Plan ins Spiel, sodass zwei Hauptpläne und zwei Schurken im Spiel sind."
 	},
 	{
 		"code": "21098b",
-		"name": "Under Siege"
+		"flavor": "Proxima Midnight führt die Black Order bei einem direkten Angriff auf den Avengers Tower an.",
+		"name": "Belagerung",
+		"text": "<b><i>Proxima Midnights Plan.</i></b>\n<b>Erzwungene Unterbrechung</b>: Sobald dieser Abschnitt vollendet werden würde, entferne stattdessen alle Bedrohung von hier. Füge dann dem Avengers Tower 6[per_hero] Schaden zu."
 	},
 	{
+		"back_link": "21099b",
 		"code": "21099a",
-		"name": "The Armies of Thanos"
+		"name": "Die Armeen von Thanos",
+		"text": "<b>Sobald aufgedeckt</b>: Bringe die Umgebung Avengers Tower mit der [[FESTUNG]]-Seite nach oben ins Spiel. Bringe den Anhang Konzentrierte Verteidigung an diesen Abschnitt angehängt ins Spiel. Jeder Spieler durchsucht das Begegnungsdeck nach einem Exemplar von Black-Order-Belagerer und bringt ihn mit sich im Kampf ins Spiel. Mische das Begegnungsdeck."
 	},
 	{
 		"code": "21099b",
-		"name": "The Armies of Thanos"
+		"flavor": "Corvus Glaive führt seine Truppen an der Front an. Mit seinem taktischen Genie setzt er die Verteidigung der Avengers effektiv unter Druck.",
+		"name": "Die Armeen von Thanos",
+		"text": "<b><i>Corvus Glaives Plan.</i></b>\n<b>Erzwungene Unterbrechung</b>: Sobald dieser Abschnitt vollendet werden würde, entferne stattdessen alle Bedrohung von hier. Teile dann jedem Spieler 1 verdeckte Begegnungskarte zu."
 	},
 	{
 		"back_text": "",
@@ -230,221 +258,309 @@
 		"traits": "Damaged."
 	},
 	{
+		"back_link": "21100b",
+		"code": "21100a",
+		"name": "Avengers Tower",
+		"text": "Die Regel für einzigartige Karten gilt nicht für den Avengers Tower.\n<b>Erzwungene Reaktion</b>: Nachdem hier Schaden platziert worden ist und falls sich mindestens 9[per_hero] Schaden auf dieser Karte befindet, entferne allen Schaden von hier. Drehe dann den Avengers Tower um.",
+		"traits": "Festung."
+	},
+	{
+		"code": "21100b",
+		"name": "Avengers Tower",
+		"text": "<b>Sobald aufgedeckt</b>: Lege jeden anderen Avengers Tower aus dem Spiel ab.\n<b>Erzwungene Reaktion</b>: Nachdem hier Schaden platziert worden ist und falls sich mindestens 9[per_hero] Schaden auf dieser Karte befindet, verlieren die Spieler das Spiel.",
+		"traits": "Beschädigt."
+	},
+	{
 		"code": "21101",
-		"name": "Focused Defense"
+		"name": "Konzentrierte Verteidigung",
+		"text": "Dauerhaft.\nDer Schurke, der zum Plan mit diesem Anhang gehört, ist der aktive Schurke.\n<b>Erzwungene Reaktion</b>: Nachdem die Spielerphase beendet ist, hänge diese Karte an den anderen Hauptplan an."
 	},
 	{
 		"code": "21102",
-		"name": "Black Order Besieger",
+		"name": "Black-Order-Belagerer",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem Black-Order-Belagerer dich in einen Kampf verwickelt hat, wähle: Füge entweder dem Avengers Tower 1 Schaden zu oder füge deiner Identität 2 Schaden zu.",
 		"traits": "Black Order."
 	},
 	{
 		"code": "21103",
-		"name": "Proxima's Spear",
-		"traits": "Weapon."
+		"name": "Proximas Speer",
+		"text": "Hänge diese Karte an Proxima Midnight an.\n[star] Proxima Midnights Angriffe erhalten Overkill und Durchdringend.\n<b>Held — Aktion</b>: Nimm 1 Schaden und gib [energy] [mental]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Waffe."
 	},
 	{
 		"code": "21104",
-		"name": "Corvus Glaive",
-		"traits": "Weapon."
+		"name": "Corvus' Gleve",
+		"text": "Hänge diese Karte an Corvus Glaive an.\nCorvus Glaive erhält Vergeltung 1.\n<b>Held — Aktion</b>: Nimm 1 Schaden und gib [energy] [physical]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Waffe."
 	},
 	{
 		"code": "21105",
-		"name": "Direct Assault",
-		"traits": "Tactic."
+		"name": "Direkter Angriff",
+		"text": "Hänge diese Karte an den Schurken an, der gerade nicht aktiv ist.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald der Schurke mit diesem Anhang angreift, erhält der Angriff Fernkampf. Falls der Angriff einen Verbündeten besiegt, füge dem Avengers Tower 3 Schaden zu. Lege diese Karte am Ende des Angriffs ab.",
+		"traits": "Taktik."
 	},
 	{
 		"code": "21106",
-		"name": "Proxima's Power"
+		"flavor": "\"Im Namen von Thanos! STIRB!\" — Proxima Midnight",
+		"name": "Proximas Macht",
+		"text": "<b>Sobald aufgedeckt</b>: Proxima Midnight wird gegen dich aktiviert.\n<hr />\n[star] <b>Boost</b>: Addiere für diese Aktivierung den PLA- und ANG-Wert des anderen Schurken zum PLA- und ANG-Wert dieses Schurken."
 	},
 	{
 		"code": "21107",
-		"name": "Corvus's Cunning"
+		"flavor": "\"Dies ist dein Tribut, Thanos.\" — Corvus Glaive",
+		"name": "Corvus' Gerissenheit",
+		"text": "<b>Sobald aufgedeckt</b>: Corvus Glaive wird gegen dich aktiviert.\n<hr />\n[star] <b>Boost</b>: Addiere für diese Aktivierung den PLA- und ANG-Wert des anderen Schurken zum PLA- und ANG-Wert dieses Schurken."
 	},
 	{
 		"code": "21108",
-		"name": "Bound by Blood"
+		"name": "Durch Blut verbunden",
+		"text": "<b>Sobald aufgedeckt</b>: Heile 2 Schaden von jedem Schurken. Gib jedem Schurken eine Zäh-Statuskarte.\n<hr />\n[star] <b>Boost</b>: Heile 2 Schaden vom aktiven Schurken und gib ihm eine Zäh-Statuskarte."
 	},
 	{
 		"code": "21109",
-		"name": "Rain Fire"
+		"name": "Lasst es Feuer regnen",
+		"text": "<b>Sobald aufgedeckt</b>: Füge dem Avengers Tower 3 Schaden zu.\n<hr />\n[star] <b>Boost</b>: Falls der Schaden dieses Angriffs einen Verbündeten besiegt, füge dem Avengers Tower 3 Schaden zu."
 	},
 	{
 		"code": "21110",
-		"name": "City Under Attack",
-		"text": "Hinder 1[per_hero]"
+		"flavor": "Corvus befiehlt einem Regiment seiner Truppen, New York City anzugreifen, um die Avengers aus der Reserve zu locken.",
+		"name": "Stadt unter Beschuss",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Der Spieler, der diesen Plan besiegt hat, zieht 1 Karte."
 	},
 	{
 		"code": "21111",
+		"flavor": "\"Schon bald werdet ihr erfahren, wie es ist zu verlieren.\"",
 		"name": "Thanos",
+		"text": "Gestählt.\n<b>Erzwungene Reaktion</b>: Nachdem das [[Infinity-Stein]]-Deck leer geworden ist, gib Thanos 1 verdeckte Boost-Karte.",
 		"traits": "Black Order. Titan."
 	},
 	{
 		"code": "21112",
 		"name": "Thanos",
+		"text": "Gestählt. Zähigkeit.\n<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck und den Ablagestapel nach Thanos' Helm und decke ihn auf. <i>(Mische.)</i>\n<b>Erzwungene Reaktion</b>: Nachdem das [[INFINITY-STEIN]]-Deck leer geworden ist, gib Thanos 1 verdeckte Boost-Karte.",
 		"traits": "Black Order. Titan."
 	},
 	{
 		"code": "21113",
 		"name": "Thanos",
+		"text": "Gestählt. Zähigkeit.\n<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck und den Ablagestapel nach Thanos' Rüstung und decke sie auf. <i>(Mische.)</i>\n<b>Erzwungene Reaktion</b>: Nachdem das [[Infinity-Stein]]-Deck leer geworden ist, gib Thanos 1 verdeckte Boost-Karte.",
 		"traits": "Black Order. Titan."
 	},
 	{
+		"back_link": "21114b",
 		"code": "21114a",
-		"name": "The Infinity Stones"
+		"name": "Die Infinity-Steine",
+		"text": "<b>Inhalt</b>: Thanos (I) und (II) <i>(stattdessen Thanos (II) und (III) im Expertenmodus)</i>. Thanos-, Infinity-Handschuh- und Standard-Sets. Zwei modulare Sets <i>(Black Order und Kinder des Thanos)</i>. Siehe Regelheft für Regeln zum Infinity-Handschuh."
 	},
 	{
 		"code": "21114b",
-		"name": "The Infinity Stones"
+		"flavor": "Thanos hat es geschafft, alle sechs Infinity-Steine im Infinity-Handschuh zu vereinen. Es ist nur noch eine Frage der Zeit, bis er diese neue Macht beherrschen wird, um seinen mörderischen Plan in die Tat umzusetzen.",
+		"name": "Die Infinity-Steine",
+		"text": "<b>Sobald aufgedeckt</b>: Bringe die oberste Karte des [[Infinity-Stein]]-Decks ins Spiel. Durchsuche das Begegnungsdeck nach dem Nebenplan Sanctuary und decke ihn auf. <i>(Mische das Begegnungsdeck.)</i>"
 	},
 	{
+		"back_link": "21115b",
 		"code": "21115a",
-		"name": "Balance the Scales"
+		"name": "Balance im Universum",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Spieler mischt seinen Ablagestapel in sein Deck. Jeder Spieler entfernt die oberste Hälfte seines Decks (abgerundet) aus dem Spiel."
 	},
 	{
 		"code": "21115b",
-		"name": "Balance the Scales"
+		"flavor": "Mit einem Fingerschnippen hat Thanos die Hälfte allen Lebens im Universum ausgelöscht. Sollte es euch gelingen, dem wahnsinnigen Titanen den Infinity-Handschuh zu entreißen, habt ihr vielleicht noch eine Chance, diese Tragödie ungeschehen zu machen. Wenn ihr jedoch scheitert, wird es niemanden mehr geben, der sich Thanos entgegenstellen kann.",
+		"name": "Balance im Universum",
+		"text": "<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
 	},
 	{
 		"code": "21116",
 		"name": "Sanctuary",
-		"text": "Hinder 1[per_hero]"
+		"text": "Hindernis 1[per_hero]. Sieg 1.\nThanos kann keinen Schaden nehmen.\n<b>Sobald besiegt</b>: Jeder Spieler darf bis zu 3 [physical]-Ressourcen von seiner Hand ausgeben. Füge Thanos für jede auf diese Weise ausgegebene [physical]-Ressource 2 Schaden zu. Dieser Schaden ignoriert Zäh-Statuskarten."
 	},
 	{
 		"code": "21117",
-		"name": "Thanos's Armor",
-		"traits": "Armor."
+		"name": "Thanos' Rüstung",
+		"text": "Hänge diese Karte an Thanos an.\n<b>Erzwungene Unterbrechung</b>: Sobald Thanos eine beliebige Menge an Schaden nehmen würde, senke den Schaden um 1.\n<b>Held — Reaktion</b>: Nachdem ein Held einen Basisangriff gegen Thanos durchgeführt hat, gib [energy] [physical]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Rüstung."
 	},
 	{
 		"code": "21118",
-		"name": "Thanos's Helmet",
-		"traits": "Armor."
+		"name": "Thanos' Helm",
+		"text": "Hänge diese Karte an Thanos an.\nThanos erhält Vergeltung 1.\n<b>Held — Reaktion</b>: Nachdem ein Held einen Basisangriff gegen Thanos durchgeführt hat, gib [mental][physical]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Rüstung."
 	},
 	{
 		"code": "21119",
-		"name": "Master of the Stones"
+		"flavor": "\"Das Universum gehört mir.\" — Thanos",
+		"name": "Meister der Steine",
+		"text": "Hänge diese Karte an Thanos an.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Thanos aktiviert wird, bringe die oberste Karte des [[INFINITY-STEIN]]-Decks ins Spiel. Lege Meister der Steine am Ende der Aktivierung ab."
 	},
 	{
 		"code": "21120",
-		"name": "Avatar of Death"
+		"flavor": "\"Rennt davon. Versteckt euch. Der Tod findet euch trotzdem.\" — Thanos",
+		"name": "Avatar des Todes",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Thanos treibt den Plan voran.\n<b>Sobald aufgedeckt (Held)</b>: Thanos greift dich an. Der Angriff erhält Overkill und Durchdringend."
 	},
 	{
 		"code": "21121",
-		"name": "Deviant Syndrome"
+		"name": "Deviant-Syndrom",
+		"text": "Anstacheln 1.\n<b>Sobald aufgedeckt</b>: Gib Thanos eine Zäh-Statuskarte. Falls du das nicht kannst, platziere 2 Bedrohung auf dem Hauptplan.\n<hr />\n[star] <b>Boost</b>: Gib Thanos eine Zäh-Statuskarte."
 	},
 	{
 		"code": "21122",
-		"name": "\"I Am Inevitable\""
+		"name": "\"Ich bin unausweichlich\"",
+		"text": "<b>Sobald aufgedeckt</b>: Gib Thanos 1 verdeckte Boost-Karte.\n<hr />\n[star] <b>Boost</b>: Lege die oberste Karte des [[INFINITY-STEIN]]-Decks ab. Wende für diese Aktivierung ihre Boost-Symbole ([boost]) an, als ob sie eine Boost-Karte wäre."
 	},
 	{
 		"code": "21123",
-		"name": "The Mad Titan"
+		"flavor": "\"Ich bin Thanos! Und du ... bist nichts.\" — Thanos",
+		"name": "Der wahnsinnige Titan",
+		"text": "<b>Sobald aufgedeckt</b>: Bringe die oberste Karte des [[Infinity-Stein]]-Decks ins Spiel.\n<hr />\n[star] <b>Boost</b>: Falls der Schaden dieses Angriffs einen Verbündeten besiegt, bringe die oberste Karte des [[Infinity-Stein]]-Decks ins Spiel."
 	},
 	{
 		"code": "21124",
-		"name": "The Titan's Throne"
+		"flavor": "Von seinem Thronsaal aus, tief im Inneren der Sanctuary, plant Thanos die Zerstörung von allem.",
+		"name": "Der Thron des Titanen",
+		"text": "<b>Sobald besiegt</b>: Wähle einen [[INFINITY-STEIN]] und lege ihn aus dem Spiel ab."
 	},
 	{
 		"code": "21125",
+		"flavor": "\"Ich bin ein Diener meines Meisters, Thanos, der Zerstörer der Welten. Ich bin Corvus Glaive, einer der Fünf.\"",
 		"name": "Corvus Glaive",
+		"text": "Vergeltung 1. Zähigkeit.\n<hr />\n[star] <b>Boost</b>: Lege einen Verbündeten oder Vorteil unter deiner Kontrolle ab.",
 		"traits": "Black Order. Elite."
 	},
 	{
 		"code": "21126",
+		"flavor": "\"Kämpf, lauf davon, ergib dich — es spielt keine Rolle. Diese Welt gehört jetzt Thanos.\"",
 		"name": "Proxima Midnight",
+		"text": "[star] Proxima Midnights Angriffe erhalten Durchdringend.\n<hr />\n[star] <b>Boost</b>: Lege einen Verbündeten oder ein Upgrade unter deiner Kontrolle ab.",
 		"traits": "Black Order. Elite."
 	},
 	{
 		"code": "21127",
+		"flavor": "\"Hör auf, dir ein schlechtes Ende für die Welt auszumalen ... ein sehr reales steht kurz bevor.\"",
 		"name": "Ebony Maw",
+		"text": "Schurkisch.\n<hr />\n[star] <b>Boost</b>: Gib diesem Gegner 1 zusätzliche Boost-Karte.",
 		"traits": "Black Order. Elite."
 	},
 	{
 		"code": "21128",
-		"name": "Tribute"
+		"flavor": "Die Black Order verehrt den Tod und verlangt Tribut von denen, die von ihnen erobert werden.",
+		"name": "Tribut",
+		"text": "<b>Sobald besiegt</b>: Teile dem Spieler, der diesen Plan besiegt hat, eine verdeckte Begegnungskarte zu."
 	},
 	{
 		"code": "21129",
-		"name": "Infinity Gauntlet",
-		"traits": "Artifact. Weapon."
+		"flavor": "\"Unendliche Macht ist zum Greifen nah.\" — Thanos",
+		"name": "Infinity-Handschuh",
+		"text": "Dauerhaft. Spielaufbau.\n[star] <b>Erzwungene Reaktion</b>: Nachdem der Schurke mit diesem Anhang aktiviert worden ist, handle die <b>Spezial</b>-Fähigkeit auf jedem [[INFINITY-STEIN]] im Spiel ab. Bringe ansonsten die oberste Karte des [[INFINITY-STEIN]]-Decks ins Spiel.",
+		"traits": "Artefakt. Waffe."
 	},
 	{
 		"code": "21130",
-		"name": "Mind Stone",
-		"traits": "Infinity Stone."
+		"flavor": "Der Gedankenstein verleiht seinem Besitzer nahezu grenzenlose psionische Fähigkeiten.",
+		"name": "Gedankenstein",
+		"text": "<b>Spezial</b>: Du wirst verwirrt. Falls du bereits verwirrt bist, lege 1 zufällige Karte von deiner Hand ab. Lege diese Karte auf den Ablagestapel des [[INFINITY-STEIN]]-Decks.",
+		"traits": "Infinity-Stein."
 	},
 	{
 		"code": "21131",
-		"name": "Power Stone",
-		"traits": "Infinity Stone."
+		"flavor": "Der Machtstein erhöht die Kraft und Ausdauer seines Besitzers und verstärkt bereits vorhandene übermenschliche Fähigkeiten noch weiter.",
+		"name": "Machtstein",
+		"text": "<b>Spezial</b>: Du wirst betäubt. Falls du bereits betäubt bist, nimm 3 Schaden. Lege diese Karte auf den Ablagestapel des [[INFINITY-STEIN]]-Decks.",
+		"traits": "Infinity-Stein."
 	},
 	{
 		"code": "21132",
-		"name": "Reality Stone",
-		"traits": "Infinity Stone."
+		"flavor": "Die gesamte Realität unterliegt der Macht des Realitätssteins und den Launen seines Besitzers.",
+		"name": "Realitätsstein",
+		"text": "<b>Spezial</b>: Lege einen Verbündeten, ein Upgrade oder einen Vorteil unter deiner Kontrolle ab. Lege diese Karte auf den Ablagestapel des [[INFINITY-STEIN]]-Decks.",
+		"traits": "Infinity-Stein."
 	},
 	{
 		"code": "21133",
-		"name": "Soul Stone",
-		"traits": "Infinity Stone."
+		"flavor": "Der Seelenstein verleiht seinem Besitzer unermessliche Geisteskraft und die Fähigkeit, seinen natürlichen Zustand zu verbessern.",
+		"name": "Seelenstein",
+		"text": "<b>Spezial</b>: Heile 3 Schaden vom Schurken und gib ihm eine verdeckte Boost-Karte. Lege diese Karte auf den Ablagestapel des [[Infinity-Stein]]-Decks.",
+		"traits": "Infinity-Stein."
 	},
 	{
 		"code": "21134",
-		"name": "Space Stone",
-		"traits": "Infinity Stone."
+		"flavor": "Der Raumstein ermöglicht es seinem Träger, sich durch den Raum zu teleportieren und sich selbst und andere über große Entfernungen hinweg zu bewegen.",
+		"name": "Raumstein",
+		"text": "<b>Spezial</b>: Lege Karten vom Begegnungsdeck ab, bis ein Scherge abgelegt wird → bringe den Schergen mit dir im Kampf ins Spiel. Lege diese Karte auf den Ablagestapel des [[INFINITY-STEIN]]-Decks.",
+		"traits": "Infinity-Stein."
 	},
 	{
 		"code": "21135",
-		"name": "Time Stone",
-		"traits": "Infinity Stone."
+		"flavor": "Mit dem Zeitstein kann sein Besitzer die Zeit nach seinem Willen beschleunigen, verlangsamen oder sogar umkehren.",
+		"name": "Zeitstein",
+		"text": "<b>Spezial</b>: Lege die obersten 4 Karten deines Decks ab und platziere für jeden auf diese Weise abgelegten unterschiedlichen Kartentyp 1 Bedrohung auf dem Hauptplan. Lege diese Karte auf den Ablagestapel des [[INFINITY-STEIN]]-Decks.",
+		"traits": "Infinity-Stein."
 	},
 	{
+		"back_link": "21136b",
 		"code": "21136a",
 		"name": "Hela",
-		"traits": "Asgard. Mystic."
+		"text": "[star] Hela bekommt für jeden Nebenplan im Siegpunktestapel +1 PLA, +1 ANG und +2[per_hero] Lebenspunkte.\n<b>Sobald Hela besiegt wird und falls Odin nicht an den Hauptplan angehängt ist, gewinnen die Spieler das Spiel.</b>",
+		"traits": "Asgard. Mystiker."
 	},
 	{
 		"code": "21136b",
+		"flavor": "\"Du kannst die Göttin des Todes nicht töten!\"",
 		"name": "Hela",
-		"traits": "Asgard. Mystic."
+		"text": "Hela kann nicht besiegt werden.\n<b>Erzwungene Reaktion</b>: Nachdem ein Nebenplan besiegt worden ist, drehe Hela auf ihre [[Mystiker]]-Seite um.",
+		"traits": "Asgard. Verwundet."
 	},
 	{
+		"back_link": "21137b",
 		"code": "21137a",
 		"name": "Hela",
-		"traits": "Asgard. Mystic."
+		"text": "[star] Hela bekommt für jeden Nebenplan im Siegpunktestapel +1 PLA, +1 ANG und +3[per_hero] Lebenspunkte.\n<b>Sobald Hela besiegt wird und falls Odin nicht an den Hauptplan angehängt ist, gewinnen die Spieler das Spiel.</b>",
+		"traits": "Asgard. Mystiker."
 	},
 	{
 		"code": "21137b",
+		"flavor": "\"Du kannst die Göttin des Todes nicht töten!\"",
 		"name": "Hela",
-		"traits": "Asgard. Mystic."
+		"text": "Hela kann nicht besiegt werden.\n<b>Erzwungene Reaktion</b>: Nachdem ein Nebenplan besiegt worden ist, drehe Hela auf ihre [[Mystiker]]-Seite um.",
+		"traits": "Asgard. Verwundet."
 	},
 	{
+		"back_link": "21138b",
 		"code": "21138a",
-		"name": "Odin's Torment"
+		"name": "Odins Pein",
+		"text": "<b>Inhalt</b>: Schurkendeck Hela A <i>(stattdessen Hela B im Expertenmodus)</i>. Hela- und Standard-Sets. Zwei modulare Begegnungssets (Legionen von Hel und Frostriesen).\n<b>Spielaufbau</b>: Hänge Odin mit der [[GEFANGENER]]-Seite nach oben an den Hauptplan an. Decke Gnipahellir und Garm auf. Lege Gjallerbru, Skurge, Halle von Nastrond und Nidhogg als nicht im Spiel befindlich beiseite. Mische das Begegnungsdeck."
 	},
 	{
 		"code": "21138b",
-		"name": "Odin's Torment"
+		"flavor": "Um Odin zu retten, müsst ihr euch auf eine gefahrvolle Reise durch Hel begeben.",
+		"name": "Odins Pein",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald Hela besiegt werden würde und falls Odin noch an diesen Plan angehängt ist, lege stattdessen jeden Anhang von Hela ab und drehe sie auf ihre [[Verwundet]]-Seite um.\n<b>Falls dieser Plan vollendet ist, verlieren die Spieler das Spiel.</b>"
 	},
 	{
+		"back_link": "21139b",
 		"code": "21139a",
 		"name": "Odin",
-		"traits": "Asgard. Captive."
+		"subname": "Allvater",
+		"text": "Solange Odin nicht an den Hauptplan angehängt ist, erhält er: \"Der Startspieler erhält die Kontrolle über Odin. An Odin können keine Karten angehängt werden und er zählt nicht gegen das Verbündetenlimit.\"\n<b>Falls Odin das Spiel verlässt, verlieren die Spieler das Spiel.</b>",
+		"traits": "Asgard. Gefangener."
 	},
 	{
 		"code": "21139b",
 		"name": "Odin",
-		"traits": "Asgard. King."
+		"subname": "Allvater",
+		"text": "Der Startspieler erhält die Kontrolle über Odin.\nAn Odin können keine Begegnungskarten angehängt werden und er zählt nicht gegen das Verbündetenlimit.\n<b>Erzwungene Unterbrechung</b>: Sobald Odin das Spiel verlässt, entferne ihn ganz aus dem Spiel.",
+		"traits": "Asgard. König."
 	},
 	{
 		"code": "21140",
 		"name": "Gnipahellir",
-		"text": "Hinder 1[per_hero]"
+		"text": "Hindernis 1[per_hero]. Sieg 2.\n<b>Sobald besiegt</b>: Der Startspieler deckt Gjallerbru und Skurge auf und bringt sie ins Spiel. Teile jedem anderen Spieler 1 verdeckte Begegnungskarte zu."
 	},
 	{
 		"code": "21141",
-		"name": "Hall of Nastrond",
-		"text": "Hinder 1[per_hero]"
+		"name": "Halle von Nastrond",
+		"text": "Hindernis 1[per_hero]. Sieg 3.\n<b>Sobald besiegt</b>: Der Startspieler deckt Halle von Nastrond und Nidhogg auf und bringt sie ins Spiel. Teile jedem anderen Spieler 1 verdeckte Begegnungskarte zu."
 	},
 	{
 		"code": "21142",
@@ -453,180 +569,234 @@
 	},
 	{
 		"code": "21143",
+		"flavor": "Der monströse Hel-Hund bewacht den Eingang zur Unterwelt.",
 		"name": "Garm",
-		"traits": "Creature. Elite."
+		"text": "Zähigkeit. Sieg 2.\nGarm verwickelt den Startspieler in einen Kampf.\n<b>Vom Nebenplan Gnipahellir kann keine Bedrohung entfernt werden.</b>",
+		"traits": "Elite. Kreatur."
 	},
 	{
 		"code": "21144",
 		"name": "Skurge",
+		"text": "Zähigkeit. Sieg 3.\nSkurge verwickelt den Startspieler in einen Kampf.\n[star] Skurges Angriffe erhalten Durchdringend.\n<b>Vom Nebenplan Gjallerbru kann keine Bedrohung entfernt werden.</b>",
 		"traits": "Asgard. Elite."
 	},
 	{
 		"code": "21145",
 		"name": "Nidhogg",
-		"traits": "Creature. Elite."
+		"text": "Zähigkeit. Sieg 4.\nNidhogg verwickelt den Startspieler in einen Kampf.\n[star] Nidhoggs Angriffe erhalten Overkill.\n<b>Vom Nebenplan Halle von Nastrond kann keine Bedrohung entfernt werden.</b>",
+		"traits": "Elite. Kreatur."
 	},
 	{
 		"code": "21146",
-		"name": "Nightsword",
-		"traits": "Weapon."
+		"flavor": "Viele Helden sind Hela und ihrer verfluchten Klinge bereits zum Opfer gefallen.",
+		"name": "Nachtschwert",
+		"text": "Hänge diese Karte an Hela an.\n[star] Helas Angriffe erhalten Durchdringend.\n<hr />\n[star] <b>Boost</b>: Hänge Nachtschwert an Hela an.",
+		"traits": "Waffe."
 	},
 	{
 		"code": "21147",
-		"name": "Hela's Crown",
-		"traits": "Item."
+		"name": "Helas Krone",
+		"text": "Hänge diese Karte an Hela an.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Hela den Plan vorangetrieben hat, gib ihr 1 verdeckte Boost-Karte.\n<hr />\n[star] <b>Boost</b>: Hänge Helas Krone an Hela an.",
+		"traits": "Gegenstand."
 	},
 	{
 		"code": "21148",
-		"name": "Hela's Cloak",
-		"traits": "Armor."
+		"flavor": "\"Hela ist keine gewöhnliche Kriegerin, und meine Waffen sind keine gewöhnlichen Waffen!\" — Hela",
+		"name": "Helas Mantel",
+		"text": "Hänge diese Karte an Hela an.\nHela erhält Gestählt.\n<hr />\n[star] <b>Boost</b>: Hänge Helas Mantel an Hela an.",
+		"traits": "Rüstung."
 	},
 	{
 		"code": "21149",
-		"name": "Hela's Domain"
+		"name": "Helas Reich",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere 1 Bedrohung auf dem Hauptplan. Platziere für jeden Nebenplan im Siegpunktestapel 1 zusätzliche Bedrohung auf dem Hauptplan.\n<hr />\n[star] <b>Boost</b>: Falls der Schaden dieses Angriffs einen Verbündeten besiegt, platziere 2 Bedrohung auf dem Hauptplan."
 	},
 	{
 		"code": "21150",
-		"name": "The Queen of Hel"
+		"name": "Die Königin von Hel",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Hela treibt den Plan voran. Platziere 1 Bedrohung auf jedem Nebenplan.\n<b>Sobald aufgedeckt (Held)</b>: Hela greift dich an. Platziere 1 Bedrohung auf jedem Nebenplan."
 	},
 	{
 		"code": "21151",
-		"name": "The Wastes of Niffleheim"
+		"name": "Die Einöden von Niflheim",
+		"text": "<b>Sobald aufgedeckt</b>: Nimm 1 indirekten Schaden. Nimm für jeden Nebenplan im Siegpunktestapel 1 zusätzlichen indirekten Schaden.\n<hr />\n[star] <b>Boost</b>: Diese Karte erhält Boost-Symbole ([boost]) in Höhe der Nebenpläne im Siegpunktestapel."
 	},
 	{
 		"code": "21152",
+		"flavor": "Die Draugr sind gefallene Krieger, die dazu verdammt sind, Hela für alle Zeiten zu dienen.",
 		"name": "Draugr",
-		"traits": "Undead."
+		"text": "Wache.\n<b>Sobald aufgedeckt</b>: Wähle: Nimm entweder 1 Schaden oder platziere 1 Bedrohung auf dem Hauptplan.",
+		"traits": "Untot."
 	},
 	{
 		"code": "21153",
-		"name": "Fallen Warrior",
-		"traits": "Condition."
+		"name": "Gefallener Krieger",
+		"text": "Behandle den Verbündeten mit diesem Anhang als einen [[UNTOT]]-Schergen mit leerem Textfeld. Sein PLA-Wert entspricht dem aufgedruckten WID-Wert und er nimmt keinerlei Folgeschaden.\n<b>Sobald aufgedeckt</b>: Lege Karten von deinem Deck ab, bis du einen Verbündeten ablegst. Bringe den Verbündeten mit Gefallener Krieger als Anhang mit dir im Kampf ins Spiel.",
+		"traits": "Zustand."
 	},
 	{
 		"code": "21154",
-		"name": "No Place for the Living"
+		"name": "Kein Ort für die Lebenden",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Spieler muss wählen, ob er entweder das Upgrade oder den Vorteil unter seiner Kontrolle mit den höchsten Kosten ablegt oder Schaden in Höhe der Upgrades und Vorteile unter seiner Kontrolle nimmt."
 	},
 	{
 		"code": "21155",
-		"name": "Legions of Hel"
+		"flavor": "Mit jedem im Kampf gefallenen Soldaten wächst die Zahl der Krieger in den Reihen von Hel.",
+		"name": "Legionen von Hel",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere hier 2 zusätzliche Bedrohung für jeden [[Untot]]-Schergen im Spiel. Falls keine [[Untot]]-Schergen im Spiel sind, erhält diese Karte Nachrüsten."
 	},
 	{
 		"code": "21156",
+		"flavor": "Das Herz von Laufey, König von Jotunheim und Vater von Loki, ist so kalt wie sein gefrorenes Reich.",
 		"name": "Laufey",
-		"traits": "Elite. Giant."
+		"text": "Zähigkeit.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Laufey einen Charakter angegriffen und ihm Schaden zugefügt hat, betäube den Charakter.",
+		"traits": "Elite. Riesig."
 	},
 	{
 		"code": "21157",
-		"name": "Frost Giant",
-		"traits": "Giant."
+		"name": "Frostriese",
+		"text": "Zähigkeit.\n<hr />\n[star] <b>Boost</b>: Falls der Schurke angreift und der Angriff einem Charakter Schaden zufügt, betäube den Charakter.",
+		"traits": "Riesig."
 	},
 	{
 		"code": "21158",
-		"name": "Frozen",
-		"traits": "Condition."
+		"flavor": "\"Die Kälte hat mir nie etwas ausgemacht.\" — Loki",
+		"name": "Eingefroren",
+		"text": "Hänge diese Karte an deine Identität an.\nDie Identität mit diesem Anhang kann nicht spielbereit gemacht werden.\n<b>Alter Ego — Aktion</b>: Gib [energy][physical]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Zustand."
 	},
 	{
 		"code": "21159",
-		"name": "Unnatural Storm"
+		"flavor": "Die tödliche Kälte Jotunheims macht selbst den härtesten Helden zu schaffen und hält sie auf.",
+		"name": "Unnatürlicher Sturm",
+		"text": "Helden und Verbündete können durch Spielerkarten-Effekte nicht spielbereit gemacht werden.\n<b>Sobald aufgedeckt</b>: Erschöpfe jeden Verbündeten im Spiel."
 	},
 	{
 		"code": "21160",
 		"name": "Loki",
-		"traits": "Asgard. Mystic."
+		"text": "Sieg 1.\nLoki kann keinen Schaden nehmen, solange ein Nebenplan im Spiel ist.\n<b>Sobald besiegt</b>: Lege Karten vom Begegnungsdeck ab, bis ein Nebenplan abgelegt wird. Decke den Nebenplan auf.",
+		"traits": "Asgard. Mystiker."
 	},
 	{
 		"code": "21161",
+		"flavor": "\"Wenn du Krieg willst, sollst du ihn bekommen!\"",
 		"name": "Loki",
-		"traits": "Asgard. Mystic."
+		"text": "Vergeltung 1. Sieg 1.\n<b>Sobald besiegt</b>: Lege Karten vom Begegnungsdeck ab, bis ein Nebenplan abgelegt wird. Decke den Nebenplan auf.",
+		"traits": "Asgard. Mystiker."
 	},
 	{
 		"code": "21162",
+		"flavor": "\"Nun werden alle Welten wissen, dass Loki geboren wurde, um zu herrschen!\"",
 		"name": "Loki",
-		"traits": "Asgard. Mystic."
+		"text": "Gestählt. Sieg 1.\n<b>Sobald besiegt</b>: Lege Karten vom Begegnungsdeck ab, bis ein Nebenplan abgelegt wird. Decke den Nebenplan auf.",
+		"traits": "Asgard. Mystiker."
 	},
 	{
 		"code": "21163",
+		"flavor": "\"Schabernack ist wie ein Saatkorn. Mit der Zeit erwächst daraus Chaos.\"",
 		"name": "Loki",
-		"traits": "Asgard. Mystic."
+		"text": "Gestählt. Sieg 1.\n<b>Sobald besiegt</b>: Lege Karten vom Begegnungsdeck ab, bis ein Nebenplan abgelegt wird. Decke den Nebenplan auf.",
+		"traits": "Asgard. Mystiker."
 	},
 	{
 		"code": "21164",
 		"name": "Loki",
-		"traits": "Asgard. Mystic."
+		"text": "Sieg 1.\n[star] Lokis Angriffe erhalten Durchdringend.\n<b>Sobald besiegt</b>: Lege Karten vom Begegnungsdeck ab, bis ein Nebenplan abgelegt wird. Decke den Nebenplan auf.",
+		"traits": "Asgard. Mystiker."
 	},
 	{
+		"back_link": "21165b",
 		"code": "21165a",
-		"name": "All Hail King Loki"
+		"name": "Lang lebe König Loki",
+		"text": "<b>Inhalt</b>: Loki-, Infinity-Handschuh- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Enchantress und Frostriesen)</i>.\n<b>Spielaufbau</b>: Lege jedes Exemplar des Schurken Loki als nicht im Spiel befindlich beiseite. Bringe den Nebenplan Krieg in Asgard ins Spiel. Mische das Begegnungsdeck. Decke 1 zufälligen beiseitegelegten Loki-Schurken auf. Decke die oberste Karte des [[INFINITY-STEIN]]-Decks auf."
 	},
 	{
 		"code": "21165b",
-		"name": "All Hail King Loki"
+		"name": "Lang lebe König Loki",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald Loki besiegt wird, rücke zu einem zufälligen beiseitegelegten Loki-Schurken vor.\n<b>Falls die Anzahl der Lokis im Siegpunktestapel gleich der Siegbedingung ist, gewinnen die Spieler das Spiel <i>(siehe Regelheft)</i>. Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
 	},
 	{
 		"code": "21166",
-		"name": "Casket of Ancient Winters",
-		"text": "Hinder 1[per_hero]"
+		"flavor": "Loki hat Odins Waffenkammer geplündert und die uralte Waffe der Frostriesen entdeckt.",
+		"name": "Schatulle des ewigen Winters",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Decke die oberste Karte des [[Infinity-Stein]]-Decks auf. Tausche Loki gegen einen zufälligen beiseitegelegten Loki-Schurken aus."
 	},
 	{
 		"code": "21167",
-		"name": "War in Asgard",
-		"text": "Hinder 1[per_hero]"
+		"flavor": "Lokis Anhänger kämpfen gegen jene, die Odin noch treu ergeben sind.",
+		"name": "Krieg in Asgard",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Decke die oberste Karte des [[Infinity-Stein]]-Decks auf. Tausche Loki gegen einen zufälligen beiseitegelegten Loki-Schurken aus."
 	},
 	{
 		"code": "21168",
-		"name": "Madness on Midgard",
-		"text": "Hinder 1[per_hero]"
+		"flavor": "Der Gott des Schabernacks sät zu seinem Vergnügen Chaos auf der Erde.",
+		"name": "Wahnsinn auf Midgard",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Decke die oberste Karte des [[Infinity-Stein]]-Decks auf. Tausche Loki gegen einen zufälligen beiseitegelegten Loki-Schurken aus."
 	},
 	{
 		"code": "21169",
-		"name": "Open the Bifrost"
+		"flavor": "Loki benutzt den Bifröst, um seine Truppen in die Neun Welten zu entsenden.",
+		"name": "Den Bifröst öffnen",
+		"text": "Hindernis 1[per_hero].\n<b>Sobald besiegt</b>: Decke die oberste Karte des [[Infinity-Stein]]-Decks auf. Tausche Loki gegen einen zufälligen beiseitegelegten Loki-Schurken aus."
 	},
 	{
 		"code": "21170",
-		"name": "Loki's Staff",
-		"traits": "Weapon."
+		"name": "Lokis Stab",
+		"text": "Hänge diese Karte an Loki an.\n<b>Held — Reaktion</b>: Nachdem du einen Basisangriff gegen Loki durchgeführt hast, gib [energy] [physical]-Ressourcen aus → lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Hänge diese Karte an Loki an.",
+		"traits": "Waffe."
 	},
 	{
 		"code": "21171",
-		"name": "Loki's Crown",
-		"traits": "Item."
+		"name": "Lokis Krone",
+		"text": "Hänge diese Karte an Loki an.\n<b>Held — Reaktion</b>: Nachdem du einen Basisangriff gegen Loki durchgeführt hast, gib [mental] [physical]-Ressourcen aus → lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Hänge diese Karte an Loki an.",
+		"traits": "Gegenstand."
 	},
 	{
 		"code": "21172",
-		"name": "Loki's Cape",
-		"traits": "Armor."
+		"name": "Lokis Umhang",
+		"text": "Hänge diese Karte an Loki an.\n<b>Erzwungene Reaktion</b>: Nachdem Loki gegen einen beiseitegelegten Loki-Schurken ausgetauscht worden ist, gib ihm eine Zäh-Statuskarte.\n<b>Held — Reaktion</b>: Nachdem du einen Basisangriff gegen Loki durchgeführt hast, gib [energy] [mental]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Rüstung."
 	},
 	{
 		"code": "21173",
-		"name": "Master of Illusions",
-		"traits": "Condition."
+		"flavor": "\"Wirst du irgendwann nicht mehr darauf reinfallen?\" — Loki",
+		"name": "Meister der Illusionen",
+		"text": "Hänge diese Karte an Loki an.\n<b>Erzwungene Unterbrechung</b>: Sobald Loki durch einen Angriff Schaden nehmen würde, lege die oberste Karte des Begegnungsdecks ab. Falls jene Karte ein Verrat ist, verhindere allen Schaden dieses Angriffs und lege diese Karte ab.",
+		"traits": "Zustand."
 	},
 	{
 		"code": "21174",
-		"name": "Devious Sorcery"
+		"name": "Hinterlistige Hexerei",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Du wirst betäubt. Falls du bereits betäubt bist, platziere 2 Bedrohung auf dem Hauptplan.\n<b>Sobald aufgedeckt (Held)</b>: Du wirst betäubt. Falls du bereits betäubt bist, nimm 2 Schaden."
 	},
 	{
 		"code": "21175",
-		"name": "Inifinite Mischief"
+		"name": "Inifinite Mischief",
+		"text": "<b>Sobald aufgedeckt</b>: Mische den Ablagestapel des [[Infinity-Stein]]-Decks in das [[Infinity-Stein]]-Deck und decke die oberste Karte auf.\n<hr />\n[star] <b>Boost</b>: Lege die oberste Karte des [[Infinity-Stein]]-Decks ab. Wende für diese Aktivierung ihre Boost-Symbole ([boost]) an, als ob sie eine Boost-Karte wäre."
 	},
 	{
 		"code": "21176",
-		"name": "The Trickster"
+		"name": "Der Schwindler",
+		"text": "<b>Sobald aufgedeckt</b>: Tausche Loki gegen einen zufälligen beiseitegelegten Loki-Schurken aus. Loki wird gegen dich aktiviert.\n<hr />\n[star] <b>Boost</b>: Gib Loki eine zusätzliche Boost-Karte und eine Zäh-Statuskarte."
 	},
 	{
 		"code": "21177",
+		"flavor": "\"Du kannst nicht bekämpfen, was du begehrst.\"",
 		"name": "Enchantress",
+		"text": "<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck, den Ablagestapel und die beiseitegelegten Karten nach einem Exemplar von Verführt und hänge es an deine Identität an. (Mische.)",
 		"traits": "Asgard. Elite."
 	},
 	{
 		"code": "21178",
-		"name": "Beguiled",
-		"traits": "Condition."
+		"name": "Betört",
+		"text": "Behandle den Verbündeten mit diesem Anhang als einen [[BEZAUBERT]]-Schergen mit leerem Textfeld. Sein PLA-Wert entspricht dem aufgedruckten WID-Wert und er nimmt keinerlei Folgeschaden.\n<b>Sobald aufgedeckt</b>: Hänge diese Karte an den Verbündeten mit den höchsten Kosten an, an den keine Karte Betört angehängt ist. Er verwickelt seinen kontrollierenden Spieler in einen Kampf. Ansonsten erhält diese Karte Nachrüsten.",
+		"traits": "Zustand."
 	},
 	{
 		"code": "21179",
-		"name": "Seduced",
-		"traits": "Condition."
+		"flavor": "\"Du liebst mich doch, oder?\" — Enchantress",
+		"name": "Verführt",
+		"text": "Hänge diese Karte an deine Identität an.\nDu kannst keine Basisangriffe durchführen oder [[ANGRIFF]]-Ereignisse spielen.\n<b>Alter Ego — Aktion</b>: Gib [energy] [mental]-Ressourcen aus → lege diese Karte ab.",
+		"traits": "Zustand."
 	}
 ]

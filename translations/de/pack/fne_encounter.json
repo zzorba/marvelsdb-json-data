@@ -1,64 +1,1019 @@
 [
-    {
-        "code": "60032",
-        "flavor": "Daredevils geschärfte Sinne können bei ihm leicht eine Reizüberflutung auslösen.",
-        "name": "Reizüberflutung",
-        "text": "<b><i>Gib dies dem Spieler von Matt Murdock.</i></b>\n<b>Erzwungene Reaktion</b>: Nachdem ein [[Sinn]]-Upgrade ins Spiel gekommen ist, nimm 1 Schaden.\n<b>Alter Ego - Reaktion</b>: Nachdem du dich erholt hast, lege diese Karte ab."
-    },
-    {
-        "code": "60033",
-        "flavor": "\"In meinen Händen ist alles eine tödliche Waffe!\"",
-        "name": "Bullseye",
-        "text": "<b>Sobald aufgedeckt</b>: Wähle:\n\u2022 Lege einen [[Person]]-Vorteil unter deiner Kontrolle ab.\n\u2022 Bullseye greift dich an <i>(selbst in Alter-Ego-Gestalt)</i>.",
-        "traits": "Attentäter."
-    },
-    {
-        "code": "60034",
-        "flavor": "\"Komm schon, Hornkopf, bieten wir den Leuten eine Show!\" \u2014Bullseye",
-        "name": "Der tödlichste Mann der Welt",
-        "text": "<b>Erzwungene Unterbrechung</b>: Sobald Bullseye angreift, gib ihm eine verdeckte Boost-Karte."
-    },
-    {
-        "code": "60035",
-        "name": "Gestohlenes Sai",
-        "text": "Hänge diese Karte an den Gegner mit dem höchsten ANG-Wert an.\n[star] Die Angriffe des Charakters mit diesem Anhang erhalten Durchdringend.\n<b>Held - Aktion</b>: Gib [physical] [physical]-Ressourcen aus. wähle: \u2192 Hänge diese Karte entweder an Elektra an oder lege sie ab.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, erhält er Durchdringend.",
-        "traits": "Waffe."
-    },
-    {
-        "code": "60036",
-        "flavor": "\"Fang!\" \u2014Bullseye",
-        "name": "Das Ziel fest im Blick",
-        "text": "<b>Sobald aufgedeckt</b>: Wähle:\n\u2022 Entferne einen Verbündeten oder [[Person]]-Vorteil unter deiner Kontrolle aus dem Spiel.\n\u2022 Bullseye greift dich an <i>(selbst in Alter-Ego-Gestalt)</i>. Falls er nicht im Spiel ist, finde ihn und decke ihn auf."
-    },
-    {
-        "code": "60060",
-        "name": "Von Kingpin aufgezogen",
-        "text": "<b><i>Gib dies dem Spieler von Maya Lopez.</i></b>\nDu kannst Kingpin keinen Schaden zufügen.\n<b>Sobald aufgedeckt</b>: Finde Kingpin und bringe ihn mit dir im Kampf ins Spiel.\n<b>Reaktion</b>: Nachdem du Widerstand geleistet hast, platziere die Bedrohung hier. Falls dann 4 oder mehr Bedrohung auf dieser Karte liegt, entferne sie aus dem Spiel."
-    },
-    {
-        "code": "60061",
-        "flavor": "\"Ich habe mich auf meine Art um dich gekümmert, Maya. Dich wie eine Tochter geliebt. Das tue ich immer noch.\"",
-        "name": "Kingpin",
-        "text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Kingpin den Spieler von Maya Lopez angreifen würde, treibt er stattdessen den Plan voran.\n<i>(Echos Erzfeind-Scherge.)</i>",
-        "traits": "Krimineller."
-    },
-    {
-        "code": "60062",
-        "flavor": "\"Wenn du mich anfasst, wirst du es bereuen.\" \u2014Kingpin",
-        "name": "Meisterhafter Manipulator",
-        "text": "Kingpin kann keinen Schaden nehmen.\n<b>Sobald aufgedeckt</b>: Finde Kingpin und bringe ihn mit dir im Kampf ins Spiel.\n<hr />\n[star] <b>Boost</b>: Falls Kingpin im Spiel ist, decke diesen Plan auf."
-    },
-    {
-        "code": "60063",
-        "flavor": "\"Mr. Fisk will mit dir reden.\"",
-        "name": "Kingpins Handlanger",
-        "text": "Wache.\nKingpin kann keinen Schaden nehmen.",
-        "traits": "Krimineller."
-    },
-    {
-        "code": "60064",
-        "flavor": "Kingpin überzeugte Echo davon, dass es Daredevil und nicht Kingpin war, der ihren Vater getötet hatte.",
-        "name": "Kingpins Schachfigur",
-        "text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Falls Kingpin im Spiel ist, treibt er den Plan voran. Ansonsten erhält diese Karte Nachrüsten.\n<b>Sobald aufgedeckt (Held)</b>: Füge einem Helden Schaden in Höhe des ANG-Wertes deines Helden zu."
-    }
+	{
+		"code": "60032",
+		"flavor": "Daredevils geschärfte Sinne können bei ihm leicht eine Reizüberflutung auslösen.",
+		"name": "Reizüberflutung",
+		"text": "<b><i>Gib dies dem Spieler von Matt Murdock.</i></b>\n<b>Erzwungene Reaktion</b>: Nachdem ein [[Sinn]]-Upgrade ins Spiel gekommen ist, nimm 1 Schaden.\n<b>Alter Ego — Reaktion</b>: Nachdem du dich erholt hast, lege diese Karte ab."
+	},
+	{
+		"code": "60033",
+		"flavor": "\"In meinen Händen ist alles eine tödliche Waffe!\"",
+		"name": "Bullseye",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle:\n• Lege einen [[Person]]-Vorteil unter deiner Kontrolle ab.\n• Bullseye greift dich an <i>(selbst in Alter-Ego-Gestalt)</i>.",
+		"traits": "Attentäter."
+	},
+	{
+		"code": "60034",
+		"flavor": "\"Komm schon, Hornkopf, bieten wir den Leuten eine Show!\" — Bullseye",
+		"name": "Der tödlichste Mann der Welt",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald Bullseye angreift, gib ihm eine verdeckte Boost-Karte."
+	},
+	{
+		"code": "60035",
+		"name": "Gestohlenes Sai",
+		"text": "Hänge diese Karte an den Gegner mit dem höchsten ANG-Wert an.\n[star] Die Angriffe des Charakters mit diesem Anhang erhalten Durchdringend.\n<b>Held — Aktion</b>: Gib [physical] [physical]-Ressourcen aus → wähle: Hänge diese Karte entweder an Elektra an oder lege sie ab.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, erhält er Durchdringend.",
+		"traits": "Waffe."
+	},
+	{
+		"code": "60036",
+		"flavor": "\"Fang!\" — Bullseye",
+		"name": "Das Ziel fest im Blick",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle:\n• Entferne einen Verbündeten oder [[Person]]-Vorteil unter deiner Kontrolle aus dem Spiel.\n• Bullseye greift dich an <i>(selbst in Alter-Ego-Gestalt)</i>. Falls er nicht im Spiel ist, finde ihn und decke ihn auf."
+	},
+	{
+		"code": "60060",
+		"name": "Von Kingpin aufgezogen",
+		"text": "<b><i>Gib dies dem Spieler von Maya Lopez.</i></b>\nDu kannst Kingpin keinen Schaden zufügen.\n<b>Sobald aufgedeckt</b>: Finde Kingpin und bringe ihn mit dir im Kampf ins Spiel.\n<b>Reaktion</b>: Nachdem du Widerstand geleistet hast, platziere die Bedrohung hier. Falls dann 4 oder mehr Bedrohung auf dieser Karte liegt, entferne sie aus dem Spiel."
+	},
+	{
+		"code": "60061",
+		"flavor": "\"Ich habe mich auf meine Art um dich gekümmert, Maya. Dich wie eine Tochter geliebt. Das tue ich immer noch.\"",
+		"name": "Kingpin",
+		"text": "[star] <b>Erzwungene Unterbrechung</b>: Sobald Kingpin den Spieler von Maya Lopez angreifen würde, treibt er stattdessen den Plan voran.\n<i>(Echos Erzfeind-Scherge.)</i>",
+		"traits": "Krimineller."
+	},
+	{
+		"code": "60062",
+		"flavor": "\"Wenn du mich anfasst, wirst du es bereuen.\" — Kingpin",
+		"name": "Meisterhafter Manipulator",
+		"text": "Kingpin kann keinen Schaden nehmen.\n<b>Sobald aufgedeckt</b>: Finde Kingpin und bringe ihn mit dir im Kampf ins Spiel.\n<hr />\n[star] <b>Boost</b>: Falls Kingpin im Spiel ist, decke diesen Plan auf."
+	},
+	{
+		"code": "60063",
+		"flavor": "\"Mr. Fisk will mit dir reden.\"",
+		"name": "Kingpins Handlanger",
+		"text": "Wache.\nKingpin kann keinen Schaden nehmen.",
+		"traits": "Krimineller."
+	},
+	{
+		"code": "60064",
+		"flavor": "Kingpin überzeugte Echo davon, dass es Daredevil und nicht Kingpin war, der ihren Vater getötet hatte.",
+		"name": "Kingpins Schachfigur",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Falls Kingpin im Spiel ist, treibt er den Plan voran. Ansonsten erhält diese Karte Nachrüsten.\n<b>Sobald aufgedeckt (Held)</b>: Füge einem Helden Schaden in Höhe des ANG-Wertes deines Helden zu."
+	},
+	{
+		"code": "60065",
+		"name": "Bullseye",
+		"text": "<b>Sobald aufgedeckt</b>: Lege Adamantium-verstärkte Wirbelsäule ([dd]<i>68A</i>) beiseite.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Bullseye aktiviert wird, erhält jede seiner Boost-Karten [boost]. Falls diese Aktivierung ein Angriff ist, erhält er Fernkampf.",
+		"traits": "Attentäter. Untergebener."
+	},
+	{
+		"code": "60066",
+		"name": "Bullseye",
+		"text": "<b>Sobald aufgedeckt</b>: Finde Adamantium-verstärkte Wirbelsäule und hänge sie an Bullseye an.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Bullseye aktiviert wird, erhält jede seiner Boost-Karten [boost]. Falls diese Aktivierung ein Angriff ist, erhält er Fernkampf.",
+		"traits": "Attentäter. Untergebener."
+	},
+	{
+		"code": "60067",
+		"name": "Bullseye",
+		"text": "<b>Sobald aufgedeckt</b>: Finde den Nebenplan Wahnsinnige Blutgier und hänge ihn an Bullseye an.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Bullseye aktiviert wird, erhält jede seiner Boost-Karten [boost]. Falls diese Aktivierung ein Angriff ist, erhält er Fernkampf.",
+		"traits": "Attentäter. Untergebener."
+	},
+	{
+		"back_link": "60068b",
+		"code": "60068a",
+		"name": "Adamantiumverstärkte Wirbelsäule",
+		"text": "Dauerhaft.\n<b>Erzwungene Unterbrechung</b>: Sobald Bullseye Schaden nehmen würde, verhindere davon allen Schaden bis auf 3. Platziere den verhinderten Schaden hier. Falls dann 6 oder mehr Schaden auf dieser Karte liegt, drehe sie um.",
+		"traits": "Tech."
+	},
+	{
+		"code": "60068b",
+		"name": "Verletzte Wirbelsäule",
+		"text": "Dauerhaft.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Bullseye den Plan vorangetrieben hat, entferne 3 Schaden von hier. Falls dann kein Schaden auf dieser Karte liegt, drehe sie um.",
+		"traits": "Tech."
+	},
+	{
+		"code": "60069",
+		"name": "Den Einsatz erhöhen",
+		"text": "Hänge diese Karte an Bullseye an.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Bullseye angreift, gib ihm für den Angriff 1 zusätzliche Boost-Karte. Falls der Angriff einen befreundeten Charakter besiegt, entferne ihn und diese Karte aus dem Spiel. Mische diese Karte ansonsten in das Begegnungsdeck.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "60070",
+		"name": "Tödliches Sai",
+		"text": "Hänge diese Karte an Bullseye an.\n[star] Bullseyes Angriffe verlieren Fernkampf und erhalten Durchdringend.\n<b>Held — Reaktion</b>: Nachdem dein Held gegen einen Angriff von Bullseye verteidigt hat, gib 2 unterschiedliche Ressourcen aus → lege diese Karte ab.",
+		"traits": "Waffe."
+	},
+	{
+		"code": "60071",
+		"name": "Unablässige Verfolgung",
+		"text": "Hänge diese Karte an einen Verbündeten ohne Unablässige Verfolgung an. Ansonsten erhält diese Karte Nachrüsten.\n<b>Erzwungene Unterbrechung</b>: Sobald der Schurke dich angreifen würde, greift er stattdessen den Verbündeten mit diesem Anhang an und der Angriff erhält Overkill. Falls der Angriff den Verbündeten mit diesem Anhang besiegt, entferne den Verbündeten aus dem Spiel.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "60072",
+		"name": "Lady Bullseye",
+		"text": "Schurkisch.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald du während eines Angriffs von Lady Bullseye Boost-Karten abhandelst und falls der Angriff unverteidigt ist, gib ihr für den Angriff 1 zusätzliche Boost-Karte.",
+		"traits": "Attentäter. Hand."
+	},
+	{
+		"code": "60073",
+		"name": "Wahnhafte Mordlust",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere hier zusätzliche Bedrohung in Höhe der Abschnittsnummer von Bullseye.\n<hr />\n[star] <b>Boost</b>: Decke diese Karte nach dieser Aktivierung auf."
+	},
+	{
+		"code": "60074",
+		"name": "Alles ist eine Waffe",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Nimm 2 indirekten Schaden.\n<b>Sobald aufgedeckt (Held)</b>: Wähle: Entweder wird Bullseye gegen dich aktiviert oder entferne einen Verbündeten unter deiner Kontrolle aus dem Spiel.\n<hr />\n[star] <b>Boost</b>: Falls Bullseye angreift, gib ihm 1 zusätzliche Boost-Karte und der Angriff erhält Durchdringend."
+	},
+	{
+		"code": "60075",
+		"name": "Zielsicheres Verlangen",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle: Gib diese Karte entweder dem Schurken als verdeckte Boost-Karte oder entferne einen [[PERSON]]-Vorteil unter deiner Kontrolle aus dem Spiel.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, erhält er Overkill."
+	},
+	{
+		"code": "60076",
+		"name": "Electro",
+		"text": "<b>Sobald aufgedeckt</b>: Finde Elektrische Ladung, hänge sie an Electro an und platziere 2[per_hero] Ladungsmarker darauf.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Electro den Plan vorangetrieben hat, platziere 1 Ladungsmarker auf Elektrische Ladung.",
+		"traits": "Krimineller. Untergebener."
+	},
+	{
+		"code": "60077",
+		"name": "Electro",
+		"text": "<b>Sobald aufgedeckt</b>: Finde Elektrische Ladung, hänge sie an Electro an und platziere 2[per_hero] Ladungsmarker darauf.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Electro den Plan vorangetrieben hat, platziere 1 Ladungsmarker auf Elektrische Ladung.",
+		"traits": "Krimineller. Untergebener."
+	},
+	{
+		"code": "60078",
+		"name": "Electro",
+		"text": "<b>Sobald aufgedeckt</b>: Platziere 3[per_hero] Ladungsmarker auf Elektrische Ladung.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Electro den Plan vorangetrieben hat, platziere 2 Ladungsmarker auf Elektrische Ladung.",
+		"traits": "Krimineller. Untergebener."
+	},
+	{
+		"code": "60079",
+		"name": "Elektrische Ladung",
+		"text": "Dauerhaft.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Electro angreift, entferne 1 Ladungsmarker von dieser Karte → gib Electro für den Angriff 1 zusätzliche Boost-Karte. Der Angriff erhält Overkill.\n<b>Held — Aktion</b>: Gib 1 [energy]-Ressource oder 2 beliebige Ressourcen aus → entferne 1 Ladungsmarker von dieser Karte.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "60080",
+		"name": "Energie entzogen",
+		"text": "Anwendungen (3 Entladungsmarker).\n<b>Sobald aufgedeckt</b>: Hänge diese Karte an deine Identität an und erschöpfe jedes Upgrade unter deiner Kontrolle.\n<b>Erzwungene Unterbrechung</b>: Sobald ein Upgrade unter deiner Kontrolle spielbereit gemacht werden würde, darfst du 1 [energy]-Ressource oder 2 beliebige Ressourcen ausgeben. Tust du das, entferne 1 Entladungsmarker von hier <i>(und mache das Upgrade spielbereit)</i>. Ansonsten wird das Upgrade nicht spielbereit gemacht.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "60081",
+		"flavor": "\"Geschockt, mich zu sehen?\"",
+		"name": "Whiplash",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald Whiplash angegriffen wird, entferne 1 Ladungsmarker von Elektrische Ladung → lege die oberste Karte des Begegnungsdecks ab. Füge dem Angreifer für jedes Boost-Symbol ([boost]) auf der abgelegten Karte 1 Schaden zu.",
+		"traits": "Krimineller."
+	},
+	{
+		"code": "60082",
+		"flavor": "Electro zieht Energie aus dem öffentlichen Netz. Ihr müsst ihre Stromzufuhr unterbrechen!",
+		"name": "Aufladen",
+		"text": "<b>Sobald besiegt</b>: Platziere 3 Ladungsmarker auf Elektrische Ladung."
+	},
+	{
+		"code": "60083",
+		"name": "Kettenblitz",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle für jeden Charakter unter deiner Kontrolle:\n- Erschöpfe den Charakter.\n- Füge dem Charakter 1 Schaden zu (3 Schaden stattdessen, falls mindestens 1 Ladungsmarker auf Elektrische Ladung liegt). Entferne 1 Ladungsmarker von Elektrische Ladung."
+	},
+	{
+		"code": "60084",
+		"name": "Energieüberladung",
+		"text": "<b>Sobald aufgedeckt</b>: Falls du keine Karten mit einer aufgedruckten [energy]-Ressource auf deiner Hand hast, erhält diese Karte Nachrüsten. Ansonsten wähle für jede Karte mit einer aufgedruckten [energy]-Ressource auf deiner Hand eine Option:\n• Lege die Karte ab.\n• Betäube einen Charakter unter deiner Kontrolle."
+	},
+	{
+		"code": "60085",
+		"name": "Schockierende Enthüllung",
+		"text": "<b>Sobald aufgedeckt</b>: Lege für jede Karte unter deiner Kontrolle die oberste Karte deines Decks ab. Wähle für jede Karte mit einer aufgedruckten [energy]-Ressource, die du auf diese Weise abgelegt hast, eine Option:\n• Nimm 1 indirekten Schaden.\n• Platziere 1 Ladungsmarker auf Elektrische Ladung."
+	},
+	{
+		"code": "60086",
+		"flavor": "\"Das ist ein zäher Brocken!\" —Luke Cage",
+		"name": "Hammerhead",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Hammerhead einen Charakter angegriffen und ihm Schaden zugefügt hat, betäube den Charakter. Falls der Charakter bereits betäubt war, füge ihm 1 Schaden zu.",
+		"traits": "Krimineller. Maggia. Untergebener."
+	},
+	{
+		"code": "60087",
+		"flavor": "\"Das ist ein zäher Brocken!\" —Luke Cage",
+		"name": "Hammerhead",
+		"text": "Vergeltung 1. Zähigkeit.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Hammerhead einen Charakter angegriffen und ihm Schaden zugefügt hat, betäube den Charakter. Falls der Charakter bereits betäubt war, füge ihm 1 Schaden zu.",
+		"traits": "Krimineller. Maggia. Untergebener."
+	},
+	{
+		"code": "60088",
+		"flavor": "\"Das ist ein zäher Brocken!\" — Luke Cage",
+		"name": "Hammerhead",
+		"text": "Vergeltung 2. Zähigkeit.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Hammerhead einen Charakter angegriffen und ihm Schaden zugefügt hat, betäube den Charakter. Falls der Charakter bereits betäubt war, füge ihm 2 Schaden zu.",
+		"traits": "Krimineller. Maggia. Untergebener."
+	},
+	{
+		"code": "60089",
+		"flavor": "\"Stell die Waffe auf Betäubung. Ich will später noch mit ihnen reden.\" — Hammerhead",
+		"name": "Gatling-Energiegewehr",
+		"text": "Hänge diese Karte an Hammerhead an.\n<b>Erzwungene Reaktion</b>: Nachdem Hammerhead einen Charakter angegriffen hat und falls der angegriffene Charakter dabei nicht besiegt wurde, lege diese Karte ab → Hammerhead greift den Charakter erneut an.",
+		"traits": "Tech."
+	},
+	{
+		"code": "60090",
+		"name": "Dickköpfig",
+		"text": "Hänge diese Karte an Hammerhead an.\nHammerhead erhält Gestählt.\n<b>Held — Aktion</b>: Gib [energy][mental][physical]-Ressourcen aus → lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Gib dem aktivierten Gegner eine Zäh-Statuskarte.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "60091",
+		"flavor": "\"Ich bin unsichtbar, denn ich bin genau das, was du an jedem grauen, trostlosen Tag erblickst.\"",
+		"name": "Chameleon",
+		"text": "[star] Chameleon bekommt +X PLA. X ist der höchste WID-Wert unter allen Charakteren im Spiel.\n<b>Sobald aufgedeckt</b>: Chameleon treibt den Plan voran.",
+		"traits": "Krimineller. Maggia."
+	},
+	{
+		"code": "60092",
+		"flavor": "\"Bevor ich meine eigene Gang hatte, war ich ein Vollstrecker der Maggia.\" —Hammerhead",
+		"name": "Maggia-Vollstrecker",
+		"text": "Wache.\n[star] Der PLA-Wert von Maggia-Vollstrecker entspricht der Anzahl an [[Maggia]]-Gegnern im Spiel <i>(einschließlich diesem)</i>.",
+		"traits": "Krimineller. Maggia."
+	},
+	{
+		"code": "60093",
+		"flavor": "\"Wo andere Schwäche sehen, sehe ich Gelegenheit.\"",
+		"name": "Maggia-Unterboss",
+		"text": "Schurkisch.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Maggia-Unterboss gegen dich aktiviert wird und falls du betäubt bist, gib ihm für diese Aktivierung 1 zusätzliche Boost-Karte.",
+		"traits": "Krimineller. Maggia."
+	},
+	{
+		"code": "60094",
+		"flavor": "\"Willkommen in der obersten Liga.\" — Hammerhead",
+		"name": "Die Macht festigen",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem ein Scherge besiegt worden ist, gib ihn dem Schurken als verdeckte Boost-Karte."
+	},
+	{
+		"code": "60095",
+		"name": "Machtkampf",
+		"text": "<b>Sobald aufgedeckt</b>: Besiege den Schergen mit den wenigsten verbleibenden Lebenspunkten im Spiel. Lege Karten vom Begegnungsdeck ab, bis du einen Schergen ablegst. Decke den Schergen auf."
+	},
+	{
+		"code": "60096",
+		"flavor": "\"Weißt du, wie ich es bis ganz nach oben geschafft habe?\" —Hammerhead",
+		"name": "\"Mit dem Kopf voran!\"",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>:\nDiese Karte erhält Nachrüsten.\n<b>Sobald aufgedeckt (Held)</b>:\nHammerhead greift dich an. Falls du betäubt bist, bekommt Hammerhead für den Angriff +2 ANG und der Angriff erhält Overkill."
+	},
+	{
+		"code": "60097",
+		"name": "Purple Man",
+		"text": "Jeder [[Beeinflusst]]-Scherge erhält Wache.\nJede Boost-Karte aus dem \"Purple Man\"-Begegnungsset erhält: \"[star] <b>Boost</b>: Teile dir nach dieser Aktivierung diese Karte selbst als verdeckte Begegnungskarte zu.\"",
+		"traits": "Psionisch. Untergebener."
+	},
+	{
+		"code": "60098",
+		"name": "Purple Man",
+		"text": "Jeder [[Beeinflusst]]-Scherge erhält Wache und Schurkisch.\nJede Boost-Karte aus dem \"Purple Man\"-Begegnungsset erhält: \"[star] <b>Boost</b>: Teile dir nach dieser Aktivierung diese Karte selbst als verdeckte Begegnungskarte zu.\"",
+		"traits": "Psionisch. Untergebener."
+	},
+	{
+		"code": "60099",
+		"name": "Purple Man",
+		"text": "Jeder [[Beeinflusst]]-Scherge erhält Wache, Patrouille und Schurkisch.\nJede Boost-Karte aus dem \"Purple Man\"-Begegnungsset erhält: \"[star] <b>Boost</b>: Teile dir nach dieser Aktivierung diese Karte selbst als verdeckte Begegnungskarte zu.\"",
+		"traits": "Psionisch. Untergebener."
+	},
+	{
+		"code": "60100",
+		"name": "Bekehrt",
+		"text": "Behandle den Verbündeten mit diesem Anhang als [[BEEINFLUSST]]-Scherge mit leerem Textfeld. Sein PLA-Wert entspricht seinem WID-Basiswert und er nimmt keinen Folgeschaden.\n<b>Sobald aufgedeckt</b>: Hänge diese Karte an den Verbündeten mit den höchsten Kosten unter deiner Kontrolle an und verwickle ihn in einen Kampf. Ansonsten erhält diese Karte Nachrüsten.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "60101",
+		"name": "Feuerwehrmann",
+		"text": "Anfällig. <i>(Lege diesen Charakter ab, falls er betäubt oder verwirrt wird.)</i>\n[star] Die Angriffe von Feuerwehrmann erhalten Durchdringend.\n<b>Sobald besiegt</b>: Lege den Vorteil oder das Upgrade mit den höchsten Kosten aus dem Spiel ab.",
+		"traits": "Beeinflusst. Zivilist."
+	},
+	{
+		"code": "60102",
+		"flavor": "\"Wenn Sie noch ein Wort über Mr. Killgrave sagen, werde ich Sie wegen Missachtung des Gerichts belangen!\"",
+		"name": "Richterin",
+		"text": "Anfällig. <i>(Lege diesen Charakter ab, falls er betäubt oder verwirrt wird.)</i>\n<b>Sobald besiegt</b>: Platziere 3 Bedrohung auf dem Hauptplan.",
+		"traits": "Beeinflusst. Zivilist."
+	},
+	{
+		"code": "60103",
+		"flavor": "\"Der Verdächtige ist in Gewahrsam.\"",
+		"name": "Wachmann",
+		"text": "Patrouille. Anfällig. <i>(Lege diesen Charakter ab, falls er betäubt oder verwirrt wird.)</i>\n<b>Sobald besiegt</b>: Lege den Verbündeten mit dem höchsten ANG-Wert im Spiel ab.",
+		"traits": "Beeinflusst. Zivilist."
+	},
+	{
+		"code": "60104",
+		"flavor": "\"Ich stehe eigentlich mehr auf Post-Punk.\"",
+		"name": "Skater-Punk",
+		"text": "Anfällig. <i>(Lege diesen Charakter ab, falls er betäubt oder verwirrt wird.)</i>\n<b>Sobald besiegt</b>: Füge der Identität des Spielers, die diesen Schergen besiegt hat, 3 Schaden zu.",
+		"traits": "Beeinflusst. Zivilist."
+	},
+	{
+		"code": "60105",
+		"flavor": "\"Sind Liebe und Hass nicht zwei Seiten derselben Medaille?\"\n— Purple Man",
+		"name": "\"Kämpfen.\"",
+		"text": "Anwendungen (3 Befehlsmarker).\n<b>Erzwungene Aktion</b>: Erschöpfe diese Karte und entferne 1 Befehlsmarker von hier → füge einem Helden oder Verbündeten 2 Schaden zu."
+	},
+	{
+		"code": "60106",
+		"flavor": "\"Sie werden mich begleiten, wohin ich auch gehe.\" — Purple Man",
+		"name": "\"Beschützen.\"",
+		"text": "Anwendungen (3 Befehlsmarker).\n<b>Erzwungene Aktion</b>: Erschöpfe diese Karte und entferne 1 Befehlsmarker von hier → gib dem Schurken eine Zäh-Statuskarte."
+	},
+	{
+		"code": "60107",
+		"flavor": "\"Streichen Sie alle Termine aus Ihrem Kalender. Von nun an habe ich oberste Priorität.\" — Purple Man",
+		"name": "\"Dienen.\"",
+		"text": "Anwendungen (3 Befehlsmarker).\n<b>Erzwungene Aktion</b>: Erschöpfe diese Karte und entferne 1 Befehlsmarker von hier → platziere 2 Bedrohung auf dem Hauptplan."
+	},
+	{
+		"code": "60108",
+		"flavor": "\"Spüre, wie mein Wille den deinen beherrscht.\" — Purple Man",
+		"name": "Kraft der Suggestion",
+		"text": "[star] Hindernis 3[per_hero].\nJeder Scherge erhält das Merkmal [[BEEINFLUSST]]."
+	},
+	{
+		"code": "60109",
+		"flavor": "Nichts ist gefährlicher als ein überzeugender Redner mit einem Megafon.",
+		"name": "Beeinflussung der Massen",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle einen [[Beeinflusst]]-Schergen aus dem Begegnungs-Ablagestapel und decke ihn auf. Ansonsten erhält diese Karte Nachrüsten."
+	},
+	{
+		"back_link": "60110b",
+		"code": "60110a",
+		"flavor": "\"Die Zeit ist gekommen, dass ich meine Geschichte erzähle. Mein Leben. So, wie ich es erzählen möchte.\"",
+		"name": "Typhoid Mary",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald Typhoid Mary besiegt werden würde, platziere stattdessen 1 Schadensmarker auf Gestörte Psyche und setze ihre Lebenspunkte auf 10[per_hero] zurück.",
+		"traits": "Mutant. Psionisch. Untergebener."
+	},
+	{
+		"code": "60110b",
+		"flavor": "\"Ich werde nicht zulassen, dass wir jemals wieder verletzt werden.\"",
+		"name": "Bloody Mary",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald Bloody Mary besiegt werden würde, platziere stattdessen 1 Schadensmarker auf Gestörte Psyche und setze ihre Lebenspunkte auf 10[per_hero] zurück.",
+		"traits": "Mutant. Psionisch. Untergebener."
+	},
+	{
+		"back_link": "60111b",
+		"code": "60111a",
+		"flavor": "\"Die Zeit ist gekommen, dass ich meine Geschichte erzähle. Mein Leben. So, wie ich es erzählen möchte.\"",
+		"name": "Typhoid Mary",
+		"text": "Zähigkeit.\n<b>Erzwungene Unterbrechung</b>: Sobald Typhoid Mary besiegt werden würde, platziere stattdessen 1 Schadensmarker auf Gestörte Psyche und setze ihre Lebenspunkte auf 13[per_hero] zurück.",
+		"traits": "Mutant. Psionisch. Untergebener."
+	},
+	{
+		"code": "60111b",
+		"flavor": "\"Ich werde nicht zulassen, dass wir jemals wieder verletzt werden.\"",
+		"name": "Bloody Mary",
+		"text": "<b>Sobald aufgedeckt</b>: Füge jeder Identität 1 Schaden zu.\n<b>Erzwungene Unterbrechung</b>: Sobald Bloody Mary besiegt werden würde, platziere stattdessen 1 Schadensmarker auf Gestörte Psyche und setze ihre Lebenspunkte auf 13[per_hero] zurück.",
+		"traits": "Mutant. Psionisch. Untergebener."
+	},
+	{
+		"code": "60112",
+		"name": "Gestörte Psyche",
+		"text": "Spielaufbau.\n<b>Spielaufbau</b>: Bringe den Schurken mit einer zufälligen Seite nach oben ins Spiel <i>(und decke ihn auf)</i>.\n<b>Erzwungene Unterbrechung</b>: Sobald die Schurkenphase endet, drehe den Schurken um.\n<b>Falls hier 3 oder mehr Marker liegen, gewinnen die Spieler das Spiel!</b>"
+	},
+	{
+		"back_link": "60113b",
+		"code": "60113a",
+		"flavor": "\"Mary, ich bin's. Ich möchte nicht gegen dich kämpfen.\" — Matt Murdock",
+		"name": "Vertrauen aufbauen",
+		"text": "Dauerhaft. Spielaufbau.\n[star] Im Expertenmodus erhält diese Karte Hindernis 3[per_hero].\n<b>Sobald besiegt</b>: Platziere 1 Bedrohungsmarker auf Gestörte Psyche. Drehe diese Karte um."
+	},
+	{
+		"code": "60113b",
+		"flavor": "\"Eine von uns ist sanft, eine von uns ist es nicht und eine von uns ist rachsüchtig.\"",
+		"name": "Mary Walker",
+		"text": "Hänge diese Karte an den Schurken an. Dauerhaft.\n[star] Der Schurke mit diesem Anhang kann nicht aktiviert werden.\n<b>Erzwungene Reaktion</b>: Nachdem der Schurke Schaden genommen hat oder die Runde beendet worden ist, teile jedem Spieler 1 verdeckte Begegnungskarte zu und drehe diese Karte um.",
+		"traits": "Person."
+	},
+	{
+		"code": "60114",
+		"name": "Telekinese",
+		"text": "Hänge diese Karte an den Schurken an.\n<b>Held — Aktion</b>: Gib [mental] [mental]-Ressourcen aus → lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Falls Typhoid Mary aktiviert ist, nimm 3 indirekten Schaden. Erschöpfe jeden Charakter, der auf diese Weise Schaden erlitten hat.",
+		"traits": "Psionisch. Superkraft."
+	},
+	{
+		"code": "60115",
+		"name": "Psionischer Hieb",
+		"text": "<b>Sobald aufgedeckt</b>: Falls der Anhang Mary Walker im Spiel ist, drehe ihn um und decke Vertrauen aufbauen auf. Der Schurke treibt den Plan voran.\n<hr />\n[star] <b>Boost</b>: Falls Typhoid Mary aktiviert ist, füge einem Verbündeten unter deiner Kontrolle 3 Schaden zu."
+	},
+	{
+		"code": "60116",
+		"flavor": "\"SCHLUSS JETZT!\" — Typhoid Mary",
+		"name": "Psi-Nova",
+		"text": "<b>Sobald aufgedeckt</b>: Füge jedem Charakter unter deiner Kontrolle 1 Schaden zu. Du wirst betäubt.\n<hr />\n[star] <b>Boost</b>: Falls Typhoid Mary aktiviert ist, wirst du betäubt."
+	},
+	{
+		"code": "60117",
+		"name": "Erschaffene Rüstung",
+		"text": "Hänge diese Karte an den Schurken an.\n<b>Erzwungene Unterbrechung</b>: Sobald der Schurke eine beliebige Menge an Schaden nehmen würde, platziere ihn stattdessen hier. Falls dann 5 oder mehr Schaden auf dieser Karte liegt (8 oder mehr im Expertenmodus), lege diesen Anhang ab.\n<hr />\n[star] <b>Boost</b>: Falls Bloody Mary aktiviert ist, wirst du verwirrt.",
+		"traits": "Rüstung."
+	},
+	{
+		"code": "60118",
+		"name": "Klingenhagel",
+		"text": "<b>Sobald aufgedeckt</b>: Falls der Anhang Mary Walker im Spiel ist, drehe ihn um und decke Vertrauen aufbauen auf. Der Schurke greift dich an <i>(selbst in Alter-Ego-Gestalt)</i>.\n<hr />\n[star] <b>Boost</b>: Falls Bloody Mary aktiviert ist, nimm 2 Schaden."
+	},
+	{
+		"code": "60119",
+		"flavor": "\"Wenn wir so viele Mauern wie möglich um uns aufbauen, können sie uns nichts anhaben.\" — Bloody Mary",
+		"name": "Improvisiertes Bollwerk",
+		"text": "Nachrüsten.\n<b>Sobald aufgedeckt</b>: Gib dem Schurken eine Zäh-Statuskarte.\n<hr />\n[star] <b>Boost</b>: Falls Bloody Mary aktiviert ist, gib ihr eine Zäh-Statuskarte."
+	},
+	{
+		"code": "60120",
+		"flavor": "\"Lasst uns alle aufeinander aufpassen. Nur so können wir in dieser Stadt überleben.\" — Typhoid Mary",
+		"name": "Späher der Hand",
+		"text": "Wache. Zähigkeit.\n<hr />\n[star] <b>Boost</b>: Gib dem aktivierten Gegner 1 zusätzliche Boost-Karte.",
+		"traits": "Hand. Ninja."
+	},
+	{
+		"back_link": "60121b",
+		"code": "60121a",
+		"name": "Raub im Kunstmuseum",
+		"text": "<b>Inhalt</b>: Der gewählte [[Untergebener]]-Schurke <i>(siehe Regelheft S. 5)</i> und sein Set. \"Raub im Kunstmuseum\"- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Polizisten und Die Eule)</i>.\n<b>Spielaufbau</b>: Finde die 4 [[Kunst]]-Anhänge dieses Begegnungssets und hänge 1 zufälligen davon an den Schurken an. Mische die anderen 3 in das Begegnungsdeck."
+	},
+	{
+		"code": "60121b",
+		"name": "Raub im Kunstmuseum",
+		"text": "[star] X ist die Anzahl an [[Kunst]]-Anhängen am Schurken plus 1.\n<b>Erzwungene Reaktion</b>: Nachdem ein Gegner einen unverteidigten Angriff gegen eine Identität durchgeführt hat, hänge 1 [[Kunst]]-Anhang von jener Identität an den Schurken an.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"code": "60122",
+		"name": "Unmögliche Skulptur",
+		"text": "Nachrüsten.\nHänge diese Karte an den Schurken an.\n<b>Erzwungene Reaktion</b>: Nachdem diese Karte an einen Charakter angehängt worden ist, verwirre ihn.\n<b>Held — Aktion</b>: Gib eine [mental]-Ressource aus oder erschöpfe deinen Helden → hänge diese Karte an deinen Helden an.",
+		"traits": "Kunst."
+	},
+	{
+		"code": "60123",
+		"name": "Inspirierende Keramik",
+		"text": "Nachrüsten.\nHänge diese Karte an den Schurken an.\nDer Charakter mit diesem Anhang erhält Gestählt.\n<b>Held — Aktion</b>: Gib eine [wild]-Ressource aus oder erschöpfe deinen Helden → hänge diese Karte an deinen Helden an.",
+		"traits": "Kunst."
+	},
+	{
+		"code": "60124",
+		"name": "Schild-Replik",
+		"text": "Nachrüsten.\nHänge diese Karte an den Schurken an.\n<b>Erzwungene Reaktion</b>: Nachdem diese Karte an einen Charakter angehängt worden ist, gib ihm 1 Zäh-Statuskarte.\n<b>Held — Aktion</b>: Gib eine [physical]-Ressource aus oder erschöpfe deinen Helden → hänge diese Karte an deinen Helden an.",
+		"traits": "Kunst."
+	},
+	{
+		"code": "60125",
+		"name": "Überwältigendes Gemälde",
+		"text": "Nachrüsten.\nHänge diese Karte an den Schurken an.\n<b>Erzwungene Reaktion</b>: Nachdem diese Karte an einen Charakter angehängt worden ist, betäube ihn.\n<b>Held — Aktion</b>: Gib eine [energy]-Ressource aus oder erschöpfe deinen Helden → hänge diese Karte an deinen Helden an.",
+		"traits": "Kunst."
+	},
+	{
+		"code": "60126",
+		"name": "Kunstdiebin",
+		"text": "<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck und den Ablagestapel nach einem [[Kunst]]-Anhang und hänge ihn an den Schurken an. Falls du das nicht kannst, verschiebe einen [[Kunst]]-Anhang von einer Identität auf den Schurken.\n<hr />\n[star] <b>Boost</b>: Verschiebe einen [[Kunst]]-Anhang von einer Identität auf den Schurken.",
+		"traits": "Dieb."
+	},
+	{
+		"code": "60127",
+		"name": "Tauziehen",
+		"text": "<b>Sobald aufgedeckt</b>: Du darfst [physical] [physical] [physical]-Ressourcen ausgeben, um einen [[KUNST]]-Anhang vom Schurken auf deine Identität zu verschieben. Ansonsten verschiebe einen [[KUNST]]-Anhang von einer Identität auf den Schurken und diese Karte erhält Nachrüsten."
+	},
+	{
+		"back_link": "60128b",
+		"code": "60128a",
+		"name": "Die Flucht",
+		"text": "<b>Inhalt</b>: Der gewählte [[UNTERGEBENER]]-Schurke <i>(siehe Regelheft S. 5)</i> und sein Set. \"Die Flucht\"- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Polizisten und Spritztour)</i>.\n<b>Spielaufbau</b>: Platziere hier 1 Geschwindigkeitsmarker <i>(2 Marker stattdessen im Expertenmodus)</i>. Hänge den Anhang Davonfahren <i>([dd] 129A)</i> an den Schurken an."
+	},
+	{
+		"code": "60128b",
+		"name": "Die Flucht",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald die Runde endet und falls Bedrohung auf dieser Karte liegt, handle jeden der folgenden Schritte ab:\n1. Platziere hier 1 Geschwindigkeitsmarker.\n2. Falls der Anhang Auf gleicher Höhe im Spiel ist, drehe ihn um auf Davonfahren. Ansonsten platziere hier 1 zusätzlichen Geschwindigkeitsmarker.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "60129b",
+		"code": "60129a",
+		"name": "Davonfahren",
+		"text": "Dauerhaft. Hänge diese Karte an den Schurken an.\nFalls keine Bedrohung auf dem Hauptplan liegt, drehe diese Karte um.\n[star] Die Angriffe des Schurken mit diesem Anhang erhalten Fernkampf.\n<b>Erzwungene Unterbrechung</b>: Sobald dem Schurken eine beliebige Menge an Schaden zugefügt werden würde, entferne stattdessen dieselbe Menge an Bedrohung vom Hauptplan <i>(ignoriere dabei Krisensymbole ([crisis]))</i>."
+	},
+	{
+		"code": "60129b",
+		"flavor": "Der Verkehr in New York City ist brutal.",
+		"name": "Auf gleicher Höhe",
+		"text": "Dauerhaft.\n<b>Sobald aufgedeckt</b>: Jeder Spieler nimmt 1 indirekten Schaden. Der Schurke nimmt 2[per_hero] Schaden."
+	},
+	{
+		"code": "60130",
+		"name": "Begleitfahrzeug",
+		"text": "Patrouille. Wache.\nFalls mindestens so viele Geschwindigkeitsmarker auf dem Hauptplan liegen:\n- 3 — Begleitfahrzeug erhält Zähigkeit.\n- 6 — Begleitfahrzeug erhält außerdem Erstschlag.\n- 9 — Begleitfahrzeug erhält außerdem Nachrüsten.",
+		"traits": "Fahrzeug."
+	},
+	{
+		"code": "60131",
+		"flavor": "\"Mach mir das mal nach, Johnny Blaze!\" — Echo",
+		"name": "Quer stehender Tanklaster",
+		"text": "[star] Hindernis 1[per_hero].\nDem Schurken kann kein Schaden zugefügt werden."
+	},
+	{
+		"code": "60132",
+		"flavor": "Skreeeeeee!",
+		"name": "Quietschende Reifen",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle für jeden Geschwindigkeitsmarker auf dem Hauptplan eine Option:\n• Gib 1 beliebige Ressource aus.\n• Platziere 1 Bedrohung auf dem Hauptplan."
+	},
+	{
+		"code": "60133",
+		"flavor": "\"Ihr seid hoffentlich angeschnallt!\" — Iron Fist",
+		"name": "Fußgänger",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle für jeden Geschwindigkeitsmarker auf dem Hauptplan eine Option:\n• Erschöpfe einen Charakter unter deiner Kontrolle.\n• Nimm 1 indirekten Schaden."
+	},
+	{
+		"back_link": "60134b",
+		"code": "60134a",
+		"name": "Schutzgelderpressung",
+		"text": "<b>Inhalt</b>: Der gewählte [[Untergebener]]-Schurke <i>(siehe Regelheft S. 5)</i> und sein Set. Schutzgelderpressung- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Katastrophen und Tracksuit-Mafia)</i>.\n<b>Spielaufbau</b>: Jeder Spieler wählt einen Schutzgelderpressung-Hauptplan <i>(einen zufälligen im Expertenmodus)</i>, platziert ihn in seiner Spielzone und dreht ihn auf seine 1B-Seite um. Lege jeden nicht verwendeten Hauptplan als nicht im Spiel beiseite."
+	},
+	{
+		"code": "60134b",
+		"name": "Kampf in der Bodega",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem ein Charakter in dieser Spielzone angegriffen worden ist, füge dem Angreifer 1 Schaden zu und platziere hier 1 Bedrohung. (Nur ein Mal pro Phase im Standardmodus.)\n<b>Falls irgendein Hauptplan vollendet ist oder irgendein Spieler ausscheidet, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "60135b",
+		"code": "60135a",
+		"name": "Schutzgelderpressung",
+		"text": "<b>Inhalt</b>: Der gewählte [[UNTERGEBENER]]-Schurke <i>(siehe Regelheft S. 5)</i> und sein Set. Schutzgelderpressung- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Katastrophen und Tracksuit-Mafia)</i>.\n<b>Spielaufbau</b>: Jeder Spieler wählt einen Schutzgelderpressung-Hauptplan <i>(einen zufälligen im Expertenmodus)</i>, platziert ihn in seiner Spielzone und dreht ihn auf seine 1B-Seite um. Lege jeden nicht verwendeten Hauptplan als nicht im Spiel beiseite."
+	},
+	{
+		"code": "60135b",
+		"name": "Ein Bulle im Porzellanladen",
+		"text": "<b>Erzwungene Unterbrechung</b>: Sobald einem Verbündeten in dieser Spielzone überschüssiger Schaden zugefügt wird (<i>einem Verbündeten oder Schergen im Expertenmodus</i>), platziere so viel Bedrohung auf diesem Plan.\n<b>Falls irgendein Hauptplan vollendet ist oder irgendein Spieler ausscheidet, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "60136b",
+		"code": "60136a",
+		"name": "Schutzgelderpressung",
+		"text": "<b>Inhalt</b>: Der gewählte [[UNTERGEBENER]]-Schurke <i>(siehe Regelheft S. 5)</i> und sein Set. Schutzgelderpressung- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Katastrophen und Tracksuit-Mafia)</i>.\n<b>Spielaufbau</b>: Jeder Spieler wählt einen Schutzgelderpressung-Hauptplan <i>(einen zufälligen im Expertenmodus)</i>, platziert ihn in seiner Spielzone und dreht ihn auf seine 1B-Seite um. Lege jeden nicht verwendeten Hauptplan als nicht im Spiel beiseite."
+	},
+	{
+		"code": "60136b",
+		"flavor": "\"Komm runter! Das ist doch nur der Schonwaschgang.\" — Jessica Jones",
+		"name": "Gewaschen und verprügelt",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem ein Charakter in dieser Spielzone ins Spiel gekommen ist, füge ihm 1 Schaden zu und platziere hier 1 Bedrohung.\n<b>Falls irgendein Hauptplan vollendet ist oder irgendein Spieler ausscheidet, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "60137b",
+		"code": "60137a",
+		"name": "Schutzgelderpressung",
+		"text": "<b>Inhalt</b>: Der gewählte [[UNTERGEBENER]]-Schurke <i>(siehe Regelheft S. 5)</i> und sein Set. Schutzgelderpressung- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Katastrophen und Tracksuit-Mafia)</i>.\n<b>Spielaufbau</b>: Jeder Spieler wählt einen Schutzgelderpressung-Hauptplan <i>(einen zufälligen im Expertenmodus)</i>, platziert ihn in seiner Spielzone und dreht ihn auf seine 1B-Seite um. Lege jeden nicht verwendeten Hauptplan als nicht im Spiel beiseite."
+	},
+	{
+		"code": "60137b",
+		"name": "Showdown im Pfandhaus",
+		"text": "Senke die Kosten des ersten Upgrades, das jede Runde in diese Spielzone gespielt wird, um 1.\n<b>Erzwungene Reaktion</b>: Nachdem ein Anhang oder Upgrade in dieser Spielzone ins Spiel gekommen ist, platziere hier 1 Bedrohung.\n<b>Falls irgendein Hauptplan vollendet ist oder irgendein Spieler ausscheidet, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "60138b",
+		"code": "60138a",
+		"name": "Schutzgelderpressung",
+		"text": "<b>Inhalt</b>: Der gewählte [[UNTERGEBENER]]-Schurke <i>(siehe Regelheft S. 5)</i> und sein Set. Schutzgelderpressung- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Katastrophen und Tracksuit-Mafia)</i>.\n<b>Spielaufbau</b>: Jeder Spieler wählt einen Schutzgelderpressung-Hauptplan <i>(einen zufälligen im Expertenmodus)</i>, platziert ihn in seiner Spielzone und dreht ihn auf seine 1B-Seite um. Lege jeden nicht verwendeten Hauptplan als nicht im Spiel beiseite."
+	},
+	{
+		"code": "60138b",
+		"name": "Ein Stück Pizza abbekommen",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem ein Charakter in dieser Spielzone einen anderen Charakter oder einen Nebenplan <i>(in einer beliebigen Spielzone)</i> besiegt hat, heile 1 Schaden vom siegreichen Charakter und platziere hier 1 Bedrohung.\n<b>Falls irgendein Hauptplan vollendet ist oder irgendein Spieler ausscheidet, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"code": "60139",
+		"name": "Ladenbesitzer",
+		"text": "<b>Sobald aufgedeckt</b>: Bringe Ladenbesitzer unter deiner Kontrolle ins Spiel. Diese Karte erhält Nachrüsten.\n<b>Erzwungene Unterbrechung</b>: Sobald dieser Verbündete das Spiel verlässt, platziere 4 Bedrohung auf dem Hauptplan in deiner Spielzone.",
+		"traits": "Zivilist."
+	},
+	{
+		"code": "60140",
+		"name": "Man-Bull",
+		"text": "[star] <b>Erzwungene Reaktion</b>: Nachdem Man-Bull angegriffen hat, platziere so viel Bedrohung auf dem Hauptplan, wie durch den Angriff überschüssiger Schaden zugefügt wurde.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, platziere so viel Bedrohung auf dem Hauptplan, wie durch den Angriff überschüssiger Schaden zugefügt wurde.",
+		"traits": "Schläger."
+	},
+	{
+		"code": "60141",
+		"name": "Ortswechsel",
+		"text": "Nachrüsten.\n<b>Sobald aufgedeckt</b>: Tausche deinen Hauptplan gegen einen zufälligen beiseitegelegten Hauptplan. Platziere die Bedrohung vom vorherigen Plan auf dem neuen Plan.\n<hr />\n[star] <b>Boost</b>: Handle die \"<b>Sobald aufgedeckt</b>\"-Fähigkeit dieser Karte ab."
+	},
+	{
+		"back_link": "60142b",
+		"code": "60142a",
+		"name": "Ausbruch aus dem Raft",
+		"text": "<b>Inhalt</b>: Der gewählte [[Untergebener]]-Schurke <i>(siehe Regelheft S. 5)</i> und sein Set. \"Ausbruch aus dem Raft\"- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Die Eule und Tombstone)</i>.\n<b>Spielaufbau</b>: Hänge Generalschlüssel an den Schurken an. Jeder Spieler legt Karten vom Begegnungsdeck ab, bis er einen [[Häftling]]-Schergen ablegt, und deckt den Schergen auf."
+	},
+	{
+		"code": "60142b",
+		"flavor": "\"Zieht los und sorgt für Chaos!\" — Proxima Midnight",
+		"name": "Ausbruch aus dem Raft",
+		"text": "Jeder Scherge erhält: \"<b>Sobald besiegt</b>: Entferne 1 Bedrohung vom Hauptplan (2 Bedrohung stattdessen, falls dieser Scherge das Merkmal [[Elite]] hat).\"\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"code": "60143",
+		"flavor": ">Sicherheitsprotokoll überschrieben.\n>Türverriegelung deaktiviert.",
+		"name": "Generalschlüssel",
+		"text": "Hänge diese Karte an den Schurken an.\nDauerhaft.\n[star] <b>Erzwungene Reaktion</b>: Nachdem der Schurke gegen dich den Plan vorangetrieben hat, teile dir selbst jede Boost-Karte der Aktivierung, die ein Scherge ist, als verdeckte Begegnungskarte zu.",
+		"traits": "Gegenstand."
+	},
+	{
+		"code": "60144",
+		"name": "Absorbing Man",
+		"text": "Schurkisch.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Absorbing Man dich angreift, schiebe die oberste Karte deines Decks unter ihn. Absorbing Man bekommt für diesen Angriff für jeden unterschiedlichen Ressourcentyp <i>([energy], [mental], [physical] und [wild])</i> auf den Karten, die unter ihn geschoben sind, +1 ANG.",
+		"traits": "Elite. Häftling. Schläger."
+	},
+	{
+		"code": "60145",
+		"name": "Baron Zemo",
+		"text": "Schurkisch.\nBehandle jeden Verbündeten mit Bedrohung als einen [[Getäuscht]]-Schergen mit leerem Textfeld. Sein PLA-Wert entspricht seinem WID-Basiswert und er nimmt keinen Folgeschaden.\n<b>Sobald aufgedeckt</b>: Platziere 1 Bedrohung auf einem Verbündeten ohne Bedrohung. Er verwickelt seinen kontrollierenden Spieler in einen Kampf.",
+		"traits": "Elite. Häftling. Hydra."
+	},
+	{
+		"code": "60146",
+		"flavor": "\"Schiff, auf diese Koordinaten zielen!\"",
+		"name": "Drang",
+		"text": "Schurkisch.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Drang dich angegriffen hat, platziere 1 Bombardierungsmarker auf ihm. Nimm dann für jeden Bombardierungsmarker auf Drang 1 indirekten Schaden.",
+		"traits": "Badoon. Elite. Häftling."
+	},
+	{
+		"code": "60147",
+		"name": "Mysterio",
+		"text": "Schurkisch.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Mysterio dich angegriffen hat, teile dir selbst jede Boost-Karte der Aktivierung, die ein Verrat ist, als verdeckte Begegnungskarte zu.",
+		"traits": "Elite. Häftling. Krimineller."
+	},
+	{
+		"code": "60148",
+		"name": "Proxima Midnight",
+		"text": "Schurkisch.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Proxima Midnight dich angreift, wähle: Platziere entweder 1 Bedrohung auf dem Hauptplan oder Proxima Midnight bekommt für diesen Angriff +2 ANG.",
+		"traits": "Black Order. Elite. Häftling."
+	},
+	{
+		"code": "60149",
+		"name": "Rhino",
+		"text": "Schurkisch. Zähigkeit.\n[star] Rhinos Angriffe erhalten Overkill.\n<hr />\n[star] <b>Boost</b>: Gib dem aktivierten Gegner eine Zäh-Statuskarte.",
+		"traits": "Elite. Häftling. Schläger."
+	},
+	{
+		"code": "60150",
+		"name": "Inhaftiert",
+		"text": "Du kannst nicht Widerstand leisten, angreifen oder in deine Alter-Ego-Gestalt wechseln.\n<b>Held — Aktion</b>: Gib 3 beliebige Ressourcen aus oder erschöpfe Charaktere unter deiner Kontrolle mit einem Gesamt-WID-Wert von 3 oder mehr → lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Decke diese Karte auf."
+	},
+	{
+		"back_link": "60151b",
+		"code": "60151a",
+		"name": "Stoppt die Druckpressen!",
+		"text": "<b>Inhalt</b>: Der gewählte [[UNTERGEBENER]]-Schurke <i>(siehe Regelheft S. 5)</i> und sein Set. \"Stoppt die Druckpressen!\"- und Standard-Begegnungssets. Zwei modulare Begegnungssets <i>(Tombstone und Tracksuit-Mafia)</i>.\n<b>Spielaufbau</b>: Bringe die Umgebung Daily Bugle ins Spiel. Jeder Spieler bringt 1 zufälligen [[DAILY BUGLE]]-Vorteil aus diesem Begegnungsset unter seiner Kontrolle ins Spiel. Entferne jeden verbleibenden [[DAILY BUGLE]]-Vorteil aus dem Spiel."
+	},
+	{
+		"code": "60151b",
+		"name": "Stoppt die Druckpressen!",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem ein Gegner einen unverteidigten Angriff gegen dich durchgeführt hat, wähle:\n• Platziere hier 2 Bedrohung (3 Bedrohung stattdessen im Expertenmodus).\n• Entferne 1 Ausdauermarker von einem [[Daily Bugle]]-Vorteil unter deiner Kontrolle.\n<b>Falls ein [[Daily Bugle]]-Vorteil das Spiel verlässt oder dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"code": "60152",
+		"flavor": "Unter der Leitung von J. Jonah Jameson wurde der Daily Bugle zu einer der meistgelesenen Zeitungen der Vereinigten Staaten.",
+		"name": "Daily Bugle",
+		"text": "<b>Alter Ego — Aktion</b>: Erschöpfe einen [[DAILY BUGLE]]-Vorteil unter deiner Kontrolle → platziere 1 Ausdauermarker auf dem Vorteil. <i>(Jeder Spieler kann dies tun.)</i>"
+	},
+	{
+		"code": "60153",
+		"name": "Ben Urich",
+		"text": "Anwendungen (3 Ausdauermarker).\n<b>Aktion</b>: Erschöpfe Ben Urich und entferne 1 Ausdauermarker von ihm → sieh dir die obersten 2 Karten des Begegnungsdecks an. Du darfst 1 Karte davon ablegen. <i>(Lege den Rest in unveränderter Reihenfolge zurück.)</i>",
+		"traits": "Daily Bugle. Person."
+	},
+	{
+		"code": "60154",
+		"name": "Betty Brant",
+		"text": "Anwendungen (3 Ausdauermarker).\n<b>Unterbrechung</b>: Sobald eine Boost-Karte auf ihre offene Seite gedreht wird, erschöpfe Betty Brant und entferne 1 Ausdauermarker von ihr → hebe die Boost-Symbole und die \"<b>Boost</b>\"-Fähigkeit der Karte auf. Gib dem aktivierten Gegner für diese Aktivierung eine weitere Boost-Karte.",
+		"traits": "Daily Bugle. Person."
+	},
+	{
+		"code": "60155",
+		"name": "J. Jonah Jameson",
+		"text": "Anwendungen (3 Ausdauermarker).\n<b>Aktion</b>: Erschöpfe J. Jonah Jameson, entferne 1 Ausdauermarker von ihm und teile dir selbst 1 verdeckte Begegnungskarte zu → ziehe 2 Karten.",
+		"traits": "Daily Bugle. Person."
+	},
+	{
+		"code": "60156",
+		"name": "Robbie Robertson",
+		"text": "Anwendungen (3 Ausdauermarker).\n<b>Reaktion</b>: Nachdem einem Spieler eine verdeckte Begegnungskarte zugeteilt worden ist, erschöpfe Robbie Robertson und entferne 1 Ausdauermarker von ihm → sieh dir die Begegnungskarte an. Du darfst sie ablegen und dem Spieler eine weitere verdeckte Begegnungskarte zuteilen.",
+		"traits": "Daily Bugle. Person."
+	},
+	{
+		"code": "60157",
+		"flavor": "\"Ich würde mich freuen, wenn Ihre Leser meine Seite der Geschichte erfahren würden. Nun, wo soll ich anfangen ...?\"",
+		"name": "Exklusivinterview",
+		"text": "[[DAILY BUGLE]]-Vorteile können nicht spielbereit gemacht werden.\n<b>Sobald aufgedeckt</b>: Erschöpfe alle [[DAILY BUGLE]]-Vorteile."
+	},
+	{
+		"code": "60158",
+		"name": "Eilmeldung",
+		"text": "<b>Sobald aufgedeckt</b>: Wähle:\n• Erschöpfe einen [[DAILY BUGLE]]-Vorteil <i>(unter der Kontrolle eines beliebigen Spielers)</i> und entferne 1 Ausdauermarker von ihm.\n• Platziere 2 Bedrohung auf dem Hauptplan.\n<hr />\n[star] <b>Boost</b>: Erschöpfe einen [[DAILY BUGLE]]-Vorteil <i>(unter der Kontrolle eines beliebigen Spielers)</i>."
+	},
+	{
+		"back_link": "60159b",
+		"code": "60159a",
+		"name": "Kingpin",
+		"text": "Gestählt.\nKingpin kann kein Schaden zugefügt werden und es können keine Upgrades an ihn angehängt werden. <i>(Die Spieler müssen Öffentliche Unterstützung sammeln, um ihn direkt bekämpfen zu können.)</i>\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Kingpin dich angreifen würde, treibt er stattdessen den Plan voran.",
+		"traits": "Krimineller."
+	},
+	{
+		"code": "60159b",
+		"name": "Kingpin",
+		"text": "Standhaft.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Kingpin gegen dich aktiviert wird und falls du nicht mit einem Schergen im Kampf bist, gib Kingpin für diese Aktivierung 1 zusätzliche Boost-Karte.",
+		"traits": "Kampfkünstler. Krimineller."
+	},
+	{
+		"back_link": "60160b",
+		"code": "60160a",
+		"name": "Kingpin",
+		"text": "Gestählt.\nKingpin kann kein Schaden zugefügt werden und es können keine Upgrades an ihn angehängt werden. <i>(Die Spieler müssen Öffentliche Unterstützung sammeln, um ihn direkt bekämpfen zu können.)</i>\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Kingpin dich angreifen würde, treibt er stattdessen den Plan voran.",
+		"traits": "Krimineller."
+	},
+	{
+		"code": "60160b",
+		"name": "Kingpin",
+		"text": "Standhaft.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Kingpin gegen dich aktiviert wird und falls du nicht mit einem Schergen im Kampf bist, gib Kingpin für diese Aktivierung 1 zusätzliche Boost-Karte. Falls diese Aktivierung ein Angriff ist, erhält er Overkill.",
+		"traits": "Kampfkünstler. Krimineller."
+	},
+	{
+		"back_link": "60161b",
+		"code": "60161a",
+		"name": "Das Königsgambit",
+		"text": "<b>Inhalt</b>: Kingpin (A1) <i>(stattdessen Kingpin (B1) im Expertenmodus)</i>. Kingpin-Begegnungsset. Zwei modulare Begegnungssets <i>(Tombstone und Tracksuit-Mafia)</i>.\n<b>Spielaufbau</b>: Jeder Spieler deckt seinen beiseitegelegten Erzfeind-Schergen auf. Jeder Spieler, dessen Erzfeind-Scherge den gleichen Namen wie ein Charakter im Spiel hat, entfernt stattdessen seinen Erzfeind-Schergen aus dem Spiel und findet dann einen [[UNTERGEBENER]]-Schergen, der nicht im Spiel ist, und deckt ihn auf."
+	},
+	{
+		"code": "60161b",
+		"name": "Das Königsgambit",
+		"text": "<b>Sobald aufgedeckt</b>: Bringe Öffentliche Unterstützung mit der [[Niedrig]]-Seite nach oben ins Spiel.\n<b>Held — Aktion</b>: Entferne 5 Bedrohung von dieser Karte (4 Bedrohung stattdessen im Expertenmodus). Mische den Begegnungs-Ablagestapel in das Begegnungsdeck, dann lege Karten vom Begegnungsdeck ab, bis ein Scherge abgelegt wird, und decke ihn auf.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "60162b",
+		"code": "60162a",
+		"flavor": "\"Genug der Spiele. Ich will, dass diese Weltverbesserer verschwinden. Für immer!\" — Kingpin",
+		"name": "Endspiel",
+		"text": "<b>Sobald aufgedeckt</b>: Jeder Spieler findet seinen Erzfeind-Schergen und deckt ihn auf. Jeder Spieler, dessen Erzfeind-Scherge nicht auf diese Weise ins Spiel gekommen ist, findet einen [[UNTERGEBENER]]-Schergen, der nicht im Spiel ist, und deckt ihn auf. Im Expertenmodus findet der Startspieler den Nebenplan Organisiertes Verbrechen und deckt ihn auf."
+	},
+	{
+		"code": "60162b",
+		"flavor": "\"Ihr sogenannten Helden seid uns allen schon viel zu lange ein Dorn im Auge. Gemeinsam werden wir euch vernichten und über diese Stadt herrschen!\" — Kingpin",
+		"name": "Endspiel",
+		"text": "Jeder Scherge erhält Wache.\n<b>Falls dieser Abschnitt vollendet ist, verlieren die Spieler das Spiel.</b>"
+	},
+	{
+		"back_link": "60163b",
+		"code": "60163a",
+		"name": "Öffentliche Unterstützung",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem ein Scherge besiegt worden ist, platziere hier 1 Unterstützungsmarker.\n<b>Erzwungene Unterbrechung</b>: Sobald die Schurkenphase beginnt und falls hier mindestens 2[per_hero]+2 Unterstützungsmarker liegen, drehe Kingpin um und rücke den Hauptplan zu Abschnitt 2A vor. Drehe dann diese Karte um.",
+		"traits": "Niedrig."
+	},
+	{
+		"code": "60163b",
+		"flavor": "\"Nett von denen, dass sie sich mal dankbar zeigen! Wenigstens das eine Mal.\" — Jessica Jones",
+		"name": "Öffentliche Unterstützung",
+		"text": "<b>Unterbrechung</b>: Sobald einem Gegner eine verdeckte Boost-Karte gegeben werden würde, entferne stattdessen 1[per_hero] Unterstützungsmarker von dieser Karte.\n<b>Erzwungene Reaktion</b>: Nachdem ein Scherge besiegt worden ist, platziere hier 1 Unterstützungsmarker.",
+		"traits": "Hoch."
+	},
+	{
+		"code": "60164",
+		"name": "Umklammerung",
+		"text": "Falls Kingpin das Merkmal [[KAMPFKÜNSTLER]] hat, hänge diese Karte an deinen Helden an. Ansonsten erhält diese Karte Nachrüsten.\nAnwendungen (3 Griffmarker).\nDu kannst nicht in deine Alter-Ego-Gestalt wechseln.\n<b>Erzwungene Unterbrechung</b>: Sobald du Widerstand leisten oder angreifen würdest, entferne stattdessen 1 Griffmarker von dieser Karte.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "60165",
+		"name": "James Wesley",
+		"text": "<b>Sobald aufgedeckt</b>: Hänge diese Karte an Kingpin an und gib ihm eine verdeckte Boost-Karte.\n<b>Held — Aktion</b>: Lege ein [[WIDERSTAND]]-Ereignis von deiner Hand ab → lege James Wesley ab. Kingpin treibt den Plan voran.\n<hr />\n[star] <b>Boost</b>: Hänge diese Karte an Kingpin an.",
+		"traits": "Person."
+	},
+	{
+		"code": "60166",
+		"name": "Kingpins Gehstock",
+		"text": "<b>Sobald aufgedeckt</b>: Hänge diese Karte an Kingpin an. Du wirst betäubt.\n<b>Erzwungene Reaktion</b>: Nachdem Kingpin einen Helden angegriffen und ihm Schaden zugefügt hat, betäube den Helden. Falls ein Held auf diese Weise betäubt wird, lege diese Karte ab.\n<hr />\n[star] <b>Boost</b>: Du wirst betäubt. Falls du bereits betäubt bist, nimm 1 Schaden.",
+		"traits": "Waffe."
+	},
+	{
+		"code": "60167",
+		"name": "Berg aus Muskeln",
+		"text": "Falls Kingpin das Merkmal [[Kampfkünstler]] hat, hänge diese Karte an ihn an. Ansonsten erhält diese Karte Nachrüsten.\nKingpin erhält Vergeltung 1.\n<b>Erzwungene Unterbrechung</b>: Sobald Kingpin eine beliebige Menge an Schaden nehmen würde, platziere ihn stattdessen hier. Falls dann 8 oder mehr Schaden auf dieser Karte liegt, lege sie ab.",
+		"traits": "Zustand."
+	},
+	{
+		"code": "60168",
+		"name": "Vanessa Fisk",
+		"text": "<b>Sobald aufgedeckt</b>: Hänge diese Karte an Kingpin an. Du wirst verwirrt.\n<b>Held — Aktion</b>: Lege ein [[ANGRIFF]]-Ereignis von deiner Hand ab → lege Vanessa Fisk ab. Kingpin greift dich an.\n<hr />\n[star] <b>Boost</b>: Du wirst verwirrt. Falls du bereits verwirrt bist, platziere 1 Bedrohung auf dem Hauptplan.",
+		"traits": "Person."
+	},
+	{
+		"code": "60169",
+		"name": "Black Cat",
+		"text": "Schurkisch.\nSolange hier 4 Bedrohung liegt, behandle Black Cat als eine Verbündete, die 2 Folgeschaden nimmt, nachdem sie angegriffen oder Widerstand geleistet hat.\n<b>Held — Aktion</b>: Gib eine [mental]-Ressource aus → platziere hier 1 Bedrohung. Falls dann 4 Bedrohung auf ihr liegt, übernimm die Kontrolle über Black Cat als Verbündete.",
+		"traits": "Dieb. Untergebener."
+	},
+	{
+		"code": "60170",
+		"name": "Diamondback",
+		"text": "Schurkisch.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald Diamondback dich angreift, nimm 1 Schaden.\n<hr />\n[star] <b>Boost</b>: Nimm 1 Schaden.",
+		"traits": "Krimineller. Untergebener."
+	},
+	{
+		"code": "60171",
+		"name": "Spot",
+		"text": "Diese Karte kommt mit 1 Fleckenmarker ins Spiel.\n<b>Erzwungene Unterbrechung</b>: Sobald Spot durch einen Angriff Schaden zugefügt werden würde und falls hier mindestens 1 Fleckenmarker liegt, entferne 1 Fleckenmarker von hier und füge den Schaden stattdessen dem Angreifer zu. Ansonsten platziere hier 1 Fleckenmarker.",
+		"traits": "Krimineller. Untergebener."
+	},
+	{
+		"code": "60172",
+		"name": "Stilt-Man",
+		"text": "Diese Karte kommt mit 2 Stelzenmarkern ins Spiel.\n[star] Stilt-Man bekommt für jeden Stelzenmarker auf ihm +1 PLA und +1 ANG.\n<b>Erzwungene Unterbrechung</b>: Sobald Stilt-Man eine beliebige Menge an Schaden nehmen würde, entferne stattdessen 1 Stelzenmarker von ihm.",
+		"traits": "Krimineller. Untergebener."
+	},
+	{
+		"code": "60173",
+		"flavor": "Kingpin nutzt eine Mischung aus Lügen, Bestechung und Drohungen, um andere dazu zu bringen, seinem Willen zu folgen.",
+		"name": "Kingpins Einfluss",
+		"text": "<b>Sobald besiegt</b>: Der Spieler, der diesen Plan besiegt hat, platziert 3 Bedrohung auf seinem Erzfeind-Nebenplan. Falls dieser nicht im Spiel ist, findet er ihn und deckt ihn auf."
+	},
+	{
+		"code": "60174",
+		"flavor": "\"Wir sind stärker, wenn wir alle zusammenarbeiten.\" — Kingpin",
+		"name": "Organisiertes Verbrechen",
+		"text": "Jeder Scherge bekommt +2 Lebenspunkte."
+	},
+	{
+		"code": "60175",
+		"name": "Trickkiste",
+		"text": "<b>Sobald aufgedeckt</b>: Decke eine zufällige Karte aus deinem beiseitegelegten Erzfeind-Set auf. Falls auf diese Weise keine Karte aufgedeckt wird, erhält diese Karte Nachrüsten.\n<hr />\n[star] <b>Boost</b>: Gib diesem Charakter eine zufällige Karte aus deinem beiseitegelegten Erzfeind-Set als zusätzliche Boost-Karte."
+	},
+	{
+		"code": "60176",
+		"name": "Unerbittlicher Hass",
+		"text": "<b>Sobald aufgedeckt</b>: Dein Erzfeind-Scherge wird gegen dich aktiviert. Falls dein Erzfeind-Scherge nicht im Spiel ist, finde ihn und decke ihn auf. Falls du ihn nicht finden kannst, finde einen [[UNTERGEBENER]]-Schergen, der nicht im Spiel ist, und decke ihn auf.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, erhält er Overkill."
+	},
+	{
+		"code": "60177",
+		"name": "Mystische Invasion",
+		"text": "Anwendungen (2 Zivilistenmarker).\n<b>Held — Aktion</b>: Gib [mental] [mental]-Ressourcen aus oder erschöpfe einen Helden oder Verbündeten unter deiner Kontrolle → entferne 1 Zivilistenmarker von hier (2 Marker stattdessen, falls du einen [[MYSTIKER]]-Charakter erschöpft hast).",
+		"traits": "Katastrophe."
+	},
+	{
+		"code": "60178",
+		"name": "Sinkende Fähre",
+		"text": "Anwendungen (2 Zivilistenmarker).\n<b>Held — Aktion</b>: Gib [energy] [energy]-Ressourcen aus oder erschöpfe einen Helden oder Verbündeten unter deiner Kontrolle → entferne 1 Zivilistenmarker von hier (2 Marker stattdessen, falls du einen [[Fliegend]]-Charakter erschöpft hast).",
+		"traits": "Katastrophe."
+	},
+	{
+		"code": "60179",
+		"name": "Brennendes Hochhaus",
+		"text": "Anwendungen (2 Zivilistenmarker).\n<b>Held — Aktion</b>: Gib [physical] [physical]-Ressourcen aus oder erschöpfe einen Helden oder Verbündeten unter deiner Kontrolle → entferne 1 Zivilistenmarker von hier (2 Marker stattdessen, falls du einen Charakter mit einer Zäh-Statuskarte erschöpft hast).",
+		"traits": "Katastrophe."
+	},
+	{
+		"code": "60180",
+		"name": "Einstürzende Brücke",
+		"text": "[star] Hindernis 2[per_hero].\n<b>Erzwungene Reaktion</b>: Nachdem eine beliebige Menge an Bedrohung von Einstürzende Brücke entfernt worden ist, platziere hier 1 Bedrohung."
+	},
+	{
+		"code": "60181",
+		"name": "Unbeteiligte in Gefahr",
+		"text": "Wagnis.\n<b>Sobald aufgedeckt</b>: Platziere 1 Zivilistenmarker auf einer [[KATASTROPHE]]-Umgebung. Falls auf diese Weise kein Marker platziert wurde, durchsuche das Begegnungsdeck und den Ablagestapel nach einer [[KATASTROPHE]]-Umgebung und decke sie auf.\n<hr />\n[star] <b>Boost</b>: Platziere 1 Zivilistenmarker auf einer [[KATASTROPHE]]-Umgebung."
+	},
+	{
+		"code": "60182",
+		"flavor": "\"Sofort stehen bleiben!\"",
+		"name": "Polizist",
+		"text": "Anfällig. Erstschlag.\n[star] <b>Erzwungene Unterbrechung</b>: Sobald dieser Scherge den Plan vorantreiben würde, greift er stattdessen den Schurken an.\n<b>Sobald besiegt</b>: Platziere 2 Bedrohung auf dem Hauptplan.",
+		"traits": "Polizei."
+	},
+	{
+		"code": "60183",
+		"name": "Korrupter Polizist",
+		"text": "Anfällig. Erstschlag.\n<b>Sobald besiegt</b>: Der Spieler, der diesen Schergen besiegt, teilt sich selbst 1 verdeckte Begegnungskarte zu.\n<hr />\n[star] <b>Boost</b>: Nimm 2 indirekten Schaden.",
+		"traits": "Krimineller. Polizei."
+	},
+	{
+		"code": "60184",
+		"name": "Gesucht",
+		"text": "<b>Held — Aktion</b>: Lege Karten vom Begegnungsdeck ab, bis ein [[POLIZEI]]-Scherge abgelegt wird, und bringe ihn mit dir im Kampf ins Spiel. Lege diese Karte ab."
+	},
+	{
+		"code": "60185",
+		"flavor": "\"Zurückbleiben! Dies ist ein Tatort.\"\n— Polizeibeamter",
+		"name": "Polizeisperre",
+		"text": "[star] Hindernis 1[per_hero].\nJeder [[POLIZEI]]-Scherge erhält Wache und Patrouille.\n<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck und den Ablagestapel nach einem [[POLIZEI]]-Schergen und decke ihn auf."
+	},
+	{
+		"code": "60186",
+		"name": "Sportwagen",
+		"text": "Hänge diese Karte an den Gegner mit dem höchsten ANG-Wert ohne [[FAHRZEUG]]-Anhang an. Ansonsten erhält diese Karte Nachrüsten.\n<b>Erzwungene Unterbrechung</b>: Sobald der Charakter mit diesem Anhang eine beliebige Menge an Schaden nehmen würde, platziere ihn stattdessen hier. Falls dann 4 oder mehr Schaden auf dieser Karte liegt, lege sie ab.",
+		"traits": "Fahrzeug."
+	},
+	{
+		"code": "60187",
+		"name": "Motorrad",
+		"text": "Hänge diese Karte an den Gegner mit dem höchsten PLA-Wert ohne [[FAHRZEUG]]-Anhang an. Ansonsten erhält diese Karte Nachrüsten.\n<b>Erzwungene Unterbrechung</b>: Sobald der Charakter mit diesem Anhang eine beliebige Menge an Schaden nehmen würde, platziere ihn stattdessen hier. Falls dann 3 oder mehr Schaden auf dieser Karte liegt, lege sie ab.",
+		"traits": "Fahrzeug."
+	},
+	{
+		"code": "60188",
+		"name": "Kleintransporter",
+		"text": "Hänge diese Karte an den Gegner mit den wenigsten verbleibenden Lebenspunkten ohne [[Fahrzeug]]-Anhang an. Ansonsten erhält diese Karte Nachrüsten.\n<b>Erzwungene Unterbrechung</b>: Sobald der Charakter mit diesem Anhang eine beliebige Menge an Schaden nehmen würde, platziere ihn stattdessen hier. Falls dann 6 oder mehr Schaden auf dieser Karte liegt, lege sie ab.",
+		"traits": "Fahrzeug."
+	},
+	{
+		"code": "60189",
+		"name": "Verkehrsstau",
+		"text": "[star] Hindernis 2[per_hero].\n<b>Erzwungene Unterbrechung</b>: Sobald ein Charakter mit einem [[FAHRZEUG]]-Anhang:\n• Bedrohung einem Plan hinzufügen würde, wird sie stattdessen dieser Karte hinzugefügt.\n• Bedrohung von einem Plan entfernen würde, wird sie stattdessen von dieser Karte entfernt."
+	},
+	{
+		"code": "60190",
+		"name": "Autoraub",
+		"text": "<b>Sobald aufgedeckt</b>: Lege Karten vom Begegnungsdeck ab, bis ein [[FAHRZEUG]]-Anhang abgelegt wird, und decke ihn auf. Falls deine Identität keinen [[FAHRZEUG]]-Anhang hat, darfst du 3 gleiche Ressourcen ausgeben, um den abgelegten Anhang stattdessen an deine Identität anzuhängen."
+	},
+	{
+		"code": "60191",
+		"flavor": "\"Wir kämpfen in meinem Revier: dem Himmel!\" — Owl",
+		"name": "Flugserum",
+		"text": "Hänge diese Karte an einen Nicht-[[Fliegend]]-Gegner an. Ansonsten erhält diese Karte Nachrüsten.\nDer Gegner mit diesem Anhang erhält [[Fliegend]].\n<b>Held — Aktion</b>: Lege ein [[Angriff]]-Ereignis von deiner Hand ab → lege diese Karte ab.",
+		"traits": "Superkraft."
+	},
+	{
+		"code": "60192",
+		"flavor": "\"Niemand lacht über Mister Fish!\"",
+		"name": "Mister Fish",
+		"text": "[star] Mister Fishs Angriffe erhalten Durchdringend und Fernkampf.\n<b>Sobald aufgedeckt</b>: Mister Fish verwickelt den Spieler, dessen Identität die wenigsten verbleibenden Lebenspunkte hat, in einen Kampf.",
+		"traits": "Krimineller. Maggia."
+	},
+	{
+		"code": "60193",
+		"name": "Owl",
+		"text": "Erstschlag.\n[star] Die Angriffe von Owl erhalten Durchdringend.\n<hr />\n[star] <b>Boost</b>: Falls diese Aktivierung ein Angriff ist, erhält er Durchdringend.",
+		"traits": "Fliegend. Krimineller."
+	},
+	{
+		"code": "60194",
+		"name": "Herabstoßen",
+		"text": "<b>Sobald aufgedeckt (Alter Ego)</b>: Der Schurke und jeder Scherge im Kampf mit dir treiben den Plan voran. Jeder [[FLIEGEND]]-Gegner bekommt für seine Aktivierung +2 PLA.\n<b>Sobald aufgedeckt (Held)</b>: Der Schurke und jeder Scherge im Kampf mit dir greifen dich an. Jeder [[FLIEGEND]]-Gegner bekommt für seine Aktivierung +2 ANG."
+	},
+	{
+		"code": "60195",
+		"flavor": "\"Ich bringe ihn schon zum Reden.\" — Tombstone",
+		"name": "Kalt wie Eis",
+		"text": "Hänge diese Karte an den Schergen mit den höchsten Basis-Lebenspunkten an und gib ihm eine Zäh-Statuskarte. Ansonsten erhält diese Karte Nachrüsten.\n[star] <b>Erzwungene Reaktion</b>: Nachdem der Scherge mit diesem Anhang den Plan vorangetrieben hat, verwirre die Identität des Startspielers und lege Kalt wie Eis ab."
+	},
+	{
+		"code": "60196",
+		"name": "Hart wie Marmor",
+		"text": "Hänge diese Karte an den Schergen mit den höchsten Basis-Lebenspunkten an und gib ihm eine Zäh-Statuskarte. Ansonsten erhält diese Karte Nachrüsten.\n[star] <b>Erzwungene Reaktion</b>: Nachdem der Scherge mit diesem Anhang angegriffen hat, betäube den angegriffenen Charakter und lege Hart wie Marmor ab."
+	},
+	{
+		"code": "60197",
+		"name": "Beetle",
+		"text": "Schurkisch.\n<b>Sobald aufgedeckt</b>: Durchsuche das Begegnungsdeck und den Ablagestapel nach einem Anhang, der an einen Schergen angehängt werden kann, und hänge ihn an Beetle an.",
+		"traits": "Fliegend. Krimineller."
+	},
+	{
+		"code": "60198",
+		"flavor": "\"Genau das liebe ich am Ende: einen großartigen Kampf!\"",
+		"name": "Tombstone",
+		"text": "Erstschlag.\n<hr />\n[star] <b>Boost</b>: Gib dem Schurken eine Zäh-Statuskarte.",
+		"traits": "Krimineller."
+	},
+	{
+		"code": "60199",
+		"name": "Abschussliste",
+		"text": "<b>Erzwungene Reaktion</b>: Nachdem die Schurkenphase begonnen hat, füge dem Startspieler 3 indirekten Schaden zu. Entferne für jeden Verbündeten, der auf diese Weise besiegt wurde, 1[per_hero] Bedrohung von Abschussliste."
+	},
+	{
+		"code": "60200",
+		"name": "Ivan Banionis",
+		"text": "Zusammenarbeit ([[Tracksuit]]).\n<b>Sobald aufgedeckt</b>: Platziere hier 1 Beschleunigungsmarker.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Ivan Banionis den Plan vorangetrieben hat, platziere hier 1 Beschleunigungsmarker.",
+		"traits": "Krimineller. Tracksuit."
+	},
+	{
+		"code": "60201",
+		"flavor": "\"…\"",
+		"name": "Clown",
+		"text": "Zusammenarbeit ([[Tracksuit]]). Schurkisch.\n[star] <b>Erzwungene Reaktion</b>: Nachdem Clown den Plan vorangetrieben hat, gib ihm 1 verdeckte Boost-Karte.",
+		"traits": "Attentäter. Tracksuit."
+	},
+	{
+		"code": "60202",
+		"name": "Tracksuit-Mafioso",
+		"text": "Anfällig. Vergeltung 2. Zusammenarbeit ([[Tracksuit]]).\n<b>Sobald besiegt</b>: Schiebe diese Karte unter den Nebenplan Tracksuit-Mafia. Ansonsten betäube und verwirre den Charakter, der diesen Schergen besiegt hat.",
+		"traits": "Krimineller. Tracksuit."
+	},
+	{
+		"code": "60203",
+		"flavor": "\"Bro.\"",
+		"name": "Tracksuit-Bro",
+		"text": "Anfällig. Zusammenarbeit ([[TRACKSUIT]]).\n<b>Sobald besiegt</b>: Schiebe diese Karte unter den Nebenplan Tracksuit-Mafia. Ansonsten mische diese Karte in das Begegnungsdeck.",
+		"traits": "Krimineller. Tracksuit."
+	},
+	{
+		"code": "60204",
+		"name": "Tracksuit-Mafia",
+		"text": "<b>Sobald aufgedeckt</b>: Lege Karten vom Begegnungsdeck ab, bis ein [[Tracksuit]]-Scherge abgelegt wird, und schiebe ihn unter diese Karte.\n<b>Erzwungene Reaktion</b>: Nachdem ein Spieler einen [[Tracksuit]]-Schergen vom Begegnungsdeck aufgedeckt hat, deckt der Spieler auch 1 Schergen auf, der unter diese Karte geschoben ist."
+	}
 ]
