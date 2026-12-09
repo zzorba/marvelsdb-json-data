@@ -1,0 +1,201 @@
+[
+    {
+        "back_link": "64001b",
+        "code": "64001a",
+        "name": "Puño de Hierro",
+        "text": "<i>Maestro de artes marciales</i> \u2014 <b>Respuesta</b>: después de que juegues una carta, coloca 1 contador de Chi sobre esta carta.\n<b>Respuesta obligada</b>: después de que termine la fase de los Jugadores, quita de esta carta todos los contadores de Chi menos 4 y cúrate 1 de Daño por cada contador de Chi que hayas quitado de este modo.",
+        "traits": "Defensor. K'un-Lun. Artista marcial."
+    },
+    {
+        "faction_code": "hero",
+        "flavor": "\"Me llamo Daniel Rand. Soy Puño de Hierro y sé kung-fu.\"",
+        "name": "Danny Rand",
+        "text": "Tus cartas de [[Técnica]] pierden Temporal.\n<i>Meditación</i> \u2014 <b>Acción</b>: busca una carta de [[Técnica]] en tu mazo y tu pila de descartes. Pon en juego esa carta. (Límite de una vez por fase.)",
+        "traits": "Civil."
+    },
+    {
+        "code": "64002",
+        "flavor": "\"Aspira por la nariz, espira por la boca.\" \u2014Danny Rand",
+        "name": "Respiración profunda",
+        "text": "<b>Acción de Héroe</b>: descarta cartas de la parte superior de tu mazo hasta que descartes una carta de Puño de Hierro y añádela a tu mano.",
+        "traits": "Habilidad."
+    },
+    {
+        "code": "64003",
+        "name": "Puñetazo del dragón",
+        "text": "<b>Acción de Héroe</b> <i>(ataque)</i>: inflige 2 de Daño a un enemigo. Puedes quitar hasta 5 contadores de Chi de tu Superhéroe para infligir 2 de Daño adicional por cada contador de Chi que hayas quitado de este modo. Si quitas al menos 3 contadores, también aturdes a ese enemigo.",
+        "traits": "Ataque. Superpoder."
+    },
+    {
+        "code": "64004",
+        "flavor": "\"Kiai, kiai...wah CHA!\" \u2014Puño de Hierro",
+        "name": "Furia oriental",
+        "text": "<b>Acción de Héroe</b> <i>(ataque)</i>: inflige 1 de Daño a un enemigo. Inflige 1 de Daño a un enemigo. Inflige 1 de Daño a un enemigo.",
+        "traits": "Ataque."
+    },
+    {
+        "code": "64005",
+        "flavor": "\"Cuando no hay deseo, todo está en paz.\" \u2014Lao Tzu",
+        "name": "En armonía con el todo",
+        "text": "<b>Acción de Héroe</b> <i>(intervención)</i>: quita 2 de Amenaza de un Plan. Puedes quitar 2 contadores de Chi de Puño de Hierro para quitar 2 de Amenaza de un Plan.",
+        "traits": "Habilidad. Intervención."
+    },
+    {
+        "code": "64006",
+        "flavor": "\"No sé cómo acabaron llamándolo 'el Tronador', y me daba miedo preguntar.\" \u2014Danny Rand",
+        "name": "Lei Kung",
+        "text": "<b>Acción</b>: agota a Lei Kung y quita 1 contador de Chi de tu Superhéroe \u2192 roba 1 carta.",
+        "traits": "K'un-Lun. Artista marcial. Individuo."
+    },
+    {
+        "code": "64007",
+        "flavor": "Este tomo narra las vidas de todas las Armas Inmortales que se han ganado el título de Puño de Hierro.",
+        "name": "El Libro del Puño de Hierro",
+        "text": "<b>Acción de Héroe</b>: agota esta carta \u2192 si la primera carta de tu pila de descartes es una [[Técnica]], ponla en juego.",
+        "traits": "Objeto. K'un-Lun."
+    },
+    {
+        "code": "64008",
+        "name": "Canalizar el Puño de Hierro",
+        "text": "Temporal.\n<b>Interrupción de Héroe</b>: cuando ataques, quita 1 contador de Chi de Puño de Hierro \u2192 el Daño infligido por ese ataque aumenta en 1 (en 2 si se trata de un ataque básico).",
+        "traits": "Técnica."
+    },
+    {
+        "code": "64009",
+        "name": "Encarnar al dragón",
+        "text": "Temporal.\nPuño de Hierro gana Represalia X, siendo X al número de contadores de Chi sobre esta carta.\n<b>Acción de Héroe</b>: traslada 1 contador de Chi de Puño de Hierro hasta esta carta.",
+        "traits": "Técnica."
+    },
+    {
+        "code": "64010",
+        "flavor": "\"He vaciado mi mente. Soy informe, soy maleable. Soy como el agua.\" \u2014Puño de Hierro",
+        "name": "Percibir el flujo",
+        "text": "Temporal.\n<b>Acción de Héroe</b> <i>(intervención)</i>: quita 1 contador de Chi de Puño de Hierro \u2192 quita 1 de Amenaza de un Plan.",
+        "traits": "Técnica."
+    },
+    {
+        "code": "64011",
+        "flavor": "\"No pretendo librarme de esta pelea. Os estoy dando una oportunidad para huir.\" \u2014Puño de Hierro",
+        "name": "Que vengan todos",
+        "text": "Temporal.\n<b>Acción de Héroe</b>: quita 2 contadores de Chi de Puño de Hierro \u2192 prepáralo.",
+        "traits": "Técnica."
+    },
+    {
+        "code": "64012",
+        "flavor": "\"Deja que fluya.\" \u2014Lei Kung",
+        "name": "Redirigir el Chi",
+        "text": "Temporal.\n<b>Recurso de Héroe</b>: quita 2 contadores de Chi de Puño de Hierro \u2192 genera recursos [wild][wild].",
+        "traits": "Técnica."
+    },
+    {
+        "code": "64013",
+        "name": "Civil cooperativa",
+        "text": "Vulnerable. Máximo de 1 por mazo.\nTu Héroe recibe +1 al tamaño de tu mano.\n<b>Interrupción obligada</b>: cuando a un enemigo te ataque, en vez de eso ataca a la Civil cooperativa. Este ataque gana Brutalidad.",
+        "traits": "Civil."
+    },
+    {
+        "code": "64014",
+        "name": "Puño de Hierro",
+        "subname": "Lin Lie",
+        "text": "[star] <b>Respuesta</b>: después de que Puño de Hierro <i>(este Aliado)</i> ataque a un enemigo que haya sido atacado por un Héroeen esta fase, aturde a ese enemigo. Si Puño de Hierro derrota a ese enemigo, sufre -2 de Daño derivado a consecuencia de este ataque.",
+        "traits": "Agente de Atlas. Artista marcial."
+    },
+    {
+        "code": "64015",
+        "duplicate_of": "26018",
+        "pack_code": "iron_fist",
+        "position": 15,
+        "quantity": 3
+    },
+    {
+        "code": "64016",
+        "flavor": "\"El hacha no es lo único que te voy a romper.\" \u2014Luke Cage",
+        "name": "Desmoralizar",
+        "text": "<b>Acción de Héroe</b>: elige a un enemigo. Ese enemigo te ataca. Confunde a ese enemigo.",
+        "traits": "Táctica."
+    },
+    {
+        "code": "64017",
+        "duplicate_of": "09019",
+        "pack_code": "iron_fist",
+        "position": 17,
+        "quantity": 1
+    },
+    {
+        "code": "64018",
+        "name": "Maestría del desvío",
+        "text": "Juega esta carta poniéndola bajo el control de cualquier jugador. Máximo de 1 por jugador.\n<b>Respuesta de Héroe</b>: después de que defiendas contra un ataque sin pasarte, inflige tanto Daño al atacante como la DEF que tenías para ese ataque.",
+        "traits": "Habilidad."
+    },
+    {
+        "code": "64019",
+        "name": "No tengo tiempo para sangrar",
+        "text": "[star] Descuento 1 ([[Artista marcial]] o [[Soldado]]).\nTemporal. Máximo de 1 por jugador.\n<b>Respuesta</b>: después de que juegues una carta <i>(incluida ésta)</i>, cura 1 de Daño a tu Superhéroe.",
+        "traits": "Alteración."
+    },
+    {
+        "code": "64020",
+        "name": "Tonfa",
+        "text": "Restringida.\n<b>Interrupción de Héroe</b>: cuando calcules el Daño durante un ataque realizado contra ti, agota esta carta \u2192 elige entre darle a tu Héroe +1 DEF o bien Represalia 1 para este ataque.",
+        "traits": "Objeto. Arma."
+    },
+    {
+        "code": "64021",
+        "flavor": "\"Hasta yo debo admitir que es probablemente la mejor samurái fuera de Japón.\" \u2014Puños de Navaja",
+        "name": "Colleen Wing",
+        "text": "[star] Colleen Wing sufre -1 de Daño derivado después de atacar a un enemigo que haya sido atacado por otro personaje [[Artista marcial]] en esta fase.",
+        "traits": "Héroe de alquiler. Artista marcial."
+    },
+    {
+        "code": "64022",
+        "flavor": "\"¡A Luke Cage no le llaman 'Power Man' por nada!\"",
+        "name": "Luke Cage",
+        "text": "Dureza.\nSi tu Héroe tiene un [[Rasgo]] en común con Luke Cage, tu Héroe recibe +1 DEF.",
+        "traits": "Defensor. Héroe de alquiler."
+    },
+    {
+        "code": "64023",
+        "flavor": "\"Nunca está de más practicar las formas básicas.\" \u2014Shang-Chi",
+        "name": "Puño frontal, Puño inverso",
+        "text": "[star] Descuento 1 ([[Artista marcial]]).\n<b>Acción de Héroe</b> <i>(ataque)</i>: inflige 1 de Daño a un enemigo. Inflige 1 de Daño a un enemigo.",
+        "traits": "Ataque."
+    },
+    {
+        "code": "64024",
+        "duplicate_of": "62023",
+        "pack_code": "iron_fist",
+        "position": 24,
+        "quantity": 1
+    },
+    {
+        "code": "64025",
+        "flavor": "\"Me encanta aportar mi granito de arena para la comunidad.\" \u2014Danny Rand",
+        "name": "Dojo del Trueno",
+        "text": "Requiere ([[Defensor]] o [[Artista marcial]]).\n<b>Acción de Alter ego</b>: agota esta carta \u2192 devuelve a tu mazo hasta 2 eventos de [[Ataque]] que estén en tu pila de descartes. Cualquier jugador puede aplicar esta capacidad.",
+        "traits": "Lugar."
+    },
+    {
+        "code": "64030",
+        "name": "Muerte por mil cortes",
+        "text": "[star] Descuento 1 ([[Artista marcial]] o [[Soldado]]).\nTemporal. Máximo de 1 por jugador.\n<b>Respuesta</b> <i>(ataque)</i>: después de que juegues una carta <i>(incluida ésta)</i>, inflige 1 de Daño a un enemigo.",
+        "traits": "Habilidad."
+    },
+    {
+        "code": "64031",
+        "flavor": "\"Matt, corrige tu postura. Relaja tu cuerpo. Céntrate en tu respiración.\" \u2014Puño de Hierro",
+        "name": "Calma zen",
+        "text": "<b>Acción</b>: cura 1 de Daño a un personaje [[Artista marcial]]. Luego, si ese personaje no tiene Daño acumulado, cura 1 de Daño a otro personaje.",
+        "traits": "Táctica."
+    },
+    {
+        "code": "64032",
+        "name": "Senséi",
+        "text": "[star] Descuento 2 ([[Artista marcial]]).\nMáximo de 1 por jugador.\nCada Aliado [[Artista marcial]] que controles sufre -2 de Daño derivado después de que derrote a un enemigo o Plan secundario sin pasarse.",
+        "traits": "Título."
+    },
+    {
+        "code": "64033",
+        "name": "Los Defensores",
+        "text": "Esta carta genera un recurso [physical] por cada personaje [[Defensor]] que controles (hasta un máximo de 4) y puede gastarse para otro jugador cuyo Superhéroe tenga el rasgo [[Defensor]]."
+    }
+]
