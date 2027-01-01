@@ -1,9 +1,9 @@
 [
 	{
 		"code": "42001a",
-		"flavor": "\"Je ne me sens jamais aussi libre que lorsque j'évolue dans les cieux !\"",
+		"flavor": "\"Je ne me sens jamais plus libre que lorsque j'évolue dans les cieux !\"",
 		"name": "Angel",
-		"text": "<i>Ange de la Vie</i> — <b>Réponse</b> : après avoir joué un événement [[AÉRIEN]], piochez 1 carte. (Limite d'une fois par phase.)",
+		"text": "<i>Ange de Vie</i> — <b>Réponse</b> : après avoir joué un événement [[AÉRIEN]], piochez 1 carte. (Limite d'une fois par phase.)",
 		"traits": "Aérien. X-Force."
 	},
 	{
@@ -16,7 +16,7 @@
 	{
 		"code": "42001c",
 		"name": "Archangel",
-		"text": "<i>Ange de la Mort</i> — <b>Réponse</b> : après avoir joué un événement [[AÉRIEN]], infligez à un ennemi un nombre de dégâts égal au coût imprimé de cet événement. (Limite d'une fois par phase.)",
+		"text": "<i>Ange de mort</i> — <b>Réponse</b> : après avoir joué un événement [[AÉRIEN]], infligez à un ennemi un nombre de dégâts égal au coût imprimé de cet événement. (Limite d'une fois par phase.)",
 		"traits": "Aérien. X-Force."
 	},
 	{
@@ -29,13 +29,13 @@
 	{
 		"code": "42003",
 		"name": "Plumage Adaptatif",
-		"text": "<b>Action de héros</b> <i>(contre)</i> : si vous êtes Angel, retirez 3 menaces d'une manigance et désorientez un ennemi.\n<b>Action de héros</b> <i>(attaque)</i> : si vous êtes Archangel, infligez 4 dégâts à une ennemi et sonnez-le.",
+		"text": "<b>Action de héros</b> <i>(contre)</i> : si vous êtes Angel, retirez 3 menaces d'une manigance et désorientez un ennemi.\n<b>Action de héros</b> <i>(attaque)</i> : si vous êtes Archangel, infligez 4 dégâts à un ennemi et sonnez-le.",
 		"traits": "Aérien. Attaque. Contre."
 	},
 	{
 		"code": "42004",
 		"name": "Agilité Aérienne",
-		"text": "<b>Interruption de héros</b> <i>(défense)</i> : quand un ennemi vous attaque, si vous êtes :\n- Angel, ignorez chaque icône de boost ([boost]) et chaque capacité <b>\"Boost\"</b> pour cette attaque.\n- Archangel, donnez une carte d'état Tenace à votre héros et gagnez Riposte 1 pour cette attaque.",
+		"text": "<b>Interruption de héros</b> <i>(défense)</i> : quand un ennemi attaque, si vous êtes :\n- Angel, ignorez chaque icône de boost ([boost]) et chaque capacité <b>\"Boost\"</b> pour cette attaque.\n- Archangel, donnez une carte d'état Tenace à votre héros et gagnez Riposte 1 pour cette attaque.",
 		"traits": "Aérien. Défense."
 	},
 	{
@@ -48,12 +48,12 @@
 		"code": "42006",
 		"flavor": "\"Détendez-vous et profitez de la vue.\" — Angel",
 		"name": "Vol Naturel",
-		"text": "<b>Action de héros</b> <i>(contre)</i> : retirez 4 menaces d'une manigance. Si vous êtes Angel, ce contre ignore l'icône de crise ([crisis]) et le mot-clef Patrouille.",
+		"text": "<b>Action de héros</b> <i>(contre)</i> : retirez 4 menaces d'une manigance. Si vous êtes Angel, ce contre ignore l'icône de crise ([crisis]) et le mot-clé Patrouille.",
 		"traits": "Aérien. Contre."
 	},
 	{
 		"code": "42007",
-		"flavor": "Apocalypse remplaça les ailes naturelles d'Angel par des membres techno-organiques aiguisés commes des rasoirs.",
+		"flavor": "Apocalypse remplaça les ailes naturelles d'Angel par des membres techno-organiques aiguisés comme des rasoirs.",
 		"name": "Rasoirs Plongeants",
 		"text": "<b>Action de héros</b> <i>(attaque)</i> : infligez 6 dégâts à un ennemi. Si vous êtes Archangel, cette attaque gagne Déferlement et Perçant.",
 		"traits": "Aérien. Attaque."
@@ -73,7 +73,7 @@
 	{
 		"code": "42010",
 		"name": "Ailes Techno-Organiques",
-		"text": "<b>Action de héros</b> : inclinez les Ailes Techno-Organiques → si vous êtes :\n- Angel, redressez votre héros.\n- Archangel, réduisez de 2 le coût du prochain événement [[AÉRIEN]] que vous jouez de votre main à cet phase.",
+		"text": "<b>Action de héros</b> : inclinez les Ailes Techno-Organiques → si vous êtes :\n- Angel, redressez votre héros.\n- Archangel, réduisez de 2 le coût du prochain événement [[AÉRIEN]] que vous jouez de votre main à cette phase.",
 		"traits": "Super-pouvoir. Tech."
 	},
 	{
@@ -85,7 +85,7 @@
 	},
 	{
 		"code": "42012",
-		"flavor": "\"HIIIIIIIIIIIIIIIIIIIIIII !\"",        	
+		"flavor": "\"HIIIIIIIIIIIIIIIIIIIIII !\"",        	
 		"name": "Cyrène",
 		"subname": "Theresa Cassidy",
 		"text": "[star] <b>Réponse</b> : après que Cyrène a attaqué, sonnez un sbire.",
@@ -127,13 +127,13 @@
 	{
 		"code": "42018",
 		"name": "L'Aire d'Angel",
-		"text": "<b>Réponse</b> : après que vous avez défendu contre une attaque, placez 1 jeton Fatigue sur cette carte.\n<b>Action d'alter ego</b> : retirez tous les jetons Fatigue de cette carte → soignez 1 dégât de votre identité pour chaque jeton Fatigue ainsi retiré.",
+		"text": "<b>Réponse</b> : après que vous avez défendu contre une attaque, placez 1 jeton Fatigue sur cette carte.\n<b>Action d'alter ego</b> : retirez chaque jeton Fatigue de cette carte → soignez 1 dégât de votre identité pour chaque jeton Fatigue ainsi retiré.",
 		"traits": "Lieu."
 	},
 	{
 		"code": "42019",
 		"name": "Stratégie de Confinement",
-		"text": "Attachez cette carte à une manigance non-Permanent. 1 max par manigance annexe.\n<b>Réponse</b> : après qu'un héros a défendu contre une attaque, retirez 1 menace de la manigance attachée (2 menaces à la place si ce héros n'a subi aucun dégât de cette attaque).",
+		"text": "Attachez cette carte à une manigance annexe non-Permanent. 1 max par manigance annexe.\n<b>Réponse</b> : après qu'un héros a défendu contre une attaque, retirez 1 menace de la manigance attachée (2 menaces à la place si ce héros n'a subi aucun dégât de cette attaque.)",
 		"traits": "Tactique."
 	},
 	{
@@ -141,7 +141,7 @@
 		"flavor": "\"Il vaut mieux dégager de mon chemin quand je suis sous cette forme !\"",
 		"name": "Rocket",
 	    "subname": "Sam Guthrie",
-		"text": "<b>Interruption</b> : quand Rocket est censé subir n'importe quelle quantité de dégâts consécutifs, reduisez de X cette quantité, X étant le nombre de cartes [[AÉRIEN]] dans votre main.",
+		"text": "<b>Interruption</b> : quand Rocket est censé subir n'importe quelle quantité de dégâts consécutifs, réduisez de X cette quantité, X étant le nombre de cartes [[AÉRIEN]] dans votre main.",
 		"traits": "Aérien. X-Force."
 	},
 	{
@@ -164,7 +164,7 @@
 	{
 		"code": "42029",
 		"name": "Bombes Larguées",
-		"text": "<b>Action de héros</b> : inclinez un personnage [[AÉRIEN]] que vous contrôlez et choisissez un joueur → infligez 3 dégâts au méchant et à chaque sbire engagé aveec ce joueur.",
+		"text": "<b>Action de héros</b> : inclinez un personnage [[AÉRIEN]] que vous contrôlez et choisissez un joueur → infligez 3 dégâts au méchant et à chaque sbire engagé avec ce joueur.",
 		"traits": "Aérien. Tactique."
 	},
 	{
@@ -176,7 +176,7 @@
 	{
 		"code": "42031",
 		"name": "Formation de Vol",
-		"flavor": "\"Bobby, en formation autour de moi !.\" — Archangel",
+		"flavor": "\"Bobby, en formation autour de moi !\" — Archangel",
 		"text": "Alliance. (Les joueurs peuvent payer collectivement les coûts de cette carte.)\n<b>Action de héros</b> : redressez jusqu'à 3 personnages [[AÉRIEN]].",
 		"traits": "Aérien. Tactique."
 	},
