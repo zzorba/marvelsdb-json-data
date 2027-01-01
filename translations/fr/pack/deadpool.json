@@ -7,7 +7,7 @@
 	},
 	{
 		"code": "44001b",
-		"flavor": "[star] \"Parfois je suis un mutant. Parfois je ne le suis pas. Cela dépend qui le demande.\"",
+		"flavor": "[star] \"Parfois je suis un mutant, parfois non. Tout dépend à qui tu poses la question.\"",
 		"name": "Wade Wilson",
 		"text": "<i>Briser le Quatrième Mur</i> — <b>Action</b> : défaussez une carte de votre main → <i>cherchez un événement du set Deadpool dans votre deck et ajoutez-le à votre main. (Limite d'une fois par round.)</i>",
 		"traits": "Mercenaire. Mutant. [star]"
@@ -17,7 +17,7 @@
 		"flavor": "\"Wade, tu es MON MEILLEUR POTE!",
 		"name": "Cable",
 		"subname": "Nathan Summers",
-		"text": "[star] Cable gagne +1 CTR et +1 ATQ pour chaque pion Accéleration sur la manigance principale (jusqu'à un maximum de +3 CTR et +3 ATQ.)",
+		"text": "[star] Cable gagne +1 CTR et +1 ATQ pour chaque pion Accélération sur la manigance principale (jusqu'à un maximum de +3 CTR et +3 ATQ).",
 		"traits": "Psionique. X-Force."
 	},
 	{
@@ -27,16 +27,16 @@
 	},
 	{
 		"code": "44004",
-		"flavor": "\"Rassure-toi, je vais souffrir autant que toi.\" — Deapool",
+		"flavor": "\"Rassure-toi, je vais souffrir autant que toi.\" — Deadpool",
 		"name": "Effort Maximum",
 		"text": "<b>Action de héros</b> <i>(attaque)</i> : subissez autant de dégâts que vous voulez sans excéder vos points de vie restants → infligez la même quantité de dégâts à un ennemi.",
 		"traits": "Attaque."
 	},
 	{
 		"code": "44005",
-		"flavor": "\"Dans le comics, je suis censé te battre avec un tire-slip.\" — Deapool",
-		"name": "Méta-Connaissance",
-		"text": "<b>Interruption de héros</b> : quand une carte Rencontre est révélée, annulez tous ses effets et défaussez-la. Subissez 1 dégât pour chaque icône ([star] et [boost]) dans le champ boost de cette carte."
+		"flavor": "\"Dans le comics, je suis censé te battre avec un tire-slip.\" — Deadpool",
+		"name": "Méta Connaissance",
+		"text": "<b>Interruption de héros</b> : quand une carte Rencontre est révélée, annulez tous ses effets et défaussez-la. Subissez 1 dégât pour chaque icône <i>([star] et [boost])</i> dans le champ de boost de cette carte."
 	},
 	{
 		"code": "44006",
@@ -54,7 +54,7 @@
 		"code": "44008",
 		"flavor": "\"Est-ce que quelqu'un a dit \"Chimichanga\" ? Ou c'est juste le bruit de mon crâne qui se régénère en même temps que mon cerveau ?\" — Deadpool",
 		"name": "Camion de Chimichangas",
-		"text": "<b>Réponse</b> : après qu'une identité a effectué une récupération de base, inclinez le Camion de Chimichangas → redressez votre identité.",
+		"text": "<b>Réponse</b> : après qu'une identité a effectué une récupération de base, inclinez le Camion de Chimichangas → redressez cette identité.",
 		"traits": "Lieu."
 	},
 	{
@@ -70,8 +70,8 @@
 	},
 	{
 		"code": "44011",
-		"flavor": "\"Tu viens juste de faire l'erreur que j'attendais.\" — Deapool",
-		"name": "Je n'en ai Pas Fini Avec Toi...",
+		"flavor": "\"Tu viens juste de faire l'erreur que j'attendais.\" — Deadpool",
+		"name": "J'en ai Pas Fini Avec Toi...",
 		"text": "Attachez cette carte à la manigance principale.\nAugmentez de 2 le seuil de menace de la manigance attachée pour chaque pion Accélération sur elle.",
 		"traits": "Condition."
 	},
@@ -120,42 +120,42 @@
 		"code": "44018",
 		"flavor": "BOÏNG !",
 		"name": "Coup'Tif",
-		"text": "<b>Action de héros</b> <i>(attaque)</i> : infligez 5 dégâts à un ennemi. Sonnez cet ennemi.",
+		"text": "1 max par deck.\n<b>Action de héros</b> <i>(attaque)</i> : infligez 5 dégâts à un ennemi. Sonnez cet ennemi.",
 		"traits": "Attaque."
 	},
 	{
 		"code": "44019",
-		"name": "LA Bombe",
+		"name": "La Bombe",
 		"text": "1 max par deck.\n<b>Action de héros</b> : infligez 10 dégâts au méchant. Infligez 1 dégât à chaque ennemi et chaque héros pour chaque [crisis], [acceleration], [amplify] et [hazard] en jeu."
 	},
 	{
 		"code": "44020",
 		"flavor": "\"C'est ça que tu appelles \"Faire des tractions\" ?\" — Sergent Deadpool",
 		"name": "Défonce-Toi",
-		"text": "<b>Action</b> : redressez un allié. Cet allié gagne +1 ATQ jusqu'à la fin de la phase."
+		"text": "1 max par deck.\n<b>Action</b> : redressez un allié. Cet allié gagne +1 ATQ jusqu'à la fin de la phase."
 	},
 	{
 		"code": "44021",
 		"name": "\"Je m'en Occupe\"",
-		"text": "<b>Action de héros</b> : si les icônes suivantes sont sur 1 ou plusieurs cartes en jeu : \n[crisis] → Infligez 3 dégâts à un ennemi.\n[acceleration] → Retirez 2 menaces d'une manigance.\n[amplify] → Redressez un allié que vous contrôlez.\n[hazard] → Piochez une carte."
+		"text": "<b>Action de héros</b> : si les icônes suivantes sont sur 1 ou plusieurs cartes en jeu :\n[crisis] - Infligez 3 dégâts à un ennemi.\n[acceleration] - Retirez 2 menaces d'une manigance.\n[amplify] - Redressez un allié que vous contrôlez.\n[hazard] - Piochez 1 carte."
 	},
 	{
 		"code": "44022",
 		"name": "Rien à Carrer",
-		"text": "<b>Interruption</b> : quand n'importe quelle quantité de menaces est censée être placée sur une manigance, vous ou votre allié subissez une quantité égale de dégât à la place."
+		"text": "1 max par deck.\n<b>Interruption</b> : quand n'importe quelle quantité de menaces est censée être placée sur une manigance, vous ou votre allié subissez une quantité égale de dégâts à la place."
 	},
 	{
 		"code": "44023",
-		"flavor": "\"Bravo inspecteur, c'est ce que j'appelle un joli coup de filet !\" — Deapool",
+		"flavor": "\"Bravo inspecteur, c'est ce que j'appelle un joli coup de filet !\" — Deadpool",
 		"name": "Inspecteur 'Pool",
 		"text": "1 max par deck.\n<b>Action de héros</b> <i>(contre)</i> : retirez 5 menaces de la manigance principale, en ignorant l'icône de crise ([crisis]). Retirez 1 menace de chaque manigance pour chaque [crisis], [acceleration], [amplify] et [hazard] en jeu.",
 		"traits": "Contre."
 	},
 	{
 		"code": "44024",
-		"flavor": "\"♫ Même pas mal, j'ai peur de rien ! Même pas de me jeter sous un tr... ♪\" — Deapool",
-		"name": "Vivre Dangeureusement",
-		"text": "Victoire 0.\n La taille de main de chaque identité gagne +2."
+		"flavor": "\"♫ Même pas mal, j'ai peur de rien ! Même pas de me jeter sous un tr... ♪\" — Deadpool",
+		"name": "Vivre Dangereusement",
+		"text": "Victoire 0.\nLa taille de main de chaque identité augmente de +2."
 	},
 	{
 		"code": "44025",
@@ -175,20 +175,20 @@
 	{
 		"code": "44028",
 		"name": "À la Dure",
-		"text": "Réduisez le coût de 2 pour jouer À la Dure si vous n'avez pas gagné votre précédente partie de <i>Marvel Champions</i>.\n<b>Interruption forcée</b> : quand un joueur est censé être vaincu, il fixe son compteur de point de vie à 1 et passe sous forme d'alter ego à la place. Retirez cette carte de la partie."
+		"text": "Réduisez de 2 le coût pour jouer À la Dure si vous n'avez pas gagné votre précédente partie de <i>Marvel Champions</i>.\n<b>Interruption forcée</b> : quand un joueur est censé être vaincu, il fixe son compteur de point de vie à 1 et passe sous forme d'alter ego à la place. Retirez cette carte de la partie."
 	},
 	{
 		"code": "44029",
-		"flavor": "\"Tout ce que fait Wolverine, je le fais en mieux !\" — Deapool",
+		"flavor": "\"Je ne sais pas comment il appelle ça, mais maintenant je suis meilleur que Wolverine dans son propre domaine.\" — Deadpool",
 		"name": "Facteur de Guérison",
 		"text": "1 max par joueur.\n<b>Réponse</b> : après le début de la phase des joueurs, inclinez Facteur de Guérison → soignez 2 dégâts de votre identité.",
 		"traits": "Super-pouvoir."
 	},
 	{
 		"code": "44030",
-		"flavor": "\"Abandonner ? Je ne connais pas ce mot.\" — Deapool",
+		"flavor": "\"Abandonner ? Je ne connais pas ce mot.\" — Deadpool",
 		"name": "Accroche-Toi-à-ton-Slip",
-		"text": "<b>Action de héros</b> : dépensez une ressource [physical] et inclinez cette carte → redressez votre héros.",
+		"text": "1 max par deck.\n<b>Action de héros</b> : dépensez une ressource [physical] et inclinez cette carte → redressez votre héros.",
 		"traits": "Condition."
 	},
 	{
@@ -203,7 +203,7 @@
 		"name": "Negasonic Teenage Warhead",
 		"subname": "Ellie Phimister",
 		"text": "<b>Interruption</b> : quand une traîtrise est révélée, infligez 2 dégâts à Negasonic Teenage Warhead → annulez les effets \"<b>Une fois révélée</b>\" de cette traîtrise.",
-		"traits": "Psionique. X-Factor."
+		"traits": "Psionique. X-Force."
 	},
 	{
 		"code": "44045",
@@ -215,16 +215,16 @@
 	{
 		"code": "44046",
 		"name": "Une Petite Pause",
-		"text": "Alliance. 1 max par deck.\n<b>Action d'alter ego</b> <i>(contre)</i> : c'est l'heure de la pause pour tous les joueurs ! Levez-vous. Allez vous dégourdir les jambes. Lisez une bande dessinée. Quand vous reprenez la partie, soignez 1 dégât de chaque identité pour chaque minute que vous avez passée à faire autre chose."
+		"text": "Alliance. 1 max par deck.\n<b>Action d'alter ego</b> : c'est l'heure de la pause pour tous les joueurs ! Levez-vous. Allez vous dégourdir les jambes. Lisez une bande dessinée. Quand vous reprenez la partie, soignez 1 dégât de chaque identité pour chaque minute que vous avez passée à faire autre chose."
 	},
 	{
 		"code": "44047",
 		"name": "Reste Bien devant Moi !",
-		"text": "<b>Interruption de héros</b> : quand une carte Traîtrise est révélée du Deck Rencontre, annulez ses effets \"<b>Une fois révélée</b>\". Le méchant vous attaque à la place. Si un allié ou un autre héros défend contre cette attaque, piochez 1 carte."
+		"text": "1 max par deck.\n<b>Interruption de héros</b> : quand une carte Traîtrise est révélée du Deck Rencontre, annulez ses effets \"<b>Une fois révélée</b>\". Le méchant vous attaque à la place. Si un allié ou un autre héros défend contre cette attaque, piochez 1 carte."
 	},
 	{
 		"code": "44048",
-		"flavor": "\"Tu peux faire mieux ! J'en mets ma main à couper !\" — Deapool",
+		"flavor": "\"Tu peux faire mieux ! J'en mets ma main à couper !\" — Deadpool",
 		"name": "Mulligan",
 		"text": "Vous ne pouvez pas jouer cette carte si vous avez joué une autre carte à cette phase.\n<b>Action</b> : défaussez votre main. Piochez une nouvelle main. <i>(Piochez jusqu'à atteindre votre taille de main.)</i>"
 	},
@@ -265,27 +265,27 @@
 	},
 	{
 		"code": "44055",
-		"flavor": "\"Fwoom. Ksh! Fwoom. Kssssh!.\" — Kidpool",
+		"flavor": "\"Fwoom. Ksh ! Fwoom. Kssssh !\" — Kidpool",
 		"name": "Sabres Lasers",
-		"text": "Compte comme 2 cartes restreintes. 1 max par deck.\nVotre héros gagne +1 ATQ pour chaque [crisis], [acceleration], [amplify] et [hazard] en jeu (jusqu'à un maximum de +4 ATQ).",
+		"text": "Compte pour 2 cartes restreintes. 1 max par deck.\nVotre héros gagne +1 ATQ pour chaque [crisis], [acceleration], [amplify] et [hazard] en jeu (jusqu'à un maximum de +4 ATQ).",
 		"traits": "Arme."
 	},
 	{
 		"code": "44056",
 		"name": "Pierre, Feuille, Ciseaux",
-		"text": "<b>Action de héros</b> : inclinez cette amélioration, choisissez 1 carte de votre main et défaussez la carte du dessus de votre deck → en utilisant le schéma ci-dessus, si une ressource imprimée sur la carte choisie bat <i>(pointe vers)</i> une ressource imprimée sur la carte défaussée, ajoutez la carte défaussée dans votre main.",
+		"text": "<b>Action de héros</b> : inclinez cette amélioration, choisissez 1 carte de votre main et défaussez la carte du dessus de votre deck → en utilisant le schéma ci-dessus, si une ressource imprimée sur la carte choisie bat <i>(pointe vers)</i> une ressource imprimée sur la carte défaussée, ajoutez la carte défaussée à votre main.",
 		"traits": "Jeu dans le jeu."
 	},
 	{
 		"code": "44057",
 		"name": "Morpion",
-		"text": "<b>Action de héros</b> : dépensez 1 ressource de n'importe quel type → déplacez 1 dégât d'un personnage vers un emplacement libre ci-dessus qui correspond à la ressource dépensée. Si 3 pions Dégât forment une ligne, infligez à un ennemi tous les dégâts de cette amélioration et défaussez-la.",
+		"text": "<b>Action de héros</b> : dépensez 1 ressource de n'importe quel type → déplacez 1 dégât d'un personnage vers un emplacement libre illustré ci-dessus qui correspond à la ressource dépensée. Si 3 pions Dégât forment une ligne, infligez à un ennemi tous les dégâts sur cette amélioration et défaussez-la.",
 		"traits": "Jeu dans le jeu."
 	},
 	{
 		"code": "44058",
 		"name": "Bataille",
-		"text": "<b>Action de héros</b> : inclinez cette amélioration → défaussez la carte du dessus du Deck Rencontre. Subissez 1 dégât pour chaque icône ([star] et [boost]) dans son champ de boost. Défaussez la carte du dessus de votre deck. Infligez à un ennemi un nombre de dégâts égal au coût de la carte défaussée.",
+		"text": "<b>Action de héros</b> : inclinez cette amélioration → défaussez la carte du dessus du deck Rencontre. Subissez 1 dégât pour chaque icône ([star] et [boost]) dans son champ de boost. Défaussez la carte du dessus de votre deck. Infligez à un ennemi un nombre de dégâts égal au coût de la carte défaussée.",
 		"traits": "Jeu dans le jeu."
 	}
 ]

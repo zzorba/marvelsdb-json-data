@@ -2,17 +2,17 @@
 	{
 		"code": "07001a",
 		"name": "Évasion",
-		"text": "<b>Contenu</b> : Le Démolisseur A, le Boulet A, le Compresseur A et le Le Bulldozer A comme méchants. <i>(Les versions B à la place pour une difficulté accrue.)</i> Les decks Rencontre pour le Démolisseur, Le Boulot, Le Compresseur et le Le Bulldozer.\n<b>Mise en place</b> : mettez en jeu les manigances annexes l'Heure des Comptes, Envoyer Bouler, Compression ! et Dégager la Voie. Placez le jeton Actif sur le Démolisseur. Avancez au stade 1B."
+		"text": "<b>Contenu</b> : Le Démolisseur A, Le Boulet A, Le Compresseur A et Le Bulldozer A comme méchants. <i>(Les versions B à la place pour une difficulté accrue.)</i> Les decks Rencontre pour Le Démolisseur, Le Boulet, Le Compresseur et Le Bulldozer.\n<b>Mise en place</b> : mettez en jeu les manigances annexes L'Heure des Comptes, Envoyer Bouler, Compression ! et Dégager la Voie. Placez le jeton Actif sur Le Démolisseur. Avancez au stade 1B."
 	},
 	{
 		"code": "07001b",
 		"name": "Évasion",
-		"text": "[star] <b>Réponse forcée</b> : après l'étape un de la phase du Méchant, placez 1 menace sur chaque manigance annexe. Déplacez le jeton Actif vers le méchant dont la manigance a le plus de menaces <i>(En cas d'égalité, le premier joueur choisit.)</i>\n<b>Si ce stade est achevé, les joueurs perdent la partie</b>"
+		"text": "[star] <b>Réponse forcée</b> : après l'étape un de la phase du Méchant, placez 1 menace sur chaque manigance annexe. Déplacez le jeton Actif vers le méchant dont la manigance a le plus de menaces. <i>(En cas d'égalité, le premier joueur choisit.)</i>\n<b>Si ce stade est achevé, les joueurs perdent la partie.</b>"
 	},
 	{
 		"code": "07002",
 		"name": "Le Démolisseur",
-		"text": "[star] Quand Le Démolisseur manigance, placez les menaces sur sa manigance annexe au lieu de la manigance principale.\n[star] Tant que le Démolisseur attaque, il gagne +2 ATQ si l'attaque est non défendue.",
+		"text": "[star] Quand Le Démolisseur manigance, placez les menaces sur sa manigance annexe au lieu de la manigance principale.\n[star] Tant que Le Démolisseur attaque, il gagne +2 ATQ si l'attaque est non défendue.",
 		"traits": "Les Démolisseurs."
 	},
 	{
@@ -24,7 +24,7 @@
 	{
 		"code": "07004",
 		"name": "L'Heure des Comptes",
-		"text": "<i><b>Manigance annexe du Démolisseur.</b></i>\nCette carte ne peut pas quitter le jeu tant que Le Démolisseur est en jeu.\n<i>Cogneur</i> — <b>Réponse forcée</b> : après que de la menance a été placée sur cette carte, s'il y a au moins 10 menaces dessus, infligez 2 dégâts à chaque personnage ami. Retirez toutes les menaces de cette manigance sauf 3."
+		"text": "<i><b>Manigance annexe du Démolisseur.</b></i>\nCette carte ne peut pas quitter le jeu tant que Le Démolisseur est en jeu.\n<i>Cogneur</i> — <b>Réponse forcée</b> : après que de la menace a été placée sur cette carte, s'il y a au moins 10 menaces dessus, infligez 2 dégâts à chaque personnage ami. Retirez toutes les menaces de cette manigance sauf 3."
 	},
 	{
 		"code": "07005",
@@ -34,23 +34,25 @@
 	{
 		"code": "07006",
 		"name": "Pied-de-Biche Magique",
-		"text": "Attachez cette carte sur Le Démolisseur.\n[star] <b>Réponse forcée</b> : après que Le Démolisseur a attaqué, placez 1 menace sur la manigance annexe ayant le moins de menaces.\n<b>Action de héros</b> : inclinez votre héros et défaussez 1 carte prise au hasard dans votre main → défaussez cette carte."
+		"text": "Attachez cette carte sur Le Démolisseur.\n[star] <b>Réponse forcée</b> : après que Le Démolisseur a attaqué, placez 1 menace sur la manigance annexe ayant le moins de menaces.\n<b>Action de héros</b> : inclinez votre héros et défaussez 1 carte prise au hasard dans votre main → défaussez cette carte.",
+		"traits": "Arme."
 	},
 	{
 		"code": "07007",
 		"name": "Ordre du Démolisseur",
-		"text": "Attachez cette carte sur le Démolisseur.\n[star] <b>Réponse forcée</b> : après que Le Démolisseur a manigancé, placez 1 menace sur la manigance annexe de chaque autre méchant.\n<b>Action de héros</b> : dépensez les ressources suivantes : [physical] [physical] → défaussez cette carte."
+		"text": "Attachez cette carte sur Le Démolisseur.\n[star] <b>Réponse forcée</b> : après que Le Démolisseur a manigancé, placez 1 menace sur la manigance annexe de chaque autre méchant.\n<b>Action de héros</b> : dépensez les ressources suivantes : [physical] [physical] → défaussez cette carte.",
+		"traits": "Condition."
 	},
 	{
 		"code": "07008",
 		"name": "Gardien de Prison Corrompu",
-		"text": "Garde. <i>(Tant que ce sbire est engagé avec vous, vous ne pouvez pas attaquer le méchant)</i>",
+		"text": "Garde. <i>(Tant que ce sbire est engagé avec vous, vous ne pouvez pas attaquer le méchant.)</i>",
 		"traits": "Traître."
 	},
 	{
 		"code": "07009",
 		"name": "Détenu en Fuite",
-		"text": "Renfort\n<hr />\n[star] <b>Boost</b>: déplacez le jeton Actif vers le méchant dont la manigance annexe a le moins de menaces. Si vous êtes sous forme de héros, ce méchant vous attaque après cette attaque. Cette nouvelle attaque ne reçoit pas de carte de boost.",
+		"text": "Renfort.\n<hr />\n[star] <b>Boost</b>: déplacez le jeton Actif vers le méchant dont la manigance annexe a le moins de menaces. Si vous êtes sous forme de héros, ce méchant vous attaque après cette attaque. Cette nouvelle attaque ne reçoit pas de carte de boost.",
 		"traits": "Criminel."
 	},
 	{
@@ -81,23 +83,23 @@
 	{
 		"code": "07015",
 		"name": "Lien Mystique",
-		"text": "<b>Une fois révélée</b> : placez 2 menaces sur chaque manigance annexe.\n[star] <b>Boost</b>: Le Démolisseur gagne +3 ATQ pour cette activation sauf si vous placez 2 menaces sur sa manigance annexe."
+		"text": "<b>Une fois révélée</b> : placez 2 menaces sur chaque manigance annexe.\n<hr />\n[star] <b>Boost</b>: Le Démolisseur gagne +3 ATQ pour cette activation sauf si vous placez 2 menaces sur sa manigance annexe."
 	},
 	{
 		"code": "07016",
-		"name": "Tu es un Homme Mort !",
+		"name": "\"Tu es un Homme Mort !\"",
 		"text": "<b>Une fois révélée</b> : infligez 1 dégât au héros ou à l'allié avec le moins de points de vie restants. Si ce personnage est vaincu par cet effet, placez 3 menaces sur la manigance annexe du Démolisseur."
 	},
 	{
 		"code": "07017",
 		"name": "Le Boulet",
-		"text": "[star] Quand le Boulet manigance, placez les menaces sur sa manigance annexe au lieu de la manigance principale.\n[star] <b>Réponse forcée</b> : après que le Boulet vous a attaqué, infligez 1 dégât à chaque personnage que vous contrôlez.",
+		"text": "[star] Quand Le Boulet manigance, placez les menaces sur sa manigance annexe au lieu de la manigance principale.\n[star] <b>Réponse forcée</b> : après que Le Boulet vous a attaqué, infligez 1 dégât à chaque personnage que vous contrôlez.",
 		"traits": "Les Démolisseurs."
 	},
 	{
 		"code": "07018",
 		"name": "Le Boulet",
-		"text": "[star] Quand le Boulet manigance, placez les menaces sur sa manigance annexe au lieu de la manigance principale.\n[star] <b>Réponse forcée</b> : après que le Boulet vous a attaqué, infligez 1 dégât à chaque personnage que vous contrôlez.",
+		"text": "[star] Quand Le Boulet manigance, placez les menaces sur sa manigance annexe au lieu de la manigance principale.\n[star] <b>Réponse forcée</b> : après que Le Boulet vous a attaqué, infligez 1 dégât à chaque personnage que vous contrôlez.",
 		"traits": "Les Démolisseurs."
 	},
 	{
@@ -125,13 +127,13 @@
 	{
 		"code": "07023",
 		"name": "Gardien de Prison Corrompu",
-		"text": "Garde. <i>(Tant que ce sbire est engagé avec vous, vous ne pouvez pas attaquer le méchant)</i>",
+		"text": "Garde. <i>(Tant que ce sbire est engagé avec vous, vous ne pouvez pas attaquer le méchant.)</i>",
 		"traits": "Traître."
 	},
 	{
 		"code": "07024",
 		"name": "Détenu en Fuite",
-		"text": "Renfort\n<hr />\n[star] <b>Boost</b>: déplacez le jeton Actif vers le méchant dont la manigance annexe a le moins de menaces. Si vous êtes sous forme de héros, ce méchant vous attaque après cette attaque. Cette nouvelle attaque ne reçoit pas de carte de boost.",
+		"text": "Renfort.\n<hr />\n[star] <b>Boost</b>: déplacez le jeton Actif vers le méchant dont la manigance annexe a le moins de menaces. Si vous êtes sous forme de héros, ce méchant vous attaque après cette attaque. Cette nouvelle attaque ne reçoit pas de carte de boost.",
 		"traits": "Criminel."
 	},
 	{
@@ -167,7 +169,7 @@
 	{
 		"code": "07031",
 		"name": "Prouesse Tactique",
-		"text": "<b>Une fois révélée</b> : déplacez toutes les menaces de la manigance annexe ayant le moins de menaces vers la manigance annexe ayant le plus de menances. Si la capacité \"<b>Réponse forcée</b>\" de cette manigance n'est pas ainsi déclenchée, Prouesse Tactique gagne Renfort."
+		"text": "<b>Une fois révélée</b> : déplacez toutes les menaces de la manigance annexe ayant le moins de menaces vers la manigance annexe ayant le plus de menaces. Si la capacité \"<b>Réponse forcée</b>\" de cette manigance n'est pas ainsi déclenchée, Prouesse Tactique gagne Renfort."
 	},
 	{
 		"code": "07032",
@@ -189,7 +191,7 @@
 	{
 		"code": "07035",
 		"name": "Provocations Agaçantes",
-		"text": "Attachez cette carte sur Le Compresseur.\nLe Compresseur gagne +3 points de vie. Les joueurs ne peuvent pas attaquer d'autres méchants\n<b>Réponse</b> : après que votre héros attaqué Le Compresseur, dépensez les ressources suivantes : [physical] [physical] → défaussez cette carte."
+		"text": "Attachez cette carte sur Le Compresseur.\nLe Compresseur gagne +3 points de vie. Les joueurs ne peuvent pas attaquer d'autres méchants.\n<b>Réponse</b> : après que votre héros a attaqué Le Compresseur, dépensez les ressources suivantes : [physical] [physical] → défaussez cette carte."
 	},
 	{
 		"code": "07036",
@@ -199,7 +201,7 @@
 	{
 		"code": "07037",
 		"name": "Gardien de Prison Corrompu",
-		"text": "Garde. <i>(Tant que ce sbire est engagé avec vous, vous ne pouvez pas attaquer le méchant)</i>",
+		"text": "Garde. <i>(Tant que ce sbire est engagé avec vous, vous ne pouvez pas attaquer le méchant.)</i>",
 		"traits": "Traître."
 	},
 	{
@@ -231,34 +233,34 @@
 	{
 		"code": "07043",
 		"name": "Projet de Fuite",
-		"text": "<b>Une fois révélée</b> : Vous êtes désorienté. Si vous êtes déjà désorienté, Le Compresseur manigance.\n<hr />\n[star] <b>Boost</b>: donnez une carte d'état Tenace au méchant actif. S'il a déjà une carte d'état Tenace, placez 2 menaces sur sa manigance."
+		"text": "<b>Une fois révélée</b> : vous êtes désorienté. Si vous êtes déjà désorienté, Le Compresseur manigance.\n<hr />\n[star] <b>Boost</b> : donnez une carte d'état Tenace au méchant actif. S'il a déjà une carte d'état Tenace, placez 2 menaces sur sa manigance."
 	},
 	{
 		"code": "07044",
 		"name": "Marteler",
-		"text": "<b>Une fois révélée (alter ego)</b> : Le Compresseur manigance. Si le Compresseur est tenace, il gagne +2 MNG pour cette activation.\n<b>Une fois révélée (héros)</b> : Le Compresseur vous attaque. Si Le Compresseur est tenace, il gagne +2 ATQ pour cette activation."
+		"text": "<b>Une fois révélée (alter ego)</b> : Le Compresseur manigance. Si Le Compresseur est tenace, il gagne +2 MNG pour cette activation.\n<b>Une fois révélée (héros)</b> : Le Compresseur vous attaque. Si Le Compresseur est tenace, il gagne +2 ATQ pour cette activation."
 	},
 	{
 		"code": "07045",
 		"name": "Incroyable Résistance",
-		"text": "<b>Une fois révélée</b> : retirez chaque carte d'état Sonné et Désorienté de chaque méchant. Si aucune carte d'état n'est retirée par cet effet, cette carte gagne Renfort.\n<hr />\n[star] <b>Boost</b>: Vous êtes désorienté."
+		"text": "<b>Une fois révélée</b> : retirez chaque carte d'état Sonné et Désorienté de chaque méchant. Si aucune carte d'état n'est retirée par cet effet, cette carte gagne Renfort.\n<hr />\n[star] <b>Boost</b> : vous êtes désorienté."
 	},
 	{
 		"code": "07046",
 		"name": "Le Bulldozer",
-		"text": "[star] Quand Le Bulldozer manigance, placez les menaces sur sa manigance annexe au lieu de la manigance principale.\n[star] <b>Interruption forcée</b> : quand le Bulldozer attaque, l'attaque gagne Déferlement.",
+		"text": "[star] Quand Le Bulldozer manigance, placez les menaces sur sa manigance annexe au lieu de la manigance principale.\n[star] <b>Interruption forcée</b> : quand Le Bulldozer attaque, l'attaque gagne Déferlement.",
 		"traits": "Les Démolisseurs."
 	},
 	{
 		"code": "07047",
 		"name": "Le Bulldozer",
-		"text": "[star] Quand Le Bulldozer manigance, placez les menaces sur sa manigance annexe au lieu de la manigance principale.\n[star] <b>Interruption forcée</b> : quand le Bulldozer attaque, l'attaque gagne Déferlement.",
+		"text": "[star] Quand Le Bulldozer manigance, placez les menaces sur sa manigance annexe au lieu de la manigance principale.\n[star] <b>Interruption forcée</b> : quand Le Bulldozer attaque, l'attaque gagne Déferlement.",
 		"traits": "Les Démolisseurs."
 	},
 	{
 		"code": "07048",
 		"name": "Dégager la Voie",
-		"text": "<i><b>Manigance annexe du Bulldozer.</b></i>\nCette carte ne peut pas quitter le jeu tant que Le Bulldozer est en jeu.\n<i>Charger !</!> — <b>Réponse forcée</b> : après que de la menace a été placée sur cette carte, s'il y a au moins 10 menaces dessus, chaque joueur doit défausser les 10 cartes du dessus de son deck. Retirez toutes les menaces de cette manigance sauf 3."
+		"text": "<i><b>Manigance annexe du Bulldozer.</b></i>\nCette carte ne peut pas quitter le jeu tant que Le Bulldozer est en jeu.\n<i>Charger !</i> — <b>Réponse forcée</b> : après que de la menace a été placée sur cette carte, s'il y a au moins 10 menaces dessus, chaque joueur doit défausser les 10 cartes du dessus de son deck. Retirez toutes les menaces de cette manigance sauf 3."
 	},
 	{
 		"code": "07049",
@@ -280,7 +282,7 @@
 	{
 		"code": "07052",
 		"name": "Gardien de Prison Corrompu",
-		"text": "Garde. <i>(Tant que ce sbire est engagé avec vous, vous ne pouvez pas attaquer le méchant)</i>",
+		"text": "Garde. <i>(Tant que ce sbire est engagé avec vous, vous ne pouvez pas attaquer le méchant.)</i>",
 		"traits": "Traître."
 	},
 	{
