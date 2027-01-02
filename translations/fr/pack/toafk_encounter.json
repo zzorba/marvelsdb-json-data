@@ -2,7 +2,7 @@
 	{
 		"code": "11001",
 		"name": "Kang (Le Conquérant)",
-		"text": "Ténacité\n[star] <b>Interruption forcée</b> : quand Kang vous attaque, soit vous placez 1 menace sur la manigance principale, soit il gagne +2 ATQ pour cette attaque.\n<b>Une fois vaincu</b> : avancez la manigance principale au stade 2 à la fin de la phase.",
+		"text": "Ténacité.\n[star] <b>Interruption forcée</b> : quand Kang vous attaque, soit vous placez 1 menace sur la manigance principale, soit il gagne +2 ATQ pour cette attaque.\n<b>Une fois vaincu</b> : avancez la manigance principale au stade 2 à la fin de la phase.",
 		"traits": "Temporel."
 	},
 	{
@@ -38,11 +38,11 @@
 	{
 		"code": "11007a",
 		"name": "L'Arrivée de Kang",
-		"text": "<b>Contenu</b> : Kang (I), tous les exemplaires de Kang (II), Kang (III). Les sets de rencontre kang et Standard. Un set de rencontre modulaire <i>(Temporel)</i>.\n<b>Setup</b> : Mettez de côté tous les Kang (II), Kang (III) et les manigances annexes Empire de Kang. Retirez de la partie les cartes Obligations de chaque joueur. Mélangez le deck Rencontre."
+		"text": "<b>Contenu</b> : Kang (I), tous les exemplaires de Kang (II), Kang (III). Les sets de rencontre Kang et Standard. Un set de rencontre modulaire <i>(Temporel)</i>.\n<b>Setup</b> : Mettez de côté tous les Kang (II), Kang (III) et les manigances annexes Empire de Kang. Retirez de la partie les cartes Obligation de chaque joueur. Mélangez le deck Rencontre."
 	},
 	{
 		"code": "11007b",
-		"flavor": "Kang pense que s'il bat les plus grandes héros de la Terre, le reste de la planète se soumettra.",
+		"flavor": "Kang pense que s'il bat les plus grands héros de la Terre, le reste de la planète se soumettra.",
 		"name": "L'Arrivée de Kang",
 		"text": "<b>Une fois révélée</b> : attribuez une carte Rencontre à chaque joueur.\n<b>Si ce stade est achevé, les joueurs perdent la partie.</b>"
 	},
@@ -50,7 +50,7 @@
 		"code": "11008a",
 		"flavor": "Kang est repoussé, mais il parvient à se sauver en dispersant les héros à travers l'espace et le temps.",
 		"name": "Le Maître du Temps",
-		"text": "<b>Une fois révélée</b> : placez 1 pion Accélération sur cette carte pour chaque manigance annexe en jeu, ensuite, défaussez chaque manigance annexe. Dans l'ordre des joueurs, chaque joueur révèle un stade 3A pris au hasard. Retirez de la partie les exemplaires non utilisées du stades 3."
+		"text": "<b>Une fois révélée</b> : placez 1 pion Accélération sur cette carte pour chaque manigance annexe en jeu, ensuite, défaussez chaque manigance annexe. Dans l'ordre des joueurs, chaque joueur révèle un stade 3A pris au hasard. Retirez de la partie les exemplaires non utilisées du stade 3."
 	},
 	{
 		"code": "11008b",
@@ -125,7 +125,7 @@
 	{
 		"code": "11016",
 		"name": "Figé dans le Temps",
-		"text": "Attachez cette carte à votre identité.\n<b>Interruption forcée</b> : quand le personnage attaché est censé se redresser, défaussez cette carte à la place.\n<hr />\n[star] <b>Boost</b>: Attachez cette carte à votre identité.",
+		"text": "Attachez cette carte à votre identité.\n<b>Interruption forcée</b> : quand le personnage attaché est censé se redresser, défaussez cette carte à la place.\n<hr />\n[star] <b>Boost</b>: attachez cette carte à votre identité.",
 		"traits": "Temporel."
 	},
 	{
@@ -143,7 +143,7 @@
 	},
 	{
 		"code": "11019",
-		"name": "Souvenir Dérobés",
+		"name": "Souvenirs Dérobés",
 		"text": "<b>Une fois révélée</b> : placez les 8 cartes du dessus de votre deck sous cette carte, face cachée.\n<b>Action d'alter ego</b> : défaussez une ressource [mental] de votre main → défaussez cette obligation. <i>(Défaussez chaque carte face cachée située sous cette obligation.)</i>",
 		"traits": "Temporel."
 	},
@@ -157,7 +157,7 @@
 	{
 		"code": "11021",
 		"name": "Facéties Temporelles",
-		"text": "<b>Une fois révélée</b> : défaussez la carte que vous contrôlez ayant le coût le plus élevé, ensuite, placez-la sous Facéties Temporelles, face cachée.\n<b>Action d'alter ego</b> : défaussez une ressource [energy] de votre main → défaussez cette obligation.<i>(Défaussez chaque carte face cachée située sous cette obligation.)</i>",
+		"text": "<b>Une fois révélée</b> : défaussez la carte que vous contrôlez ayant le coût le plus élevé, ensuite, placez-la sous Facéties Temporelles, face cachée.\n<b>Action d'alter ego</b> : défaussez une ressource [energy] de votre main → défaussez cette obligation. <i>(Défaussez chaque carte face cachée située sous cette obligation.)</i>",
 		"traits": "Temporel."
 	},
 	{
@@ -169,7 +169,7 @@
 		"code": "11023",
 		"flavor": "\"L'avenir appartient à Kang ! À Kang !\" — Kang",
 		"name": "Empire de Kang",
-		"text": "Kang ne peut pas subir de dégâts.\n<b>Une fois vaincu</b> : attribuez une carte Rencontre au joueur qui a déjoué cette manigance."
+		"text": "Kang ne peut pas subir de dégâts.\n<b>Une fois déjouée</b> : attribuez une carte Rencontre au joueur qui a déjoué cette manigance."
 	},
 	{
 		"code": "11024",
@@ -179,7 +179,7 @@
 	{
 		"code": "11025",
 		"name": "Dévastation",
-		"text": "<b>Une fois vaincu</b> : défaussez des cartes du dessus du deck Rencontre jusqu'à ce qu'un sbire soit défaussé. Mettez en jeu ce sbire engagé avec le joueur qui a déjoué cette manigance."
+		"text": "<b>Une fois déjouée</b> : défaussez des cartes du dessus du deck Rencontre jusqu'à ce qu'un sbire soit défaussé. Mettez en jeu ce sbire engagé avec le joueur qui a déjoué cette manigance."
 	},
 	{
 		"code": "11026",
@@ -195,29 +195,29 @@
 	{
 		"code": "11028",
 		"name": "Maîtrise du Voyage Temporel",
-		"text": "Renfort.\n<b>Une fois révélée</b> : chaque joueur subit 1 dégât indirect pour chaque obligation dans sa zone de jeu.\n<hr />\n[star] <b>Boost</b>: cette carte gagne [boost] pour chaque obligation dans votre zone."
+		"text": "Renfort.\n<b>Une fois révélée</b> : chaque joueur subit 1 dégât indirect pour chaque obligation dans sa zone de jeu.\n<hr />\n[star] <b>Boost</b>: cette carte gagne [boost] pour chaque obligation dans votre zone de jeu."
 	},
 	{
 		"code": "11029",
 		"name": "Machinations du Passé",
-		"text": "Incitation 1. <i>(Quand cette carte est révélée, placez 1 menance sur la manigance principale.)</i>\n<b>Une fois révélée</b> : chaque joueur cherche une obligation différente dans le deck Rencontre ou la pile dé défausse Rencontre et la révèle.\nMélangez le deck Rencontre."
+		"text": "Incitation 1. <i>(Quand cette carte est révélée, placez 1 menace sur la manigance principale.)</i>\n<b>Une fois révélée</b> : chaque joueur cherche une obligation différente dans le deck Rencontre ou la pile de défausse Rencontre et la révèle.\nMélangez le deck Rencontre."
 	},
 	{
 		"code": "11030",
-		"name": "Ancient Warrior",
+		"name": "Guerrier Antique",
 		"text": "Coup Rapide.\n<hr />\n[star] <b>Boost</b>: vous êtes sonné.",
 		"traits": "Soldat. Temporel."
 	},
 	{
 		"code": "11031",
 		"name": "Soldat Chitauri",
-		"text": "[star] <b>Interruption forcée</b> : quand le Soldat Chitaurai vous attaque, défaussez la carte du dessus du deck Rencontre → subissez des dégâts indirects égaux au nombre d'icônes de boost sur la carte défaussée.",
+		"text": "[star] <b>Interruption forcée</b> : quand le Soldat Chitauri vous attaque, défaussez la carte du dessus du deck Rencontre → subissez des dégâts indirects égaux au nombre d'icônes de boost sur la carte défaussée.",
 		"traits": "Soldat. Temporel."
 	},
 	{
 		"code": "11032",
 		"name": "Tyrannosaure Rex",
-		"text": "Ténacité.\n[star] Les attaqyues du Tyrannosaure gagnent Perçant.",
+		"text": "Ténacité.\n[star] Les attaques du Tyrannosaure Rex gagnent Perçant.",
 		"traits": "Créature. Temporel."
 	},
 	{
@@ -264,13 +264,13 @@
 	{
 		"code": "11040",
 		"name": "Apocryphe",
-		"text": "<b>Une fois révélée</b> : défaussez un allié ou un soutien que vous contrôlez.\n<hr />\n[star] <b>Boost</b>: inclinez un personnage que vous contrôlez. Donnez une autre carte de boost à cet ennemi",
+		"text": "<b>Une fois révélée</b> : défaussez un allié ou un soutien que vous contrôlez.\n<hr />\n[star] <b>Boost</b>: inclinez un personnage que vous contrôlez. Donnez une autre carte de boost à cet ennemi.",
 		"traits": "Élite. Temporel."
 	},
 	{
 		"code": "11041",
 		"name": "Deathunt 9000",
-		"text": "Ténacité. Vilenie. <i>(Quand ce sbire s'active, donnez-lui une carte de boost.)</i>\n<hr />\n[star] <b>Boost</b>: donnez une carte d'état tenace à cet ennemi ainsi qu'une autre carte de boost",
+		"text": "Ténacité. Vilenie. <i>(Quand ce sbire s'active, donnez-lui une carte de boost.)</i>\n<hr />\n[star] <b>Boost</b>: donnez une carte d'état tenace à cet ennemi ainsi qu'une autre carte de boost.",
 		"traits": "Élite. Temporel."
 	},
 	{
@@ -288,13 +288,13 @@
 	{
 		"code": "11044",
 		"name": "Wildrun",
-		"text": "<b>Une fois révélée</b> : défaussez 1 carte prise au hasard dans votre main.\n<hr />\n[star] <b>Boost</b>: défaussez 1 carte prise au hasard dans votre main.Donnez une autre carte de boost à cet ennemi.",
+		"text": "<b>Une fois révélée</b> : défaussez 1 carte prise au hasard dans votre main.\n<hr />\n[star] <b>Boost</b>: défaussez 1 carte prise au hasard dans votre main. Donnez une autre carte de boost à cet ennemi.",
 		"traits": "Élite. Temporel."
 	},
 	{
 		"code": "11045",
 		"name": "Les Anachronautes",
-		"text": "<b>Une fois vaincu</b> : mélangez dans le deck Rencontre chaque carte [[Temporel]] de la pile de défausse Rencontre."
+		"text": "<b>Une fois déjouée</b> : mélangez dans le deck Rencontre chaque carte [[Temporel]] de la pile de défausse Rencontre."
 	},
 	{
 		"code": "11046",
@@ -322,11 +322,11 @@
 	{
 		"code": "11050",
 		"name": "Lueur des Sphères Séculaires",
-		"text": "<b>Une fois vaincu</b> : défaussez des cartes du dessus du deck Rencontre jusqu'à ce qu'un sbire soit défaussé. Mettez en jeu ce sbire engagé avec le joueur qui a déjoué cette manigance."
+		"text": "<b>Une fois déjouée</b> : défaussez des cartes du dessus du deck Rencontre jusqu'à ce qu'un sbire soit défaussé. Mettez en jeu ce sbire engagé avec le joueur qui a déjoué cette manigance."
 	},
 	{
 		"code": "11051",
 		"name": "Antique Rancune",
-		"text": "<b>Une fois révélée</b> : Kang (Le Maître du Temps) s'active contre vous.Si Kang (Le Maître du Temps) n'est pas en jeu, cherchez-le dans le deck Rencontre ou la pile de défausse Rencontre et mettez-le en jeu engagé avec vous. Mélangez le deck Rencontre."
+		"text": "<b>Une fois révélée</b> : Kang (Le Maître du Temps) s'active contre vous. Si Kang (Le Maître du Temps) n'est pas en jeu, cherchez-le dans le deck Rencontre ou la pile de défausse Rencontre et mettez-le en jeu engagé avec vous. Mélangez le deck Rencontre."
 	}
 ]

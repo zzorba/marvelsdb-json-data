@@ -2,7 +2,7 @@
     {
         "code": "45001a",
         "name": "Bishop",
-        "text": "<i>Absorption d'Énergie</i> — <b>Réponse</b> : après que Bishop a subi n'importe quelle quantité de dégâts d'une attaque, défaussez autant de cartes du dessus de votre deck. Ajoutez à votre main chaque chaque carte Ressource ainsi défaussée.",
+        "text": "<i>Absorption d'Énergie</i> — <b>Réponse</b> : après que Bishop a subi n'importe quelle quantité de dégâts d'une attaque, défaussez autant de cartes du dessus de votre deck. Ajoutez à votre main chaque carte Ressource ainsi défaussée.",
         "traits": "Temporel. X-Men."
     },
     {
@@ -15,14 +15,14 @@
     {
         "code": "45002",
         "name": "Malcolm",
-        "flavor": "Cibles multiples. Engagement.",
+        "flavor": "\"Cibles multiples. Engagement.\"",
         "text": "<b>Action</b> : défaussez une carte Ressource de votre main → redressez Malcolm. Si la carte défaussée a une icône [physical] imprimée, soignez 1 dégât de Malcolm. (Limite d'une fois par phase.)",
         "traits": "Temporel. X-Men."
     },
     {
         "code": "45003",
         "name": "Randall",
-        "flavor": "On est avec vous, boss. Jusqu'au bout.",
+        "flavor": "\"On est avec vous, boss. Jusqu'au bout.\"",
         "text": "<b>Action</b> : défaussez une carte Ressource de votre main → redressez Randall. Si la carte défaussée a une icône [energy] imprimée, soignez 1 dégât de Randall. (Limite d'une fois par phase.)",
         "traits": "Temporel. X-Men."
     },
@@ -35,13 +35,13 @@
     {
         "code": "45005",
         "name": "Uniforme de Bishop",
-        "text": "<b>Réponse</b> : après avoir résolu la capacité <i>\"Absorption d'Énergie\"</i> de Bishop, inclinez l'Uniforme de Bishop → soignez 1 dégât de Bishop pour chaque carte carte Ressource dans votre main.",
+        "text": "<b>Réponse</b> : après avoir résolu la capacité <i>\"Absorption d'Énergie\"</i> de Bishop, inclinez l'Uniforme de Bishop → soignez 1 dégât de Bishop pour chaque carte Ressource dans votre main.",
         "traits": "Objet. Temporel."
     },
     {
         "code": "45006",
         "name": "Super-Chargé",
-        "text": "<b>Action</b> : défaussez une carte Ressource de votre main → placez 1 jeton Charge sur cette amélioration pour chaque icône de ressource de la carte défaussée.\n<b>Interruption de héros</b> : quand vous effectuez une attaque de base, défaussez Super-Chargé → pour cette attaque, vous gagnez +2 ATQ pour chaque jeton Charge placé dessus (pour un maximum de +8 ATQ).",
+        "text": "<b>Action</b> : défaussez une carte Ressource de votre main → placez 1 jeton Charge sur cette amélioration pour chaque icône de ressource de la carte défaussée.\n<b>Interruption de héros</b> : quand vous effectuez une attaque de base, défaussez Super-Chargé → pour cette attaque, vous gagnez +2 ATQ pour chaque jeton Charge placé dessus (jusqu'à un maximum de +8 ATQ).",
         "traits": "Super-pouvoir."
     },
     {
@@ -55,7 +55,7 @@
         "code": "45008",
         "flavor": "\"Tous avec moi !\" — Bishop",
         "name": "Autorité Naturelle",
-        "text": "<b>Action de héros</b> <i>(contre)</i> : retirez 3 menaces d'une manigance. Si vous avez payé cet événement avec une carte Ressource, piochez une carte.",
+        "text": "<b>Action de héros</b> <i>(contre)</i> : retirez 3 menaces d'une manigance. Si vous avez payé cet événement avec une carte Ressource, piochez 1 carte.",
         "traits": "Contre."
     },
     {
@@ -86,6 +86,11 @@
         "text": "<b>Réponse</b> : après que X-23 a attaqué et vaincu un ennemi, redressez-la.",
         "traits": "X-Force."
     },
+	{
+		"code": "45013",
+		"flavor": "\"Je dois l'admettre : l'entraînement commence à payer.\" — Cyclope",
+		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur. 1 max par joueur.\nChaque allié que vous contrôlez gagne +1 point de vie."
+	},
     {
         "code": "45014",
         "name": "Costume Amélioré",
@@ -106,8 +111,12 @@
     {
         "code": "45017",
         "name": "En Costume",
-        "text": "<b>Action d'alter ego</b> : cherchez dans votre deck et pile de défausse un allié et une amélioration pouvant lui être attachée. Ajoutez-les à votre main. <i>(Mélangez.)</i>"		
+        "text": "<b>Action d'alter ego</b> : cherchez dans votre deck et pile de défausse un allié et une amélioration pouvant être attachée à un allié. Ajoutez-les à votre main. <i>(Mélangez.)</i>"		
     },
+	{
+		"code": "45018",
+		"flavor": "\"Montrons-leur de quoi nous sommes capables !\" — Wolverine"
+	},
     {
         "code": "45020",
         "name": "Légion",
@@ -128,13 +137,13 @@
         "flavor": "\"Il n'y a pas de flocons de neige dans les Limbes.\"",
         "name": "Magik",
         "text": "Jouez avec la carte du dessus de votre deck face visible.\nUne fois par phase, vous pouvez jouer la carte du dessus de votre deck comme si elle était dans votre main, en réduisant de 1 son coût en ressources.",
-        "traits": "Mystique. X-Men"
+        "traits": "Mystique. X-Men."
     },
     {
         "code": "45030b",
         "flavor": "\"Là, tout de suite, je vendrais mon âme pour un sandwich !\"",
         "name": "Illyana Rasputin",
-        "text": "<b>Interruption</b> : quand vous passez sous forme de héros, choisissez un [[SORT]] de votre pile de défausse et placez-le sur votre deck. (Limite d'une fois par phase.)",
+        "text": "<b>Interruption</b> : quand vous passez sous forme de héros, choisissez un [[SORT]] dans votre pile de défausse et placez-le sur votre deck. (Limite d'une fois par phase.)",
         "traits": "Mutant. Mystique."
     },
     {
@@ -148,7 +157,7 @@
     {
         "code": "45032",
         "name": "Les Limbes",
-        "text": "<b>Réponse</b> : après le début de la phase du Méchant, inclinez Les Limbes → échangez une carte de votre main avec la carte du dessus de votre deck.\n<b>Action</b> : inclinez Les Limbes → échangez une carte de votre main avec celle du dessus de votre deck.",
+        "text": "<b>Réponse</b> : après le début de la phase du Méchant, inclinez Les Limbes → échangez une carte de votre main avec la carte du dessus de votre deck.\n<b>Action</b> : inclinez Les Limbes → échangez une carte de votre main avec la carte du dessus de votre deck.",
         "traits": "Dimension."
     },
     {
@@ -174,7 +183,7 @@
     {
         "code": "45036",
         "flavor": "\"Oui, j'ai vu l'avenir. Non, je ne te dirai pas ce que j'y ai vu.\" — Magik",
-        "name": "Prévenir l'Avenir",
+        "name": "Prédire l'Avenir",
         "text": "<b>Action</b> : regardez les 3 cartes du dessus de votre deck. Piochez-en une, défaussez-en une et remettez-en une sur votre deck.",
         "traits": "Sort."
     },
@@ -194,9 +203,9 @@
     },
     {
         "code": "45039",
-        "flavor": "\"Très bien, tu vas sentir la morsure de ma Soulsword !\" — Magik",
+        "flavor": "\"Très bien, tu vas subir la morsure de ma Soulsword !\" — Magik",
         "name": "Frappe de l'Âme",
-        "text": "<b>Action de héros</b> <i>(attaque)</i> : infligez 4 dégâts à un ennemi. Si la carte du dessus de votre deck a une icône de ressource [physical] ou [wild], sonnez cette ennemi.",
+        "text": "<b>Action de héros</b> <i>(attaque)</i> : infligez 4 dégâts à un ennemi. Si la carte du dessus de votre deck a une icône de ressource [physical] ou [wild], sonnez cet ennemi.",
         "traits": "Attaque. Sort."
     },
     {
@@ -207,9 +216,9 @@
     },
     {
         "code": "45041"	,
-        "flavor": "\"Ce n'ai pas moi qui ai choisi ce nom.\"",
+        "flavor": "\"Ce n'est pas moi qui ai choisi ce nom.\"",
         "name": "Boules d'Or",
-        "subname": "Fabio Médina",
+        "subname": "Fabio Medina",
         "text": "[star] <b>Interruption</b> : quand Boules d'Or attaque, défaussez jusqu'à 3 cartes du dessus de votre deck → Boules d'Or gagne +X ATQ pour cette attaque, X étant le nombre de cartes défaussées par cet effet.",
         "traits": "X-Men."
     },
@@ -222,14 +231,14 @@
     },
     {
         "code": "45043"	,
-        "name": "Rage Sanginaire",
-        "text": "1 max par joueur.\n<b>Réponse</b> : après que vous avez vaincu un ennemi avec une attaque de base, inclinez Rage Sanginaire et subissez 1 dégât → piochez 1 carte.",
+        "name": "Rage Sanguinaire",
+        "text": "1 max par joueur.\n<b>Réponse</b> : après que vous avez vaincu un ennemi avec une attaque de base, inclinez Rage Sanguinaire et subissez 1 dégât → piochez 1 carte.",
         "traits": "Condition."
     },
     {
         "code": "45044",
         "name": "Tester les Défenses",
-        "text": "1 max par joueur.\n<b>Réponse</b> : après avoir joué un événement [[ATTAQUE]], placez 1 jeton Test sur cette amélioration. S'il y a au moins 5 jetons Test sur cette carte, défaussez-la pour infliger 5 dégâts à un ennemi.",
+        "text": "1 max par joueur.\n<b>Réponse</b> : après que vous avez joué un événement [[ATTAQUE]], placez 1 jeton Test sur cette amélioration. S'il y a au moins 5 jetons Test sur cette carte, défaussez-la pour infliger 5 dégâts à un ennemi.",
         "traits": "Compétence."
     },
     {
@@ -245,7 +254,7 @@
     },
     {
         "code": "45048",
-        "flavor": "\"Laisse-moi jeter un œil à cette blessure.\"",
+        "flavor": "\"Laissez-moi jeter un œil à cette blessure.\"",
         "name": "Triage",
         "subname": "Christopher Muse",
         "text": "<b>Réponse</b> : après que Triage est entré en jeu, soignez 2 dégâts d'un personnage [[X-MEN]].",
@@ -269,17 +278,21 @@
         "text": "Jouez cette carte uniquement si votre identité a le trait [[MYSTIQUE]].\n <b>Action de héros</b> : choisissez une option :\n- Soignez 3 dégâts d'une identité.\n- Retirez 3 menaces d'une manigance.\n- Infligez 3 dégâts à un ennemi.",
         "traits": "Sort."
     },
+	{
+		"code": "45052",
+		"flavor": "Contrôler un pouvoir aussi incroyable demande une concentration de tous les instants."
+	},
     {
         "code": "45171a",
         "name": "Équipe de Mission",
-        "text": "Équipe de Mission ne peut pas être défaussée et le premier joueur en gagne le contrôle.\n<b>Action</b> : inclinez Équipe de Mission → choisissez :\n- Réduisez de 2 le coût du prochain allié joué dans la zone de mission.\n- Effectuez une tentative de mission.",
+        "text": "Équipe de Mission ne peut pas être défaussée et le premier joueur en gagne le contrôle.\n<b>Action</b> : inclinez Équipe de Mission → choisissez :\n- Réduisez de 2 le coût du prochain allié joué dans la zone de mission durant cette phase.\n- Effectuez une tentative de mission.",
         "traits": "Mission."   
     },
     {
         "code": "45171b",
         "flavor": "\"Et encore une mission accomplie avec succès. Espérons que personne ne nous fera de procès pour les dégâts cette fois !\" — Polaris",
         "name": "Équipe de Mission",
-        "text": "Équipe de Mission ne peut pas être défaussée et le premier joueur en gagne le contrôle.\n<b>Action</b> : inclinez Équipe de Mission → choisissez un joueur qui pioche une carte.",
+        "text": "Équipe de Mission ne peut pas être défaussée et le premier joueur en gagne le contrôle.\n<b>Action</b> : inclinez Équipe de Mission → choisissez un joueur qui pioche 1 carte.",
         "traits": "Terminée."   
     },
     {
@@ -308,7 +321,7 @@
     },
     {
         "code": "45175",
-        "flavor": "\"Les innocents n'auront rien à craindre tant que j'aurai mon mot à dire !\"",
+        "flavor": "\"Les innocents n'auront rien à craindre tant que j'aurai mon mot à dire.\"",
         "name": "X-Man",
         "subname": "Nate Grey",
         "text": "<b>Réponse</b> : après que X-Man est entré dans votre main, donnez une carte d'état Tenace à votre identité.",
@@ -316,7 +329,7 @@
     },
     {
         "code": "45176",
-        "flavor": "\"Mon frère n'abandonnera jamais !\" — Magik",
+        "flavor": "\"Mon frère n'abandonnera jamais.\" — Magik",
         "name": "Mesures Désespérées",
         "text": "Attachez cette carte à un allié. Limite de 1 par allié.\nL'allié attaché gagne +1 CTR, +1 ATQ, +1 point de vie et est considéré comme ayant une icône de ressource libre ([wild]) en plus de son icône de ressource imprimée."
     }

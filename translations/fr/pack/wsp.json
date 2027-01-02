@@ -24,7 +24,7 @@
 		"code": "13002",
 		"name": "Ant-Man",
 		"subname": "Scott Lang",
-		"text": "Tant que vous êtes sous forme de [[GÉANT]], Ant-Man gagne le trait [[GÉANT]] et +1 ATQ.\nTant que vous êtes sous forme de héros [[MINUSCULE]], Ant-Man gagne le trait [[MINUSCULE]] et +1 CTR.",
+		"text": "Tant que vous êtes sous forme de héros [[GÉANT]], Ant-Man gagne le trait [[GÉANT]] et +1 ATQ.\nTant que vous êtes sous forme de héros [[MINUSCULE]], Ant-Man gagne le trait [[MINUSCULE]] et +1 CTR.",
 		"traits": "Avenger."
 	},
 	{
@@ -45,7 +45,7 @@
 		"code": "13005",
 		"flavor": "\"Je parie que tu ne t'attendais pas à ça.\" — La Guêpe",
 		"name": "Croissance Rapide",
-		"text": "<b>Interruption de héros</b> : quand vous utilisez l'un de vos pouvoirs de base de héros <i>(CTR, ATQ, ou DEF)</i>, passez sous forme de héros [[GÉANT]] et gagnez +2 à ce pouvoir pour cette utilisation.",
+		"text": "<b>Interruption de héros</b> : quand vous utilisez l'un de vos pouvoirs de base de héros <i>(CTR, ATQ ou DEF)</i>, passez sous forme de héros [[GÉANT]] et gagnez +2 à ce pouvoir pour cette utilisation.",
 		"traits": "Géant. Super-Pouvoir."
 	},
 	{
@@ -57,18 +57,18 @@
 	{
 		"code": "13007",
 		"name": "Particules Pym",
-		"text": "<b>Réponse de héros</b> : après voir dépensé cette carte, soignez 2 dégâts de votre héros si vous êtes sous forme de héros [[GÉANT]] ou piochez 1 carte si vous êtes sous forme de [[MINUSCULE]]."
+		"text": "<b>Réponse de héros</b> : après avoir dépensé cette carte, soignez 2 dégâts de votre héros si vous êtes sous forme de héros [[GÉANT]] ou piochez 1 carte si vous êtes sous forme de héros [[MINUSCULE]]."
 	},
 	{
 		"code": "13008",
 		"name": "Entraînement de la Chambre Rouge",
-		"text": "Tant que vous êtes sous forme de héros [[GÉANT]], vous gagnez Riposte 1.\nTant que vous êtes sous forme de héros [[MINUSCULE]], vos attaques de base gagnent Perçant. <i>(Défaussez toute carte d'état Tenance de la cible avant d'infliger les dégâts.)</i>",
+		"text": "Tant que vous êtes sous forme de héros [[GÉANT]], vous gagnez Riposte 1.\nTant que vous êtes sous forme de héros [[MINUSCULE]], vos attaques de base gagnent Perçant. <i>(Défaussez toute carte d'état Tenace de la cible avant d'infliger les dégâts.)</i>",
 		"traits": "Compétence."
 	},
 	{
 		"code": "13009",
 		"name": "Ailes Biosynthétiques",
-		"text": "La Guêpe gagne [[AÉRIEN]].\n<b>Interruption</b> : quand vous êtes censé subir n'importe quelle quantité de dégâts, si vous êtes sous forme de héros [[MINUSCULE]], inclinez les Ailes Biosynthétiques → prévenez 1 de ces dégâts.",
+		"text": "La Guêpe gagne le trait [[AÉRIEN]].\n<b>Interruption</b> : quand vous êtes censé subir n'importe quelle quantité de dégâts, si vous êtes sous forme de héros [[MINUSCULE]], inclinez les Ailes Biosynthétiques → prévenez 1 de ces dégâts.",
 		"traits": "Objet. Tech."
 	},
 	{
@@ -89,7 +89,7 @@
 		"code": "13012",
 		"name": "La Guêpe",
 		"subname": "Janet Van Dyne",
-		"text": "La Guêpe gagne +1 point de vie pour chaque jeton Pym sur elle.\n<b>Interruption</b> : quand La Guêpe entre en jeu, placez 1 jeton Pym sur elle pour chaque ressource [energy] généée en surplus pour payer son coût (jusqu'à un maximum de 3 jetons).",
+		"text": "La Guêpe gagne +1 point de vie pour chaque jeton Pym sur elle.\n<b>Interruption</b> : quand La Guêpe entre en jeu, placez 1 jeton Pym sur elle pour chaque ressource [energy] générée en surplus pour payer son coût (jusqu'à un maximum de 3 jetons).",
 		"traits": "Aérien. Avenger."
 	},
 	{
@@ -101,14 +101,14 @@
 	{
 		"code": "13014",
 		"name": "Attaque Surprise",
-		"text": "<b>Réponse de héros</b> : <i>(attaque)</i>: après que vous avez changé de forme, infligez 3 dégâts à un ennemi (4 dégâts à la place si vous avez utilisé une ressource [physical] pour payer cette carte).",
+		"text": "<b>Réponse de héros</b> <i>(attaque)</i> : après que vous avez changé de forme, infligez 3 dégâts à un ennemi (4 dégâts à la place si vous avez utilisé une ressource [physical] pour payer cette carte).",
 		"traits": "Attaque."
 	},
 	{
 		"code": "13016",
-		"flavor": "\"TU APPELLES ÇA FAIRE DES POMPES !? MA GRAND-MÈRE FAIT DE MEILLEURES POMPES !\"",
+		"flavor": "\"TU APPELLES ÇA FAIRE DES POMPES !? MA GRAND-MÈRE FAIT DE MEILLEURES POMPES !\"",
 		"name": "Camp d'Entraînement",
-		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur.\n1 Max par joueur.\nChaque allié que vous contrôlez gagne +1 ATQ.",
+		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur.\n1 max par joueur.\nChaque allié que vous contrôlez gagne +1 ATQ.",
 		"traits": "Lieu."
 	},
 	{
@@ -135,7 +135,7 @@
 	{
 		"code": "13020",
 		"name": "Tactique d'Essaim",
-		"text": "En Équipe (Ant-Man et La Guêpe).\n 1 max par deck.\n<b>Action de héros</b> : passez sous votre autre forme de héros. Redressez votre héros",
+		"text": "En Équipe (Ant-Man et La Guêpe).\n1 max par deck.\n<b>Action de héros</b> : passez sous votre autre forme de héros. Redressez votre héros.",
 		"traits": "Tactique."
 	},
 	{
@@ -146,7 +146,7 @@
 	{
 		"code": "13031",
 		"name": "Intervention en Cours",
-		"text": "Jouez cette carte uniquement si votre identité a le trait [[AVENGER]].\n<b>Action de héros</b> <i>(contre)</i> : retirez 2 menances de la manigance principale. Retirez X menances supplémentaires de la manigance principale (jusqu'à un maximum de 3), X étant égal au numéro de stade du méchant.",
+		"text": "Jouez cette carte uniquement si votre identité a le trait [[AVENGER]].\n<b>Action de héros</b> <i>(contre)</i> : retirez 2 menaces de la manigance principale. Retirez X menaces supplémentaires de la manigance principale (jusqu'à un maximum de 3), X étant égal au numéro du stade du méchant.",
 		"traits": "Contre."
 	},
 	{

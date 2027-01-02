@@ -8,10 +8,10 @@
    },
    {
       "code": "35001b", 
-      "flavor": "\"Je suis Canadien, mon pote. Et fier de l'être !\"",
+      "flavor": "\"Je suis Canadien mon pote. Et fier de l'être !\"",
       "name": "Logan",
       "traits": "Mutant.",
-      "text": "<i>Tching !</i> — <b>Mise en place</b> : cherchez l'amélioration Griffes de Wolverine dans votre deck ou votre pile de défausse et mettez-la en jeu."
+      "text": "<i>Tching !</i> — <b>Mise en place</b> : mettez en jeu l'amélioration Griffes de Wolverine."
    },
    {
       "code": "35002",
@@ -36,7 +36,7 @@
       "code": "35005",
       "name": "Folie Destructrice",
       "traits": "Condition.",
-      "text": "<b>Réponse de héros</b> : après que Wolverine a subi n'importe quelle quantité de dégats d'une attaque ennemie, piochez 1 carte.\n<b>Réponse forcée</b> : après être passé sous forme d'alter ego, défaussez cette carte."
+      "text": "<b>Réponse de héros</b> : après que Wolverine a subi n'importe quelle quantité de dégâts d'une attaque ennemie, piochez 1 carte.\n<b>Réponse forcée</b> : après être passé sous forme d'alter ego, défaussez cette carte."
    },
    {
       "code": "35006",
@@ -49,20 +49,20 @@
       "flavor": "Solitaire par nature, Logan se réfugie dans sa cabane lorsqu'il a besoin de s'isoler.",
       "name": "Cabane de Logan",
       "traits": "Lieu.",
-      "text": "<b>Action d'alter ego</b> : inclinez la Cabine de Logan → mélangez dans votre deck une carte du set Wolverine de votre pile de défausse."
+      "text": "<b>Action d'alter ego</b> : inclinez la cabane de Logan → mélangez dans votre deck une carte du set Wolverine de votre pile de défausse."
    },
    {
       "code": "35008",
       "flavor": "\"Tu ne sais pas à quoi ressemble la fureur si tu ne m'as jamais vu énervé.\" — Wolverine",
       "name": "Déferlement Berserk",
       "traits": "Attaque.",
-      "text": "<b>Action de héros</b> <i>(attaque)</i> : infligez 4 dégâts à un ennemi. Si un ennemi est vaincu par cette attaque, vous pouvez subir 2 dégâts → répétez cette capacité."
+      "text": "<b>Action de héros</b> <i>(attaque)</i> : infligez 4 dégâts à un ennemi. Si un ennemi est vaincu par cette attaque, vous pouvez subir 2 dégâts pour répéter cette capacité."
    },
    {
       "code": "35009",
       "name": "Hacher Menu",
       "traits": "Attaque.",
-      "text": "<b>Action de héros</b> : effectuez les 2 attaques suivantes dans l'ordre :\n- infligez 3 dégâts à un ennemi.\n- infligez 3 dégâts à un ennemi."
+      "text": "<b>Action de héros</b> : effectuez les 2 attaques suivantes dans l'ordre :\n- Infligez 3 dégâts à un ennemi.\n- Infligez 3 dégâts à un ennemi."
    },
    {
       "code": "35010",
@@ -80,7 +80,7 @@
    },
    {
       "code": "35012",
-      "name": "Regénération",
+      "name": "Régénération",
       "traits": "Super-pouvoir.",
       "text": "<b>Action</b> : choisissez :\n- Soignez 4 dégâts de votre identité.\n- Défaussez chaque carte d'état Sonné et Désorienté de votre identité."
    },
@@ -89,14 +89,14 @@
       "name": "Psylocke",
       "subname": "Betsy Braddock",
       "traits": "Psionique. X-Men.",
-      "text": "Psylocke entre en jeu avec 2 jetons Psionique sur elle.\n[star] <b>Interruption</b> : quand Psylocke attaque un ennemi, retirez 1 jeton Psionique → désorientez cet ennemi et infligez-lui 1 dégât."
+      "text": "Psylocke entre en jeu avec 2 jetons Psionique sur elle.\n[star] <b>Interruption</b> : quand Psylocke attaque un ennemi, retirez-lui 1 jeton Psionique → désorientez cet ennemi et infligez-lui 1 dégât."
    },
    {
       "code": "35014",
       "name": "Feu du Soleil",
       "subname": "Shiro Yoshida",
       "traits": "X-Men.",
-      "text": "<b>Réponse</b> : après avoir joué Feu du Soleil de votre main, dépensez une ressource [energy] → choisissez un attachement avec le texte \"<b>Action de héros</b>\" ou \"<b>Réponse de héros</b>\" et défaussez-la."
+      "text": "<b>Réponse</b> : après avoir joué Feu du Soleil de votre main, dépensez une ressource [energy] → choisissez un attachement ayant le texte \"<b>Action de héros</b>\" ou \"<b>Réponse de héros</b>\" et défaussez-le."
    },
    {
       "code": "35015",
@@ -118,29 +118,29 @@
    },
    {
       "code": "35018",
-      "flavor": "Une attaque chirurgical est souvent plus efficace que la force brute.",
+      "flavor": "Une frappe chirurgicale est souvent plus efficace que la force brute.",
       "name": "Frappe Chirurgicale",
       "traits": "Attaque.",
       "text": "<b>Action de héros</b> <i>(attaque)</i> : infligez 2 dégâts à un ennemi. Si cet ennemi est vaincu par cette attaque, soignez 2 dégâts de votre héros."
    },
-   {
-      "code": "35019",
-      "flavor": "PAF !",
-      "name": "Coup avec Élan",
-      "traits": "Compétence.",
-      "text": "<b>Interruption de héros</b> : quand votre héros fait une attaque de base, inclinez une amélioration [[ARME]] de votre héros → votre héros gagne +3 ATQ pour cette attaque."
-   },
+	{
+		"code": "35019",
+		"flavor": "PAF !",
+		"name": "Coup avec Élan",
+		"text": "<b>Interruption de héros</b> : quand votre héros effectue une attaque de base, inclinez une amélioration [[ARME]] de votre héros → il gagne +3 ATQ pour cette attaque.",
+		"traits": "Compétence."
+	},
    {
       "code": "35022",
       "name": "Arme X",
       "traits": "Lieu.",
-      "text": "Jouez cette carte uniquement si votre identité a le trait [[MUTANT]].\n<b>Action d'alter ego</b> : inclinez l'Arme X et subissez 1 dégât → défaussez des cartes de votre deck jusqu'à ce que vous défaussez une carte spécifique à l'identité, puis ajoutez-la à votre main."
+      "text": "Jouez cette carte uniquement si votre identité a le trait [[MUTANT]].\n<b>Action d'alter ego</b> : inclinez l'Arme X et subissez 1 dégât → défaussez des cartes de votre deck jusqu'à ce que vous défaussiez une carte spécifique à l'identité, puis ajoutez-la à votre main."
    },
    {
       "code": "35023",
       "name": "Vise la Tête !",
       "traits": "Aérien. Attaque.",
-      "text": "En Équipe (Colossus et Wolverine). 1 max par deck.\n<b>Action de héros</b> <i>(attaque)</i> : infligez X dégâts à un ennemi, X étant égal à la somme des d'ATQ de Colossus et de Wolverine. Cette attaque gagne Déferlement et Perçant."
+      "text": "En Équipe (Colossus et Wolverine). 1 max par deck.\n<b>Action de héros</b> <i>(attaque)</i> : infligez X dégâts à un ennemi, X étant égal à la somme des ATQ de Colossus et Wolverine. Cette attaque gagne Déferlement et Perçant."
    },
    {
       "code": "35032",
@@ -152,6 +152,6 @@
       "code": "35033",
       "name": "Longshot",
       "traits": "X-Men.",
-      "text": "Jouez cette carte uniquement si votre identité a le trait [[X-MEN]]\n.[star] <b>Réponse</b> : après que Longshot a attaqué un sbire non-[[ÉLITE]], défaussez la carte du dessus du deck Rencontre. Si la carte défaussée a une icône d'étoile ([star]) dans le champ de boost, vainquez le sbire attaqué."
+      "text": "Jouez cette carte uniquement si votre identité a le trait [[X-MEN]].\n[star] <b>Réponse</b> : après que Longshot a attaqué un sbire non-[[ÉLITE]], défaussez la carte du dessus du deck Rencontre. Si la carte défaussée a une icône d'étoile ([star]) dans le champ de boost, vainquez le sbire attaqué."
    }
 ]

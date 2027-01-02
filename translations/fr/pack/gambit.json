@@ -2,7 +2,7 @@
 	{
 		"code": "37001a",
 		"name": "Gambit",
-		"text": "<i>Charger une Carte</i> — <b>Action</b> : placez 1 jeton Charge sur cette carte. (Limite d'une fois par round.)\n<i>Lancer une Carte</i> — <b>Interruption</b> : quand vous jouez un événement [[ATTAQUE]], retirez jusqu'à 3 jetons Charge de Gambit → cet événement inflige +1 dégat pour chaque jeton retiré. ",
+		"text": "<i>Charger une Carte</i> — <b>Action</b> : placez 1 jeton Charge sur cette carte. (Limite d'une fois par round.)\n<i>Lancer une Carte</i> — <b>Interruption</b> : quand vous jouez un événement [[ATTAQUE]], retirez jusqu'à 3 jetons Charge de Gambit → cet événement inflige +1 dégât pour chaque jeton retiré. ",
 		"traits": "Voleur. X-Men."
 	},
 	{
@@ -88,20 +88,28 @@
 	{
 		"code": "37013",
 		"name": "Compétences Opérationnelles",
-		"text": "Utilisations (3 jetons Opérationnel). 1 max par joueur.\n<b>Interruption</b> : quand vous contrez, retirez 1 jeton Opérationnel de cette carte → ce contre retire une menace supplémentaire.",
+		"text": "Utilisations (3 jetons Opérationnel). 1 max par Joueur.\n<b>Interruption</b> : quand vous contrez, retirez 1 jeton Opérationnel de cette carte → ce contre retire 1 menace supplémentaire.",
 		"traits": "Compétence."
+	},
+	{
+		"code": "37014",
+		"flavor": "\"Il y a un temps pour la bagarre et un temps pour la subtilité. Là, on a besoin d'un peu des deux.\" — Wolverine"
 	},
 	{
 		"code": "37015",
 		"name": "Par Effraction",
-		"text": "Jouez cette carte uniquement si votre identité a le trait [[ESPION] ou [[VOLEUR]].\n<b>Action</b> <i>(contre)</i> : retirez 3 menaces d'une manigance.",
-		"traits": "Contre"
+		"text": "Jouez cette carte uniquement si votre identité a le trait [[ESPION]] ou [[VOLEUR]].\n<b>Action</b> <i>(contre)</i> : retirez 3 menaces d'une manigance.",
+		"traits": "Contre."
 	},
 	{
 		"code": "37019",
-		"name": "La Belle et Le Bellâtre",
-		"text": "En Équipe (Gambit et Malicia.). 1 max par deck.\n<b>Action de héros</b> <i>(attaque/contre)</i> : infligez 4 dégâts à un ennemi. Retirez 4 menaces d'une manigance.",
+		"name": "La Belle et le Bellâtre",
+		"text": "En Équipe (Gambit et Malicia). 1 max par deck.\n<b>Action de héros</b> <i>(attaque/contre)</i> : infligez 4 dégâts à un ennemi. Retirez 4 menaces d'une manigance.",
 		"traits": "Attaque. Contre."
+	},
+	{
+		"code": "37020",
+		"flavor": "\"Vous seriez surpris du nombre de situations dont on peut se sortir avec un tir de plasma bien placé.\" — Havok"
 	},
 	{
 		"code": "37021",
@@ -112,7 +120,7 @@
 		"code": "37030",
 		"name": "Salle de Crise",
 		"text": "1 max par joueur.\n<b>Réponse</b> : après qu'un allié a attaqué et vaincu un sbire, inclinez la Salle de Crise → retirez 1 menace d'une manigance.",
-		"traits": "Location."
+		"traits": "Lieu."
 	},
 	{
 		"code": "37031",

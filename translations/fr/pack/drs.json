@@ -1,9 +1,9 @@
 [
 	{
 		"code": "09001a",
-		"flavor": "\"Par les Hôtes Chenus d'Hoggoth!\"",
+		"flavor": "\"Par les Hôtes Chenus d'Hoggoth !\"",
 		"name": "Docteur Strange",
-		"text": "\"Maîtrise des Sorts\" — <b>Action</b>: inclinez Docteur Strange et payez le coût de la carte du dessus du deck [[INVOCATION]] → résolvez la capacité \"<b>Spécial</b>\" de cette carte.",
+		"text": "<i>Maîtrise des Sorts</i> — <b>Action</b> : inclinez Docteur Strange et payez le coût de la carte du dessus du deck [[INVOCATION]] → résolvez la capacité \"<b>Spécial</b>\" de cette carte.",
 		"traits": "Avenger. Mystique."
 	},
 	{
@@ -35,25 +35,26 @@
 		"code": "09005",
 		"flavor": "\"Rien n'est impossible pour le Sorcier Suprême !\" - Docteur Strange",
 		"name": "Maître des Arts Mystiques",
-		"text": "<b>Action de héros</b>: payez le coût imprimé de la carte du dessus du deck [[INVOCATION]] → résolvez sa capacité \"<b>Special</b>\". Ensuite, replacez-la sur le dessus du deck [[INVOCATION]], face visible."
+		"text": "<b>Action de héros</b> : payez le coût imprimé de la carte du dessus du deck [[INVOCATION]] → résolvez sa capacité \"<b>Spécial</b>\". Ensuite, replacez-la sur le dessus du deck [[INVOCATION]], face visible."
 	},
 	{
 		"code": "09006",
 		"flavor": "\"Je pense que l'observation et la connaissance doivent précéder l'action.\" - Docteur Strange",
-		"name": "Etudes Mystiques",
-		"text": "<b>Action d'alter ego</b>: cherchez une carte du set Docteur Strange dans votre deck ou votre pile de défausse et ajoutez-la à votre main. Mélangez votre deck."
+		"name": "Études Mystiques",
+		"text": "<b>Action d'alter ego</b> : cherchez une carte du set Docteur Strange dans votre deck ou votre pile de défausse et ajoutez-la à votre main. Mélangez votre deck."
 	},
 	{
 		"code": "09007",
 		"flavor": "\"Ce sort est l'un des premiers que j'ai appris.\" - Docteur Strange",
-		"name": "Sortilège de protection",
-		"text": "<b>Interruption de héros</b>: quand une carte Traîtrise est révélée du deck Rencontre, annulez tous ses effets et défaussez-la."
+		"name": "Sortilège de Protection",
+		"text": "<b>Interruption de héros</b> : quand une carte Traîtrise est révélée du deck Rencontre, annulez tous ses effets et défaussez-la.",
+		"traits": "Sort."
 	},
 	{
 		"code": "09008",
-		"flavor": "\"Un peu tape-à-l'œil pour Bleecher Street.\" - Zelma Stanton",
-		"name": "Saint des saints",
-		"text": "<b>Action d'alter ego</b>: inclinez le Saint des Saints → mélangez une carte [[SORT]] de votre pile de défausse et piochez 1 carte.",
+		"flavor": "\"Un peu tape-à-l'œil pour Bleecker Street.\" - Zelma Stanton",
+		"name": "Saint des Saints",
+		"text": "<b>Action d'alter ego</b> : inclinez le Saint des Saints → mélangez dans votre deck une carte [[SORT]] de votre pile de défausse et piochez 1 carte.",
 		"traits": "Lieu."
 	},
 	{
@@ -66,14 +67,14 @@
 	{
 		"code": "09010",
 		"name": "Renforcements Magiques",
-		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur.\nVotre héros gagne +1 CTR, +1 ATQ et +1 DEF.\n<b>Interruption forcée</b>: quand le round se termine, défaussez Renforcements Magiques.",
+		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur.\nVotre héros gagne +1 CTR, +1 ATQ et +1 DEF.\n<b>Interruption forcée</b> : quand le round se termine, défaussez Renforcements Magiques.",
 		"traits": "Condition. Sort."
 	},
 	{
 		"code": "09011",
-		"flavor": "\"L'Œil d'Agamotto révèlera la vérité.\" - Doctor Strange",
+		"flavor": "\"L'Œil d'Agamotto révélera la vérité.\" - Docteur Strange",
 		"name": "L'Œil d'Agamotto",
-		"text": "<b>Ressource de héros</b>: inclinez L'Œil d'Agamotto → générez une ressource [wild].",
+		"text": "<b>Ressource de héros</b> : inclinez L'Œil d'Agamotto → générez une ressource [wild].",
 		"traits": "Artefact. Objet."
 	},
 	{
@@ -81,7 +82,7 @@
 		"flavor": "\"Mon nom est Jericho Drumm. Mais on m'appelle Frère Vaudou.\"",
 		"name": "Frère Vaudou",
 		"subname": "Jericho Drumm",
-		"text": "<b>Réponse</b>: après que Frère Vaudou est entré en jeu, cherchez une carte Evénement parmi les 5 cartes du dessus de votre deck et ajoutez-la à votre main. Mélangez votre deck.",
+		"text": "<b>Réponse</b>: après que Frère Vaudou est entré en jeu, cherchez une carte Événement parmi les 5 cartes du dessus de votre deck et ajoutez-la à votre main. Mélangez votre deck.",
 		"traits": "Avenger. Mystique."
 	},
 	{
@@ -95,40 +96,39 @@
 		"code": "09014",
 		"name": "Iron Fist",
 		"subname": "Danny Rand",
-		"text": "Iron First entre en jeu avec 2 jetons Mystique sur lui.\n<b>Réponse</b>: quand Iron Fist attaque un ennemi, retirez-lui 1 jeton Mystique → sonnez cet ennemi et infligez-lui 1 dégât.",
+		"text": "Iron Fist entre en jeu avec 2 jetons Mystique sur lui.\n<b>Interruption</b> : quand Iron Fist attaque un ennemi, retirez-lui 1 jeton Mystique → sonnez cet ennemi et infligez-lui 1 dégât.",
 		"traits": "Defender."
 	},
 	{
 		"code": "09015",
-		"name": "Défense désespérée",
-		"text": "<b>Interruption de héros</b> <i>(défense)</i>: quand votre héros défend contre une attaque, il gagne +2 DEF pour cette attaque. Si vous ne subissez pas de dégât de cette attaque, redressez votre héros.",
+		"name": "Défense Désespérée",
+		"text": "<b>Interruption de héros</b> <i>(défense)</i>: quand votre héros défend contre une attaque, il gagne +2 DEF pour cette attaque. Si vous ne subissez pas de dégâts de cette attaque, redressez votre héros.",
 		"traits": "Défense."
 	},
 	{
 		"code": "09016",
 		"flavor": "\"Prends un siège !\" - Colleen Wing",
-		"name": "Coupé en plein élan",
+		"name": "Coupé en Plein Élan",
 		"text": "<b>Action de héros</b> <i>(attaque)</i>: soignez 2 dégâts de votre héros  → infligez 2 dégâts à un ennemi.",
 		"traits": "Attaque."
 	},
 	{
 		"code": "09019",
-		"name": "L'Infirmière de nuit",
-		"text": "Utilisations (3 jetons Soin).\n<b>Action</b>: retirez 1 jeton Soin de L'Infirmière de nuit et inclinez-la → soignez 1 dégât d'un héros et défaussez 1 de ses cartes d'état.",
+		"name": "L'Infirmière de Nuit",
+		"text": "Utilisations (3 jetons Soin).\n<b>Action</b>: retirez 1 jeton Soin de L'Infirmière de Nuit et inclinez-la → soignez 1 dégât d'un héros et défaussez 1 de ses cartes d'état.",
 		"traits": "Individu."
 	},
 	{
 		"code": "09020",
 		"name": "Imperturbable",
-		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur.\n1 max par joueur.\n<b>Réponse</b>: après que vous avez défenu contre une attaque sans subir de dégâts, inclinez Imperturbable → piochez 1 carte.",
+		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur.\n1 max par joueur.\n<b>Réponse</b>: après que vous avez défendu contre une attaque sans subir de dégâts, inclinez Imperturbable → piochez 1 carte.",
 		"traits": "Condition."
 	},
 	{
 		"code": "09021",
 		"flavor": "\"Bien reçu !\" - Iron Man",
 		"name": "Alerte",
-		"text": "<b>Interruption</b> <i>(défense)</i>: quand un héros est censé subir n'importe quelle quantité de dégâts, diminuez de 1 cette quantité.",
-		"traits": "Défense."
+		"text": "<b>Interruption</b> : quand un héros est censé subir n'importe quelle quantité de dégâts, diminuez de 1 cette quantité."
 	},
 	{
 		"code": "09026",
@@ -141,7 +141,7 @@
 		"code": "09032",
 		"flavor": "\"Cela devrait le retenir pendant un moment.\" - Docteur Strange",
 		"name": "Bandes Écarlates de Cyttorak",
-		"text": "<b>Spécial</b>: sonnez un ennemi et infligez-lui 7 dégâts. Placez cette carte dans la pile de défausse du deck [[INVOCATION]].",
+		"text": "<b>Spécial</b> : sonnez un ennemi et infligez-lui 7 dégâts. Placez cette carte dans la pile de défausse du deck [[INVOCATION]].",
 		"traits": "Invocation."
 	},
 	{
@@ -153,29 +153,29 @@
 	},
 	{
 		"code": "09034",
-		"flavor": "\"Puissent les Anneaux de Raggadorr vous protéger de toute blessure!\" - Docteur Strange",
+		"flavor": "\"Puissent les Anneaux de Raggadorr vous protéger de toute blessure !\" - Docteur Strange",
 		"name": "Sept Anneaux de Raggadorr",
-		"text": "<b>Spécial</b>: donnez à un maximum de 3 personnages une carte d'état Tenace chacun. Placez cette carte dans la pile de défausse du deck [[INVOCATION]].",
+		"text": "<b>Spécial</b> : donnez à un maximum de 3 personnages une carte d'état Tenace chacun. Placez cette carte dans la pile de défausse du deck [[INVOCATION]].",
 		"traits": "Invocation."
 	},
 	{
 		"code": "09035",
-		"flavor": "\"Par les vapeurs de Valtorr, transforme toi !\" - Docteur Strange",
+		"flavor": "\"Par les Vapeurs de Valtorr, transforme toi !\" - Docteur Strange",
 		"name": "Vapeurs de Valtorr",
-		"text": "<b>Spécial</b>: Choisissez une carte d'état en jeu. Remplacez-la par une carte d'état différente. Placez cette carte dans la pile de défausse du deck [[INVOCATION]].",
+		"text": "<b>Spécial</b> : choisissez une carte d'état en jeu. Remplacez-la par une carte d'état différente. Placez cette carte dans la pile de défausse du deck [[INVOCATION]].",
 		"traits": "Invocation."
 	},
 	{
 		"code": "09036",
 		"flavor": "\"Par les saints Vishanti !\" - Docteur Strange",
 		"name": "Vents de Watoomb",
-		"text": "<b>Spécial</b>: Piochez 3 cartes. Placez cette carte dans la pile de défausse du deck [[INVOCATION]].",
+		"text": "<b>Spécial</b> : piochez 3 cartes. Placez cette carte dans la pile de défausse du deck [[INVOCATION]].",
 		"traits": "Invocation."
 	},
 	{
 		"code": "09037",
 		"flavor": "\"Vous avez beaucoup à apprendre.\" - Karnak",
-		"name": "Frappe précise",
+		"name": "Frappe Précise",
 		"text": "<b>Interruption</b>: quand votre héros effectue une attaque de base, il gagne +2 ATQ pour cette attaque.",
 		"traits": "Compétence."
 	},

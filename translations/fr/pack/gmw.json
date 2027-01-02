@@ -7,6 +7,7 @@
 	},
 	{
 		"code": "16001b",
+		"flavor": "\"Je s'appelle Groot.\"",
 		"name": "Groot",
 		"text": "<i>Poussée de Croissance</i> — <b>Action</b> : placez 2 jetons Croissance sur Groot (jusqu'à un maximum de 10). (Limite d'une fois par round.)",
 		"traits": "Hors-La-Loi."
@@ -29,20 +30,20 @@
 		"code": "16004",
 		"flavor": "\"JE. S'APPELLE. GROOT !\" — Groot",
 		"name": "\"JE. S'APPELLE. GROOT !\"",
-		"text": "<b>Action de héros</b> <i>(attaque)</i> : infligez à un ennemi un nombre dé dégâts égal au nombre de jetons Croissance sur Groot.",
+		"text": "<b>Action de héros</b> (<i>attaque</i>) : infligez à un ennemi un nombre de dégâts égal au nombre de jetons Croissance sur Groot.",
 		"traits": "Attaque. Super-pouvoir."
 	},
 	{
 		"code": "16005",
 		"flavor": "\"Je. S'appelle. Groot.\" — Groot",
 		"name": "Coup de Racine",
-		"text": "<b>Action de héros</b> <i>(attaque)</i> : infligez 5 dégâts à un ennemi. Si cet ennemi est vaincu par cette attaque, placez 1 jeton Croissance sur Groot (jusqu'à un maximum de 10)",
+		"text": "<b>Action de héros</b> (<i>attaque</i>) : infligez 5 dégâts à un ennemi. Si cet ennemi est vaincu par cette attaque, placez 1 jeton Croissance sur Groot (jusqu'à un maximum de 10).",
 		"traits": "Attaque. Super-pouvoir."
 	},
 	{
 		"code": "16006",
-		"flavor": "\"On s'Appelle Groot.\" — Groot",
-		"name": "\"On s'appelle Groot\"",
+		"flavor": "\"On s'appelle Groot.\" — Groot",
+		"name": "\"On S'appelle Groot\"",
 		"text": "<b>Action de héros</b> : retirez jusqu'à 4 jetons Croissance de Groot → choisissez autant de personnages amis. Donnez une carte d'état Tenace à chacun de ces personnages.",
 		"traits": "Super-pouvoir."
 	},
@@ -85,20 +86,21 @@
 		"code": "16012",
 		"flavor": "\"Je suis celui qui sait.\"",
 		"name": "Starhawk",
+		"subname": "Stakar Ogord",
 		"text": "<b>Interruption</b> : quand Starhawk subit un nombre de dégâts exactement égal à ses points de vie restants, renvoyez-le dans votre main.",
 		"traits": "Aérien. Gardien."
 	},
 	{
 		"code": "16014",
-		"flavor": "\"Prépare-toi, imbécile\" — Drax",
+		"flavor": "\"Prépare-toi, Imbécile\" — Drax",
 		"name": "Prêt à en Découdre",
-		"text": "<b>Action de héros</b> <i>(attaque)</i> : infligez 2 dégâts au méchant (5 dégâts à la place si les points de vie restants de votre héros sont supérieurs ou égaux à ses points de vie de départ).",
+		"text": "<b>Action de héros</b> (<i>attaque</i>) : infligez 2 dégâts au méchant (5 dégâts à la place si les points de vie restants de votre héros sont supérieurs ou égaux à ses points de vie de départ).",
 		"traits": "Attaque."
 	},
 	{
 		"code": "16016",
 		"name": "Impavide",
-		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur.\n1 max par joueur.\n Tant que les points de vie restants de votre héros sont supérieurs ou égaux à ses points de vie de départ, il gagne Risposte 1.",
+		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur.\n1 max par joueur.\n Tant que les points de vie restants de votre héros sont supérieurs ou égaux à ses points de vie de départ, il gagne Riposte 1.",
 		"traits": "Condition."
 	},
 	{
@@ -106,7 +108,7 @@
 		"flavor": "\"Plutôt mourir que me rendre\" — Drax",
 		"name": "Difficile à Ignorer",
 		"text": "<b>Réponse de héros</b> : après que votre héros a défendu contre une attaque sans subir de dégâts, inclinez Difficile à Ignorer → retirez 1 menace de la manigance principale.",
-		"traits": "Attaque."
+		"traits": "Comp\u00e9tence."
 	},
 	{
 		"code": "16019",
@@ -174,7 +176,7 @@
 		"code": "16035",
 		"flavor": "\"Ouais, ouais, regarde le monstre de foire tant que tu peux.\" — Rocket Raccoon",
 		"name": "Squelette Cybernétique",
-		"text": "Vous gagnez +3 points de vie.\n Tant que vous êtes sous forme de héros, Rocket Raccoon gagne +1 ATQ.",
+		"text": "Vous gagnez +3 points de vie.\n Tant qu'il est sous forme de héros, Rocket Raccoon gagne +1 ATQ.",
 		"traits": "Tech."
 	},
 	{
@@ -192,21 +194,21 @@
 	{
 		"code": "16038",
 		"name": "Pistolet de Rocket",
-		"text": "Restreint. Cette carte entre en jeu avec 3 jetons Charge sur elle.\n <b>Action de héros</b> <i>(attaque)</i> : retirez 1 jeton Charge du Pistolet de Rocket et inclinez-le → infligez 2 dé^gats à un ennemi.",
+		"text": "Restreint. Cette carte entre en jeu avec 3 jetons Charge sur elle.\n <b>Action de héros</b> <i>(attaque)</i> : retirez 1 jeton Charge du Pistolet de Rocket et inclinez-le → infligez 2 dégâts à un ennemi.",
 		"traits": "Tech. Arme."
 	},
 	{
 		"code": "16039",
 		"flavor": "\"Même vu de là-haut, je peux dire que tu es sans doute l'humain le plus laid que j'ai jamais vu. Et pourtant je traîne avec Peter Quill.\" — Rocket Raccoon",
 		"name": "Bottes à Propulsion",
-		"text": "Tant qu'il est sous forme de héros, rocket Raccoon gagne +1 CTR et le trait [[AÉRIEN]].",
-		"traits": "Armure. Arme."
+		"text": "Tant qu'il est sous forme de héros, Rocket Raccoon gagne +1 CTR et le trait [[AÉRIEN]].",
+		"traits": "Armure. Tech."
 	},
 	{
 		"code": "16040",
 		"flavor": "\"Youpi ! Nous sommes à nouveau une *tik* équipe ! Plus personne ne pourra *tik* nous arrêter !\"",
 		"name": "Bug",
-		"text": "<b>Réponse de héros</b> : après que votre héros a efectué une attaque de base, soignez 1 dégât de Bug.",
+		"text": "<b>Réponse de héros</b> : après que votre héros a effectué une attaque de base, soignez 1 dégât de Bug.",
 		"traits": "Gardien."
 	},
 	{
@@ -217,7 +219,7 @@
 	},
 	{
 		"code": "16045",
-		"flavor": "\"C'est quelque peu... excessif\"",
+		"flavor": "\"C'est quelque peu... excessif.\"",
 		"name": "Jusqu'au-Boutisme",
 		"text": "<b>Interruption de héros</b> : quand l'attaque de votre héros inflige n'importe quelle quantité de dégâts en excès, augmentez de 1 cette quantité.",
 		"traits": "Compétence."
@@ -244,7 +246,7 @@
 	{
 		"code": "16150",
 		"name": "Échange d'Idées",
-		"text": "Coût en Crédits : 1.\n<b>Action de héros</b> <i>(contre)</i> : nommez un type de carte, ensuite, regardez la carte du dessus de votre deck. Si cette carte correspond au type nommé, retirez 3 menaces de la manigance principale. Placez la carte regardée sur ou sous votre deck, ensuite, piochez 1 carte.",
+		"text": "Coût en Crédits : 1.\n<b>Action de héros</b> <i>(contre)</i> : nommez un type de cartes, ensuite, regardez la carte du dessus de votre deck. Si cette carte correspond au type nommé, retirez 3 menaces de la manigance principale. Placez la carte regardée sur ou sous votre deck, ensuite, piochez 1 carte.",
 		"traits": "Contre."
 	},
 	{
@@ -256,7 +258,7 @@
 	{
 		"code": "16152",
 		"name": "Plan de Rechange",
-		"text": "Coût en Crédits : 1.\n<b>Action de héros</b> <i>(attaque)</i> : défaussez les 4 cartes du dessous de votre deck. Pour chaque type de ressources différent ainsi défaussé, infligez 1 dégât à un ennemi. Piochez 1 carte.",
+		"text": "Coût en Crédits : 1.\n<b>Action de héros</b> <i>(attaque)</i> : défaussez les 4 cartes du dessus de votre deck. Pour chaque type de ressources différent ainsi défaussé, infligez 1 dégât à un ennemi. Piochez 1 carte.",
 		"traits": "Attaque."
 	},
 	{
@@ -272,7 +274,7 @@
 	{
 		"code": "16155",
 		"name": "Solution Créative",
-		"text": "Coût en Crédits : 2.\n<b>Action de héros</b> : piochez 1 carte et retirez une carte d'état de n'importe quel personnage. Si le type de la carte d'état retirée était :\n- Tenace - Infligez 3 dégâts à un ennemi.\n- Sonné - Retirer 3 menaces d'une manigance.\n- Désorienté - Soignez 3 dégâts d'une identité."
+		"text": "Coût en Crédits : 2.\n<b>Action de héros</b> : piochez 1 carte et retirez une carte d'état de n'importe quel personnage. Si le type de la carte d'état ainsi retirée était :\n- Tenace - Infligez 3 dégâts à un ennemi.\n- Sonné - Retirez 3 menaces d'une manigance.\n- Désorienté - Soignez 3 dégâts d'une identité."
 	},
 	{
 		"code": "16156",
@@ -282,12 +284,12 @@
 	{
 		"code": "16157",
 		"name": "Improviser",
-		"text": "Coût en Crédits : 2.\n<b>Action de héros</b> : infligez 1 dégât à un ennemi et désorienté-le. Désorientez votre héros. Piochez 1 carte."
+		"text": "Coût en Crédits : 2.\n<b>Action de héros</b> : infligez 1 dégât à un ennemi et désorientez-le. Désorientez votre héros. Piochez 1 carte."
 	},
 	{
 		"code": "16158",
 		"name": "Évité de Justesse",
-		"text": "Coût en Crédits : 3.\n<b>Interruption de héros</b> : quand une carte de boost est retournée face visible, annulez sa capacité <b>\"Boost\"</b> et toutes ses icônes de boost <i>([boost])</i>, ensuite, défaussez-la. Piochez 1 carte."
+		"text": "Coût en Crédits : 3.\n<b>Interruption de héros</b> : quand une carte de boost est retournée face visible, annulez sa capacité \"<b>Boost</b>\" et toutes ses icônes de boost <i>([boost])</i>, ensuite, défaussez-la. Piochez 1 carte."
 	},
 	{
 		"code": "16159",
@@ -304,7 +306,7 @@
 	{
 		"code": "16161",
 		"name": "Combattre sur leur Terrain",
-		"text": "Coût en Crédits : 3.\n<b>Action de héros</b> : regardez les 2[per_hero] cartes du dessus du deck Rencontre. Défaussez n'importe quel nombre de ces cartes, ensuite, placez le reste sur et/ou sous le deck dans n'importe quel ordre. Piochez 1 carte."
+		"text": "Coût en Crédits : 3.\n<b>Action de héros</b> : regardez les 2[per_hero] cartes du dessus du deck Rencontre. Défaussez n'importe quel nombre de ces cartes, ensuite, placez le reste sur et/ou sous le deck Rencontre dans n'importe quel ordre. Piochez 1 carte."
 	},
 	{
 		"code": "16162",
@@ -321,13 +323,13 @@
 	{
 		"code": "16164",
 		"name": "Hyper Propulseurs",
-		"text": "Coût en Crédits : 4.\n<b>Action de héros</b> : inclinez les Hyper Propulseurs → retirez 1 menace de chaque manigance. Si vous contrôlez le Milano, retirez 1 menace supplémentaire de la manigacne principale.",
+		"text": "Coût en Crédits : 4.\n<b>Action de héros</b> : inclinez les Hyper Propulseurs → retirez 1 menace de chaque manigance. Si vous contrôlez le Milano, retirez 1 menace supplémentaire de la manigance principale.",
 		"traits": "Module du Milano. Tech."
 	},
 	{
 		"code": "16165",
 		"name": "Cœur du Réacteur",
-		"text": "Coût en Crédits : 4.\n<b>Action de héros</b> : inclinez le Cœur du Réacteur et défaussez les 2 cartes du dessus de vorte deck (la carte du dessus de votre deck à la place si vous contrôlez le Milano) → réduisez de 1 le coût en ressources du prochain événement que vous jouez à ce tour.",
+		"text": "Coût en Crédits : 4.\n<b>Action de héros</b> : inclinez le Cœur du Réacteur et défaussez les 2 cartes du dessus de votre deck (la carte du dessus de votre deck à la place si vous contrôlez le Milano) → réduisez de 1 le coût en ressources du prochain événement que vous jouez à ce tour.",
 		"traits": "Module du Milano. Tech."
 	},
 	{
@@ -348,12 +350,12 @@
 	{
 		"code": "16169",
 		"name": "Valeur Sûre",
-		"text": "Coût en Crédits : 5.\n<b>Action de héros</b> : réduisez de 3 le coût en ressource de la prochaine carte jouée à cete phase."
+		"text": "Coût en Crédits : 5.\n<b>Action de héros</b> : réduisez de 3 le coût en ressources de la prochaine carte jouée à cette phase."
 	},
 	{
 		"code": "16170",
 		"name": "Soute",
-		"text": "Coût en Crédits : 6.\n<b>Action de héros</b> : inclinez la soute → soignez 1 dégât d'un personnage ami. Si vous contrôlez le Milano, soignez 1 dégât de votre identité.",
+		"text": "Coût en Crédits : 6.\n<b>Action de héros</b> : inclinez la Soute → soignez 1 dégât d'un personnage ami. Si vous contrôlez le Milano, soignez 1 dégât de votre identité.",
 		"traits": "Module du Milano. Lieu."
 	},
 	{
@@ -371,7 +373,7 @@
 	{
 		"code": "16173",
 		"name": "Écran de Ciblage",
-		"text": "Coût en Crédits : 6.\n<b>Action de héros</b> : inclinez l'Écran de Ciblage → retirez 2 menaces d'une menace (3 menaces à la place si vous contrôlez le Milano).",
+		"text": "Coût en Crédits : 6.\n<b>Action de héros</b> : inclinez l'Écran de Ciblage → retirez 2 menaces d'une manigance (3 menaces à la place si vous contrôlez le Milano).",
 		"traits": "Module du Milano. Tech."
 	},
 	{
@@ -381,8 +383,8 @@
 	},
 	{
 		"code": "16175",
-		"name": "Déchaînement de Puisssance",
-		"text": "Coût en Crédits : 7.\n<b>Action de héros</b> : inflige 5 dégâts au méchant et retirez 5 menaces de la manigance principale. Retirez cette carte de la partie."
+		"name": "Déchaînement de Puissance",
+		"text": "Coût en Crédits : 7.\n<b>Action de héros</b> : infligez 5 dégâts au méchant et retirez 5 menaces de la manigance principale. Retirez cette carte de la partie."
 	},
 	{
 		"code": "16176",

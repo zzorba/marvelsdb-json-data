@@ -15,7 +15,7 @@
 	{
 		"code": "40002",
 		"flavor": "\"Translation corporelle pour deux.\" — Cable",
-		"name": "Translatation Corporelle",
+		"name": "Translation Corporelle",
 		"text": "<b>Action</b> : changez de forme. Chaque autre joueur peut changer de forme pour celle que vous avez."
 	},
 	{
@@ -39,7 +39,7 @@
 	{
 		"code": "40006",
 		"name": "Purge du Technovirus",
-		"text": "Victoire 0.\nLes personnages autre que Cable ne peuvent retirer aucune menace de Purge du Technovirus.\nTant que Purge du Technovirus est dans la pile de victoire, Nathan Summers et Cable gagnent le trait [[PSIONIQUE]] et Cable gagne +1 CTR, +1 ATQ et +1 DEF."
+		"text": "Victoire 0.\nLes personnages autres que Cable ne peuvent retirer aucune menace de Purge du Technovirus.\nTant que Purge du Technovirus est dans la pile de victoire, Nathan Summers et Cable gagnent le trait [[PSIONIQUE]] et Cable gagne +1 CTR, +1 ATQ et +1 DEF."
 	},
 	{
 		"code": "40007",
@@ -109,13 +109,13 @@
 	{
 		"code": "40017",
 		"name": "Organiser une Mission",
-		"text": "Jouez cette carte uniquement si une manigance annexe dans la pile de victoire.\n<b>Action de héros</b> : jusqu'à la fin de la phase, les alliés que vous contrôlez ne subissent pas de dégâts consécutifs."
+		"text": "Jouez cette carte uniquement si une manigance annexe est dans la pile de victoire.\n<b>Action de héros</b> : jusqu'à la fin de la phase, les alliés que vous contrôlez ne subissent pas de dégâts consécutifs."
 	},
 	{
 		"code": "40018",
-      		"flavor": "\"Équipe bleue, rejoignez-moi tout de suite !\" — Bishop",
+      		"flavor": "\"Équipe Bleue, rejoignez-moi tout de suite !\" — Bishop",
 		"name": "Appeler des Renforts",
-		"text": "Victoire 0.\n<b>Une fois déjouée</b> : chaque joueur peut chercher un allié dans son deck ou sa pile défausse et le mettre en jeu. <i>(Mélangez.)</i>"
+		"text": "Victoire 0.\n<b>Une fois déjouée</b> : chaque joueur peut chercher un allié dans son deck ou sa pile de défausse et le mettre en jeu. <i>(Mélangez.)</i>"
 	},
 	{
 		"code": "40019",
@@ -138,7 +138,7 @@
 	{
 		"code": "40022",
 		"name": "Incroyable X-Force",
-		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur. 1 carte [[ÉQUIPE]] max par joueur.\nSi chacun de vos personnages a le trait [[X-FORCE]], chaque allié que vous contrôlez gagne +1 CTR et subit -1 dégât consécutif ([consequential]) après avoir contré une manigance annexe.",
+		"text": "Jouez cette carte sous le contrôle de n'importe quel joueur. 1 carte [[ÉQUIPE]] max par joueur.\nSi chacun de vos personnages a le trait [[X-FORCE]], chaque allié que vous contrôlez gagne +1 CTR et subit -1 dégât consécutif ([cost]) après avoir contré une manigance annexe.",
 		"traits": "Équipe."
 	},
 	{
@@ -152,7 +152,7 @@
 		"flavor": "\"... Cable ? Je ne suis pas intéressé. Je regarde tout en streaming.\"",
 		"name": "Deadpool",
 		"subname": "Wade Wilson",
-		"text": "<b>Interruption forcée</b> : quand Deadpool est censé être vaincu à cause d'un dégât consécutif, soignez-le de 3 dégâts à la place. Ajouter un pion Accélération à la manigance principale.",
+		"text": "<b>Interruption forcée</b> : quand Deadpool est censé être vaincu à cause d'un dégât consécutif, soignez-le de 3 dégâts à la place. Ajoutez un pion Accélération à la manigance principale.",
 		"traits": "Mercenaire. X-Force."
 	},
 	{
@@ -187,15 +187,15 @@
 	},
 	{
 		"code": "40030",
+		"flavor": "\"Ce flingue est presque aussi dangereux que l'homme qui l'utilise.\" — Cable",
 		"name": "Arme de Poing",
-		"flavor": "\"Ce flingue est presque aussi dangeureux que l'homme qui l'utilise.\" — Cable",
 		"text": "Attachez cette carte à un allié. 1 max par allié.\nL'allié attaché gagne +1 ATQ et ses attaques gagnent À Distance.",
 		"traits": "Arme."
 	},
 	{
 		"code": "40037a",
 		"name": "Domino",
-		"text": "Lorsque vous comptez des ressources sur des cartes défaussées du dessus de votre deck, comptez deux fois chaque icône [wild].\n<b>Action</b> : choisissez une carte dans votre main. Échangez cette carte avec la carte du dessus de votre deck. (Limite d'une fois par round.)",
+		"text": "Lorsque vous comptez des ressources sur des cartes défaussées du dessus de votre deck, comptez deux fois chaque icône [wild] imprimée.\n<b>Action</b> : choisissez une carte dans votre main. Échangez cette carte avec la carte du dessus de votre deck. (Limite d'une fois par round.)",
 		"traits": "Posse. X-Force."
 	},
 	{
@@ -235,7 +235,7 @@
 		"code": "40042",
 		"name": "Au Bon Endroit, Au Bon Moment",
 		"text": "<b>Action de héros</b> <i>(contre)</i> : retirez 3 menaces d'une manigance et défaussez la carte du dessus de votre deck. Pour chaque icône de ressource défaussée par cet effet, retirez 1 menace supplémentaire de cette manigance.",
-		"traits": "Contre. Super-pouvoir."
+		"traits": "Super-pouvoir. Contre."
 	},
 	{
 		"code": "40043",
@@ -245,8 +245,8 @@
 	{
 		"code": "40044",
 		"flavor": "\"Je rêve ou tu viens de me faire pipi dessus, sale petite saucisse ?\" — Domino",
-		"name": "Pip Le Carlin",
-		"text": "<b>Action d'alter ego</b> : inclinez Pip Le Carlin → placez sur votre deck 1 carte [[POSSE]] ou du set Domino de votre pile de défausse.",
+		"name": "Pip le Carlin",
+		"text": "<b>Action d'alter ego</b> : inclinez Pip le Carlin → placez sur votre deck 1 carte [[POSSE]] ou du set Domino de votre pile de défausse.",
 		"traits": "Créature."
 	},
 	{
@@ -258,7 +258,7 @@
 	{
 		"code": "40046",
 		"name": "Pistolet de Domino",
-		"text": "Restreint.\n<b>Action de héros</b> <i>(attaque)</i> : inclinez le Pistolet de Domino, choisissez un ennemi et défaussez la carte du dessus de votre deck → infligez 1 dégât à un ennemi pour chaque icône de ressource défaussée par cet effet. Cette attaque gagne À Distance.",
+		"text": "Restreint.\n<b>Action de héros</b> <i>(attaque)</i> : inclinez le Pistolet de Domino, choisissez un ennemi et défaussez la carte du dessus de votre deck → infligez 1 dégât à cet ennemi pour chaque icône de ressource défaussée par cet effet. Cette attaque gagne À Distance.",
 		"traits": "Arme."
 	},
 	{
@@ -304,7 +304,7 @@
 		"code": "40054",
 		"flavor": "\"Bonne nuit, mon pote.\" — Wolverine",
 		"name": "Assommer les Gardes",
-		"text": "Victoire 0.\n<b>Une fois déjouée</b> : chaque joueur peut défausser un sbire non-[[ÉLITE]] en jeu."
+		"text": "Victoire 0.\n<b>Une fois déjouée</b> : chaque joueur peut défausser 1 sbire non-[[ÉLITE]] en jeu."
 	},
 	{
 		"code": "40056",
@@ -315,7 +315,7 @@
 	},
 	{
 		"code": "40057",
-		"flavor": "\"Je suis la dernière de mon espèce.Je suis la dernière kumiho !\"",
+		"flavor": "\"Je suis la dernière de mon espèce. Je suis la dernière kumiho !\"",
 		"name": "La Renarde Blanche",
 		"subname": "Ami Han",
 		"text": "<b>Réponse</b> : après que La Renarde Blanche a été défaussée du dessus de votre deck, mettez-la en jeu sous votre contrôle.",
@@ -324,7 +324,7 @@
 	{
 		"code": "40058",
 		"name": "Le Posse",
-		"text": "1 max par deck.\nJouez cette carte uniquement si vous contrôlez au moins 3 personnages avec le trait [[POSSE]].\n<b>Action de héros</b> : soignez 1 dégât de chaque personnage [[POSSE]] et redressez chacun d'eux.",
+		"text": "1 max par deck.\nJouez cette carte uniquement si vous contrôlez au moins 3 personnages ayant le trait [[POSSE]].\n<b>Action de héros</b> : soignez 1 dégât de chaque personnage [[POSSE]] et redressez chacun d'eux.",
 		"traits": "Posse."
 	},
 	{
@@ -347,47 +347,47 @@
 	{
 		"code": "40190a",
 		"name": "Réunir l'Équipe",
-		"text": "Cette manigance ne compte pas dans la limite des manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu L'Équipe est Réunie.\n<i>(La capacité de L'Équipe est Réunie permet à chaque joueur de jouer gratuitement un allié de son deck ou de sa défausse.)</i>"
+		"text": "Cette manigance ne compte pas dans la limite de manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu L'Équipe est Réunie.\n<i>(La capacité de L'Équipe est Réunie permet à chaque joueur de jouer gratuitement un allié de son deck ou de sa défausse.)</i>"
 	},
 	{
 		"code": "40190b",
 		"name": "L'Équipe est Réunie",
-		"text": "Entre un jeu avec un jeton Assemblée dessus.\n<b>Action</b>: retirez 1 jeton Assemblée de cette carte → chaque joueur peut chercher un allié ayant un coût imprimé de 3 ou moins dans son deck ou sa pile de défausse et le mettre en jeu. <i>(N'importe quel joueur peut déclencher cette capacité.)</i>"
+		"text": "Entre en jeu avec 1 jeton Assemblée dessus.\n<b>Action</b>: retirez 1 jeton Assemblée de cette carte → chaque joueur peut chercher un allié ayant un coût imprimé de 3 ou moins dans son deck ou sa pile de défausse et le mettre en jeu. <i>(N'importe quel joueur peut déclencher cette capacité.)</i>"
 	},
 	{
 		"code": "40191a",
 		"name": "Établir un Refuge",
-		"text": "Cette manigance ne compte pas dans la limite des manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu Refuge Établi.\n<i>(La capacité du Refuge Établi accorde aux joueurs la carte soutien \"Refuge\".)</i>"
+		"text": "Cette manigance ne compte pas dans la limite de manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu Refuge Établi.\n<i>(La capacité du Refuge Établi accorde aux joueurs la carte Soutien \"Refuge\".)</i>"
 	},
 	{
 		"code": "40191b",
 		"name": "Refuge Établi",
-		"text": "Entre un jeu avec un jeton Refuge dessus.\n<b>Action</b>: retirez 1 jeton Refuge de cette carte → le premier joueur met en jeu le soutien Refuge sous son contrôle. <i>(Le soutien Refuge est une carte Campagne.)</i>"
+		"text": "Entre en jeu avec 1 jeton Refuge dessus.\n<b>Action</b>: retirez 1 jeton Refuge de cette carte → le premier joueur met en jeu le soutien Refuge sous son contrôle. <i>(Le soutien Refuge est une carte Campagne.)</i>"
 	},
 	{
 		"code": "40192a",
 		"name": "S'Armer Jusqu'aux Dents",
-		"text": "Cette manigance ne compte pas dans la limite des manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu Armés Jusqu'aux Dents.\n<i>(La capacité d'Armés Jusqu'aux Dents donne à chaque joueur une carte Ressource \"Pochettes\".)</i>"
+		"text": "Cette manigance ne compte pas dans la limite de manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu Armés Jusqu'aux Dents.\n<i>(La capacité d'Armés Jusqu'aux Dents donne à chaque joueur une carte Ressource \"Pochettes\".)</i>"
 	},
 	{
 		"code": "40192b",
 		"name": "Armés Jusqu'aux Dents",
-		"text": "Entre un jeu avec un jeton Pochette dessus.\n<b>Action</b>: retirez 1 jeton Pochette de cette carte → chaque joueur mélange dans son deck 1 exemplaire de la carte ressource \"Pochettes\". <i>(La ressource Pochettes est une carte Campagne.)</i>"
+		"text": "Entre en jeu avec 1 jeton Pochette dessus.\n<b>Action</b>: retirez 1 jeton Pochette de cette carte → chaque joueur mélange dans son deck 1 exemplaire de la carte Ressource \"Pochettes\". <i>(La ressource Pochettes est une carte Campagne.)</i>"
 	},
 	{
 		"code": "40193a",
 		"name": "Préparer la Mission",
-		"text": "Cette manigance ne compte pas dans la limite des manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu Mission Préparée.\n<i>(La capacité de Mission Préparée permet à chaque joueur de jouer gratuitement une amélioration de son deck ou de sa défausse.)</i>"
+		"text": "Cette manigance ne compte pas dans la limite de manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu Mission Préparée.\n<i>(La capacité de Mission Préparée permet à chaque joueur de jouer gratuitement une amélioration de son deck ou de sa défausse.)</i>"
 	},
 	{		
 		"code": "40193b",
 		"name": "Mission Préparée",
-		"text": "Entre un jeu avec un jeton Préparation dessus.\n<b>Action</b>: retirez 1 jeton Préparation de cette carte → chaque joueur cherche 1 amélioration ayant un coût imprimé de 2 ou moins dans son deck ou sa pile de défausse et la met en jeu. <i>(N'importe quel joueur peut déclencher cette capacité.)</i>"
+		"text": "Entre en jeu avec 1 jeton Préparation dessus.\n<b>Action</b>: retirez 1 jeton Préparation de cette carte → chaque joueur cherche 1 amélioration ayant un coût imprimé de 2 ou moins dans son deck ou sa pile de défausse et la met en jeu. <i>(N'importe quel joueur peut déclencher cette capacité.)</i>"
 	},
 	{
 		"code": "40194a",
-		"name": "Entraînement aux Manœuvres",
-		"text": "Cette manigance ne compte pas dans la limite des manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu Manœuvres Maîtrisées.\n<i>(La capacité de Manœuvres Maîtrisées accorde aux joueurs une réduction de coût permanente des cartes Événement ayant un coût élevé.)</i>"
+		"name": "Entrainement aux Manœuvres",
+		"text": "Cette manigance ne compte pas dans la limite de manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu Manœuvres Maîtrisées.\n<i>(La capacité de Manœuvres Maîtrisées accorde aux joueurs une réduction de coût permanente des cartes Événement ayant un coût élevé.)</i>"
 	},
 	{		
 		"code": "40194b",
@@ -398,7 +398,7 @@
 	{
 		"code": "40195a",
 		"name": "Préparer les Défenses",
-		"text": "Cette manigance ne compte pas dans la limite des manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu Défenses en Place.\n<i>(La capacité de Défenses en Place accorde à chaque joueur de façon permanente +1 DEF et Riposte 1.)</i>"
+		"text": "Cette manigance ne compte pas dans la limite de manigances annexes de Joueur.\n<b>Une fois déjouée</b> : retournez cette carte et mettez en jeu Défenses en Place.\n<i>(La capacité de Défenses en Place accorde à chaque joueur de façon permanente +1 DEF et Riposte 1.)</i>"
 	},
 	{		
 		"code": "40195b",
@@ -414,7 +414,7 @@
 	{
 		"code": "40197",
 		"name": "Refuge",
-		"text": "<b>Action d'alter ego</b> : choisissez:\n — Soignez 2 dégâts de votre identité.\n — Piochez 1 carte.\nN'importe quel joueur peut déclencher cete capacité. (Limite d'une fois par round et par joueur.)",
+		"text": "<b>Action d'alter ego</b> : choisissez :\n- Soignez 2 dégâts de votre identité.\n- Piochez 1 carte.\nN'importe quel joueur peut déclencher cette capacité. (Limite d'une fois par round et par joueur.)",
 		"traits": "Lieu."
     	},
 	{

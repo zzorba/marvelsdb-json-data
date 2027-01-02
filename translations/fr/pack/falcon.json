@@ -1,165 +1,166 @@
 [
 	{
 		"code": "53001a",
-		"name": "Falcon",
-		"text": "During the player phase, play with the top card of the encounter deck faceup.\n<i>Eagle-Eyed</i> — <b>Response</b>: After you play an [[Aerial]] card, discard the top card of the encounter deck.",
-		"traits": "Aerial. Avenger."
+		"name": "Le Faucon",
+		"text": "Lors de la phase des Joueurs, jouez avec la carte du dessus du deck Rencontre face visible.\n<i>Vue Perçante</i> — <b>Réponse</b> : après que vous avez joué une carte [[AÉRIEN]], défaussez la carte du dessus du deck Rencontre.",
+		"traits": "Aérien. Avenger."
 	},
 	{
 		"code": "53001b",
 		"name": "Sam Wilson",
-		"text": "<i>Birds of a Feather</i> — <b>Action</b>: Discard 1 card from your hand → search your deck and discard pile for a [[Bird]] card and add it to your hand. (Limit once per round.)",
+		"text": "<i>Vol d'Oiseau</i> — <b>Action</b> : défaussez 1 carte de votre main → cherchez une carte [[OISEAU]] dans votre deck ou votre pile de défausse et ajoutez-la à votre main. (Limite d'une fois par round.)",
 		"traits": "S.H.I.E.L.D."
 	},
 	{
 		"code": "53002",
-		"name": "Redwing",
-		"text": "<b>Hero Action</b>: Exhaust Redwing, return him to your hand, and discard the top card of the encounter deck → choose to either deal X damage to an enemy or remove X threat from a scheme. X is the number of icons ([star] and [boost]) in the discarded card's boost area.",
-		"traits": "Aerial. Avenger. Bird."
+		"name": "Ailes-Rouges",
+		"text": "<b>Action de héros</b> : inclinez Ailes-Rouges, renvoyez-le dans votre main et défaussez la carte du dessus du deck Rencontre → choisissez entre infliger X dégâts à un ennemi ou retirer X menaces d'une manigance. X est le nombre d'icônes ([star] et [boost]) dans le champ de boost de la carte défaussée.",
+		"traits": "Aérien. Avenger. Oiseau."
 	},
 	{
 		"code": "53003",
-		"name": "Bird of Prey",
-		"text": "<b>Hero Action</b> <i>(attack)</i>: Deal 4 damage to an enemy. You may discard the top card of the encounter deck to deal 1 additional damage to that enemy for each icon ([star] and [boost]) in the discarded card's boost area.",
-		"traits": "Aerial. Attack."
+		"name": "Oiseau de Proie",
+		"text": "<b>Action de héros</b> <i>(attaque)</i> : infligez 4 dégâts à un ennemi. Vous pouvez défausser la carte du dessus du deck Rencontre pour infliger 1 dégât supplémentaire à cet ennemi pour chaque icône ([star] et [boost]) dans le champ de boost de la carte défaussée.",
+		"traits": "Aérien. Attaque."
 	},
 	{
 		"code": "53004",
-		"name": "Bird's-Eye View",
-		"text": "<b>Hero Action</b> <i>(thwart)</i>: Remove 3 threat from a scheme. You may discard the top card of the encounter deck to remove 1 additional threat from that scheme for each icon ([star] and [boost]) in the discarded card's boost area.",
-		"traits": "Aerial. Thwart."
+		"name": "Vue Panoramique",
+		"text": "<b>Action de héros</b> <i>(contre)</i> : retirez 3 menaces d'une manigance. Vous pouvez défausser la carte du dessus du deck Rencontre pour retirer 1 menace supplémentaire de cette manigance pour chaque icône ([star] et [boost]) dans le champ de boost de la carte défaussée.",
+		"traits": "Aérien. Contre."
 	},
 	{
 		"code": "53005",
-		"name": "Up, Up, and Away",
-		"text": "<b>Hero Response</b> <i>(defense)</i>: After an attacking enemy is given a facedown boost card, look at that card and the top card of the encounter deck. You may swap those cards. Draw 1 card for each printed icon ([star] and [boost]) in the <i>(current)</i> boost card's boost area.",
-		"traits": "Aerial. Defense."
+		"name": "Toujours Plus Haut",
+		"text": "<b>Réponse de héros</b> <i>(défense)</i> : après qu'une carte de boost face cachée a été donnée à un ennemi attaquant, regardez cette carte et la carte du dessus du deck Rencontre. Vous pouvez échanger ces deux cartes. Piochez 1 carte pour chaque icône imprimée ([star] et [boost]) dans le champ de boost de la carte de boost <i>(actuelle)</i>.",
+		"traits": "Aérien. Défense."
 	},
 	{
 		"code": "53006",
-		"flavor": "\"Have you heard the word?\" —Falcon",
-		"name": "Falcon's Flock",
-		"text": "Uses (5 bird counters).\n<b>Resource</b>: Remove 1 bird counter from here → generate a [energy] resource for an [[Aerial]] card. (Limit once per card.)",
-		"traits": "Aerial. Bird."
+		"flavor": "\"Avez-vous reçu mon message ?\" — Le Faucon",
+		"name": "La Nuée du Faucon",
+		"text": "Utilisations (5 jetons Oiseau).\n<b>Ressource</b> : retirez 1 jeton Oiseau de cette carte → générez 1 ressource [energy] pour une carte [[AÉRIEN]]. (Limite d'une fois par carte.)",
+		"traits": "Aérien. Oiseau."
 	},
 	{
 		"code": "53007",
-		"flavor": "In following his parents' examples of service, Sam sets an example for others.",
-		"name": "Soup Kitchen",
-		"text": "<b>Alter-Ego Action</b>: Exhaust Sam Wilson and Soup Kitchen → heal damage from Sam Wilson equal to his REC and reduce the cost of the next ally or support played this phase by 2.",
-		"traits": "Location."
+		"flavor": "Sam marche dans les pas de ses parents et montre le bon exemple à son entourage.",
+		"name": "Soupe Populaire",
+		"text": "<b>Action d'alter ego</b> : inclinez Sam Wilson et Soupe Populaire → soignez Sam Wilson d'un nombre de dégâts égal à sa REC et réduisez de 2 le coût du prochain allié ou soutien joué à cette phase.",
+		"traits": "Lieu."
 	},
 	{
 		"code": "53008",
-		"name": "Aerial Evacuation",
-		"text": "<b>Hero Interrupt</b>: When another friendly character would be dealt any amount of damage, discard Aerial Evacuation → prevent all of that damage and change to alter-ego form. If that character is a hero, they also change to alter-ego form.",
-		"traits": "Aerial. Preparation."
+		"name": "Évacuation Aérienne",
+		"text": "<b>Interruption de héros</b> : quand un autre personnage ami est censé subir n'importe quelle quantité de dégâts, défaussez Évacuation Aérienne → prévenez tous ces dégâts et passez sous forme d'alter ego. Si l'autre personnage ami est un héros, il passe également sous forme d'alter ego.",
+		"traits": "Aérien. Préparation."
 	},
 	{
 		"code": "53009",
-		"name": "Aerial Recon",
-		"text": "<b>Hero Action</b>: Exhaust Aerial Recon and deal a player 1 facedown encounter card → place 1 recon counter here.\n<b>Interrupt</b>: When a player would be dealt an encounter card, remove 1 recon counter from here instead.",
-		"traits": "Aerial. Tactic."
+		"name": "Reconnaissance Aérienne",
+		"text": "<b>Action de héros</b> : inclinez Reconnaissance Aérienne et attribuez 1 carte Rencontre face cachée à un joueur → placez 1 jeton Reconnaissance sur cette amélioration.\n<b>Interruption</b> : quand une carte Rencontre est censée être attribuée à un joueur, retirez 1 jeton Reconnaissance de cette amélioration à la place.",
+		"traits": "Aérien. Tactique."
 	},
 	{
 		"code": "53010",
-		"name": "Battlefield Awareness",
-		"text": "<b>Hero Interrupt</b>: When Falcon uses a basic power, exhaust Battlefield Awareness and discard the top card of the encounter deck → Falcon gets +1 to that power for this use for each icon ([star] and [boost]) in the discarded card's boost area.",
-		"traits": "Aerial. Skill."
+		"name": "Connaissance du Terrain",
+		"text": "<b>Interruption de héros</b> : quand Le Faucon utilise un pouvoir de base, inclinez Connaissance du Terrain et défaussez la carte du dessus du deck Rencontre → Le Faucon gagne +1 à ce pouvoir pour cette utilisation pour chaque icône ([star] et [boost]) dans le champ de boost de la carte défaussée.",
+		"traits": "Aérien. Compétence."
 	},
 	{
 		"code": "53011",
-		"flavor": "\"Now, I can do this all day!\" —Falcon",
-		"name": "Draw Their Fire",
-		"text": "<b>Hero Response</b>: After the villain phase begins, discard Draw Their Fire → Falcon does not exhaust to defend until the end of the phase.",
-		"traits": "Aerial. Preparation."
+		"flavor": "\"Maintenant, je pourrais faire ça toute la journée !\" — Le Faucon",
+		"name": "Attirer Leur Attention",
+		"text": "<b>Réponse de héros</b> : après le début de la phase du Méchant, défaussez Attirer Leur Attention → Le Faucon ne s'incline pas pour défendre jusqu'à la fin de la phase.",
+		"traits": "Aérien. Préparation."
 	},
 	{
 		"code": "53012",
-		"name": "Talon Line",
-		"text": "<b>Hero Response</b>: After you resolve Falcon's <i>\"Eagle-Eyed\"</i> ability, discard Talon Line → for each icon in the discarded card's boost area, choose 1:\n• Ready a character you control.\n• Stun an enemy.",
-		"traits": "Item."
+		"name": "Ligne de Grapin",
+		"text": "<b>Réponse de héros</b> : après avoir résolu votre capacité <i>\"Vue Perçante\"</i>, défaussez la Ligne de Grapin → pour chaque icône dans le champ de boost de la carte défaussée, choisissez une option :\n• Redressez un personnage que vous contrôlez.\n• Sonnez un ennemi.",
+		"traits": "Objet."
 	},
 	{
 		"code": "53013",
-		"name": "Vibranium Microweave",
-		"text": "Falcon gets +1 DEF.\n<b>Hero Interrupt</b>: When Falcon would take any amount of damage, exhaust Vibranium Microweave → prevent 1 of that damage and deal 1 damage to an enemy.",
+		"name": "Microtissu de Vibranium",
+		"text": "Le Faucon gagne +1 DEF.\n<b>Interruption de héros</b> : quand Le Faucon est censé subir n'importe quelle quantité de dégâts, inclinez Microtissu de Vibranium → prévenez 1 de ces dégâts et infligez 1 dégât à un ennemi.",
 		"traits": "Tech. Wakanda."
 	},
 	{
 		"code": "53015",
-		"flavor": "\"I sense trouble on the wind.\"",
-		"name": "Aero",
-		"text": "<b>Hero Action</b>: Exhaust Aero → choose a player. Until the end of the phase, each [[Aerial]] character that player controls gets +1 ATK.",
-		"traits": "Aerial. Agent of Atlas."
+		"flavor": "\"Je sens des perturbations portées par le vent.\"",
+		"name": "Aéro",
+		"subname": "Lei Ling",
+		"text": "<b>Action de héros</b> : inclinez Aéro → choisissez un joueur. Jusqu'à la fin de la phase, chaque personnage [[AÉRIEN]] que ce joueur contrôle gagne +1 ATQ.",
+		"traits": "Aérien. Agent d'Atlas."
 	},
 	{
 		"code": "53017",
-		"name": "Hugin & Munin",
-		"text": "<b>Response</b>: After Hugin & Munin enter play, search the top 10 cards of the encounter deck for a minion and put it into play engaged with you → ready 1 character you control for each icon ([star] and [boost]) in that minion's boost area.",
-		"traits": "Aerial. Asgard. Bird."
+		"name": "Hugin et Munin",
+		"text": "<b>Réponse</b> : après l'entrée en jeu de Hugin et Munin, cherchez un sbire parmi les 10 cartes du dessus du deck Rencontre et mettez-le en jeu engagé avec vous → redressez 1 personnage que vous contrôlez pour chaque icône ([star] et [boost]) dans le champ de boost de ce sbire.",
+		"traits": "Aérien. Asgard. Oiseau."
 	},
 	{
 		"code": "53018",
 		"name": "Spectrum",
 		"subname": "Monica Rambeau",
-		"text": "<b>Response</b>: After you play Spectrum, tuck 1 card used to pay for her under her. If that card's printed resource has:\n[mental] – Spectrum gets +2 THW.\n[physical] – Spectrum gets +2 ATK.\n[energy] – Spectrum gets +2 hit points.\n[wild] – All of the above.",
-		"traits": "Aerial. Avenger."
+		"text": "<b>Réponse</b> : après avoir joué Spectrum, intercalez sous elle 1 carte utilisée pour la payer. Si cette carte a comme ressource imprimée :\n[mental] – Spectrum gagne +2 CTR.\n[physical] – Spectrum gagne +2 ATQ.\n[energy] – Spectrum gagne +2 points de vie.\n[wild] – Appliquez toutes les options ci-dessus.",
+		"traits": "Aérien. Avenger."
 	},
 	{
 		"code": "53019",
-		"name": "Strength in Diversity",
-		"text": "Alliance.\n<b>Hero Action</b>: For each different [[Trait]] on friendly characters in play, choose:\n• Remove 1 threat from a scheme.\n• Deal 1 damage to an enemy."
+		"name": "La Force de la Diversité",
+		"text": "Alliance.\n<b>Action de héros</b> : pour chaque [[TRAIT]] différent sur des personnages amis en jeu, choisissez :\n• Retirez 1 menace d'une manigance.\n• Infligez 1 dégât à un ennemi."
 	},
 	{
 		"code": "53020",
-		"name": "Flight Squadron",
-		"text": "Play only if your identity has the [[Aerial]] trait. Max 1 [[TEAM]] card per player.\nIf each of your allies has the [[Aerial]] trait, increase your ally limit by 1 and this card gains: \"<b>Response</b>: After you play an [[Aerial]] card, exhaust this card → ready an ally you control.\"",
-		"traits": "Team."
+		"name": "Escadron en Vol",
+		"text": "Jouez cette carte uniquement si votre identité a le trait [[AÉRIEN]]. 1 carte [[ÉQUIPE]] max par joueur.\nSi chacun de vos alliés a le trait [[AÉRIEN]], augmentez de 1 votre limite d'alliés et ce soutien gagne : \"<b>Réponse</b> : après que vous avez joué une carte [[AÉRIEN]], inclinez ce soutien → redressez un allié que vous contrôlez.\"",
+		"traits": "Équipe."
 	},
 	{
 		"code": "53021",
-		"name": "Resource Reserve",
-		"text": "Max 1 per player.\nAny player may spend the resource card tucked here as if it were in their hand.\n<b>Action</b>: Exhaust Resource Reserve → tuck 1 resource card from your hand under here (to a maximum of 1).",
-		"traits": "Location."
+		"name": "Réserve de Ressources",
+		"text": "1 max par joueur.\nN'importe quel joueur peut dépenser la carte Ressource intercalée ici comme si elle était dans sa main.\n<b>Action</b> : inclinez Réserve de Ressources → intercalez 1 carte Ressource de votre main sous cette carte (jusqu'à un maximum de 1).",
+		"traits": "Lieu."
 	},
 	{
 		"code": "53023",
 		"name": "Captain America",
-		"text": "Play only if you are the Bucky Barnes or Sam Wilson player.\n<b>Hero Action</b>: Exhaust Captain America and spend a [physical] resource → find Captain America's Shield and add it to your hand. If it leaves play this way, deal 4 damage to an enemy.",
-		"traits": "Title."
+		"text": "Jouez cette carte uniquement si vous êtes le joueur de Bucky Barnes ou de Sam Wilson.\n<b>Action de héros</b> : inclinez Captain America et dépensez une ressource [physical] → trouvez le Bouclier de Captain America et ajoutez-le à votre main. S'il quitte le jeu par cet effet, infligez 4 dégâts à un ennemi.",
+		"traits": "Titre."
 	},
 	{
 		"code": "53024",
-		"name": "Wingman",
-		"text": "Attach to an [[Aerial]] ally. Max 1 per ally.\n<b>Interrupt</b>: When another [[Aerial]] ally would take any amount of consequential damage, exhaust attached ally → prevent 1 of that damage.",
-		"traits": "Title."
+		"name": "Ailier",
+		"text": "Attachez cette carte à un allié [[AÉRIEN]]. 1 max par allié.\n<b>Interruption</b> : quand un autre allié [[AÉRIEN]] est censé subir n'importe quelle quantité de dégâts consécutifs, inclinez l'allié attaché → prévenez 1 de ces dégâts.",
+		"traits": "Titre."
 	},
 	{
 		"code": "53034",
-		"flavor": "\"This shield is a symbol of freedom.\" —Captain America",
-		"name": "Captain America's Shield",
-		"text": "Linked (Captain America upgrade). Restricted.\nYour hero gets +1 DEF and gains retaliate 1.",
-		"traits": "Item."
+		"flavor": "\"Ce bouclier est un symbole de liberté.\" — Captain America",
+		"name": "Bouclier de Captain America",
+		"text": "Liée (amélioration Captain America). Restreint.\nVotre héros gagne +1 DEF et Riposte 1.",
+		"traits": "Objet."
 	},
 	{
 		"code": "53035",
-		"flavor": "\"As long as I'm alive, you'll never fight alone.\"",
-		"name": "Winter Soldier",
+		"flavor": "\"Tant que je serai en vie, vous ne lutterez jamais seul.\"",
+		"name": "Le Soldat de l'Hiver",
 		"subname": "Bucky Barnes",
-		"text": "<b>Response</b>: After Winter Soldier attacks and defeats an enemy, remove 2 threat from a scheme.",
-		"traits": "S.H.I.E.L.D. Soldier."
+		"text": "<b>Réponse</b> : après que Le Soldat de l'Hiver a attaqué et vaincu un ennemi, retirez 2 menaces d'une manigance.",
+		"traits": "S.H.I.E.L.D. Soldat."
 	},
 	{
 		"code": "53036",
 		"name": "Misty Knight",
-		"text": "[star] <b>Interrupt</b>: When Misty Knight thwarts, look at the top 2 cards of the encounter deck and discard 1 of those cards. Misty Knight gets +1 THW for this thwart for each icon ([star] and [boost]) in the discarded card's boost area.",
-		"traits": "Hero for Hire."
+		"text": "[star] <b>Interruption</b> : quand Misty Knight contre, regardez les 2 cartes du dessus du deck Rencontre et défaussez 1 de ces cartes. Misty Knight gagne +1 CTR pour ce contre pour chaque icône ([star] et [boost]) dans le champ de boost de la carte défaussée.",
+		"traits": "Héros à Louer."
 	},
 	{
 		"code": "53037",
-		"name": "Ops Room",
-		"text": "Uses (3 alert counters).\n<b>Interrupt</b>: When a friendly character would take any amount of damage while defending, remove 1 alert counter from here → prevent 1 of that damage and remove 1 threat from a scheme.",
+		"name": "Salle des Opérations",
+		"text": "Utilisations (3 jetons Alerte).\n<b>Interruption</b> : quand un personnage ami est censé subir n'importe quelle quantité de dégâts alors qu'il défend, retirez 1 jeton Alerte de ce soutien → prévenez 1 de ces dégâts et retirez 1 menace d'une manigance.",
 		"traits": "S.H.I.E.L.D."
 	}
 ]
