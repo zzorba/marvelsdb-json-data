@@ -1,37 +1,37 @@
 [
 	{
 		"code": "43028",
-		"name": "Self-Isolation",
-		"text": "<b><i>Give to the Laura Kinney player.</i></b>\nSearch your hand, deck, discard pile, and play area for Honey Badger and place her facedown under this obligation. If you cannot, discard this card and deal yourself 1 facedown encounter card.\n<b>Response</b>: After you make a basic recovery, discard this obligation and Honey Badger."
+		"name": "Confinement",
+		"text": "<b><i>Donnez cette carte au joueur de Laura Kinney.</i></b>\nCherchez Honey Badger dans votre main, votre deck, votre pile de défausse ou votre zone de jeu et placez-la face cachée sous cette obligation. Si vous ne pouvez pas, défaussez cette obligation et attribuez-vous 1 carte Rencontre face cachée.\n<b>Réponse</b> : après avoir effectué une récupération de base, défaussez cette obligation et Honey Badger."
 	},
 	{
 		"code": "43029",
 		"name": "Lady Deathstrike",
-		"text": "<b>When Defeated</b>: The player who defeated this minion discards the top card of the encounter deck and takes 1 indirect damage for each boost icon ([boost]) on that card.",
-		"traits": "Elite. Reaver."
+		"text": "<b>Une fois vaincu</b> : le joueur qui a vaincu ce sbire défausse la carte du dessus du deck Rencontre et subit 1 dégât indirect pour chaque icône de boost ([boost]) ainsi défaussée.",
+		"traits": "Élite. Reaver."
 	},
 	{
 		"code": "43030",
-		"flavor": "\"Cute kid. Be a shame if something was to happen to her.\" —Lady Deathstrike",
-		"name": "In the Name of Vengeance",
-		"text": "Each enemy gains retaliate 1."
+		"flavor": "\"Quelle charmante petite fille. Il serait dommage qu'il lui arrive quoi que ce soit de fâcheux.\" — Lady Deathstrike",
+		"name": "Au Nom de la Vengeance",
+		"text": "Chaque ennemi gagne Riposte 1."
 	},
 	{
 		"code": "43031",
-		"name": "Cybermods",
-		"text": "Attach to Lady Deathstrike. If you cannot, discard cards from the top of the encounter deck until a minion is discarded. Put that minion into play engaged with you and attach this card to it.\n<b>Forced Interrupt</b>: When attached minion would be discarded, shuffle it into the encounter deck instead.",
+		"name": "Implants Cybernétiques",
+		"text": "Attachez cette carte à Lady Deathstrike. Si vous ne pouvez pas, défaussez des cartes du dessus du deck Rencontre jusqu'à ce qu'un sbire soit défaussé. Mettez en jeu ce sbire engagé avec vous et attachez-lui cette carte.\n<b>Interruption forcée</b> : quand le sbire attaché est censé être défaussé, mélangez-le dans le deck Rencontre à la place.",
 		"traits": "Tech."
 	},
 	{
 		"code": "43032",
-		"name": "Critical Wound",
-		"text": "Attach to your identity.\n<b>Forced Interrupt</b>: When your turn ends, discard this card and take 4 damage.",
+		"name": "Blessure Critique",
+		"text": "Attachez cette carte à votre identité.\n<b>Interruption forcée</b> : quand votre tour se termine, défaussez cette carte et subissez 4 dégâts.",
 		"traits": "Condition."
 	},
 	{
 		"code": "43033",
-		"name": "Hack 'n' Slash",
-		"text": "<b>When Revealed</b>: Discard 1 random card from your hand and take damage equal to the number of printed resources on it.\n<hr />\n[star] <b>Boost</b>: Discard 1 random card from your hand and take damage equal to the number of printed resources on it."
+		"name": "Bain de Sang",
+		"text": "<b>Une fois révélée</b> : défaussez 1 carte prise au hasard dans votre main et subissez un nombre de dégâts égal au nombre de ressources imprimées dessus.\n<hr />\n[star] <b>Boost</b>: défaussez 1 carte prise au hasard dans votre main et subissez un nombre de dégâts égal au nombre de ressources imprimées dessus."
 	},
 	{
 		"code": "44032",
@@ -42,7 +42,7 @@
 	{
 		"code": "44033",
 		"name": "Butler",
-		"text": "<b>Interruption forcée</b> : quand Butler manigance, placez la menace sur Intervention Involontaire, si possible.\n<i>(Sbire Némésis de Deadpool.)</i>",
+		"text": "[star] <b>Interruption forcée</b> : quand Butler manigance, placez la menace sur Intervention Involontaire, si possible.\n<i>(Sbire Némésis de Deadpool.)</i>\n<hr />\n[star] <b>Boost</b> : vous êtes désorienté.",
 		"traits": "Scientifique."
 	},
 	{
@@ -55,7 +55,7 @@
 		"code": "44035",
 		"flavor": "Butler a utilisé cette substance pour effacer ses expériences de la mémoire de Deadpool.",
 		"name": "Tabula Rasa 16",
-		"text": "Attachez cette carte à votre identité.\nVotre identité perd le texte imprimé dans sa boîte de texte <i>(sauf les [[TRAITS]])</i>.\n<b>Action d'alter ego</b> : dépensez les ressources suivantes : [mental][mental] → défaussez cette carte.\n[star] <b>Boost</b>: attachez Tabula Rasa 16 à votre identité."
+		"text": "Attachez cette carte à votre identité.\nVotre identité perd le texte imprimé dans sa boîte de texte <i>(sauf les [[TRAITS]])</i>.\n<b>Action d'alter ego</b> : dépensez les ressources suivantes : [mental][mental] → défaussez cette carte.\n<hr />\n[star] <b>Boost</b>: attachez Tabula Rasa 16 à votre identité."
 	},
 	{
 		"code": "44036",
@@ -67,11 +67,11 @@
 	{
 		"code": "44037",
 		"name": "Des Deadpools à Gogo",
-		"text": "<b>Une fois révélée</b> : révélez le sbire Dreadpool mis de côté et la manigance annexe Semer La Terreur mise de côté. Mélangez dans le deck Rencontre les cartes restantes du set de Rencontre Dreadpool mis de côté. Retirez cette carte de la partie."
+		"text": "<b>Une fois révélée</b> : révélez le sbire Dreadpool mis de côté et la manigance annexe Semer la Terreur mise de côté. Mélangez dans le deck Rencontre les cartes restantes du set de rencontre Dreadpool mis de côté. Retirez cette carte de la partie."
 	},
 	{
 		"code": "44038",
-		"flavor": "\"Ce que je fais ... je le fais pour la bonne cause. Mais je le fais pas de gaieté de cœur.. la plupart du temps.\"",
+		"flavor": "\"Ce que je fais... je le fais pour la cause. Mais je ne le fais pas de gaieté de cœur... la plupart du temps.\"",
 		"name": "Dreadpool",
 		"text": "Dreadpool engage le premier joueur.\n<b>Une fois vaincu</b> : attribuez Dreadpool au joueur qui l'a vaincu en tant que carte Rencontre face cachée.",
 		"traits": "Assassin. Élite."
@@ -84,18 +84,18 @@
 	},
 	{
 		"code": "44040",
-		"name": "Rayon AntiRégénération",
+		"name": "Rayon Antirégénération",
 		"text": "Attachez cette carte à Dreadpool. Si vous ne pouvez pas, attachez-la au méchant.\n<b>Interruption forcée</b> : quand le personnage attaché attaque un personnage qui n'est pas le méchant, considérez que le personnage attaqué a une boîte de texte vide <i>(sauf les [[TRAITS]])</i> jusqu'à la fin de l'attaque.\n<b>Action de héros</b> : dépensez les ressources suivantes : [energy][mental][physical] → attachez cette carte à votre identité.",
 		"traits": "Arme."
 	},
 	{
 		"code": "44041",
 		"name": "'Poolisation",
-		"text": "L'allié attaché est considéré comme un sbire [['POOL]] ayant une boîte de texte vide. La MNG du sbire attaché est égal à son CTR imprimé et il ne subit pas de dégâts consécutifs.\n<b>Une fois révélée</b> : attachez cette carte à l'allié ayant le coût le plus élevé et qui n'a pas déjà une 'Poolisation attachée. Sinon, cette carte gagne Renfort."
+		"text": "L'allié attaché est considéré comme un sbire [['POOL]] ayant une boîte de texte vide. La MNG du sbire attaché est égale à son CTR imprimé et il ne subit pas de dégâts consécutifs.\n<b>Une fois révélée</b> : attachez cette carte à l'allié ayant le coût le plus élevé qui n'a pas déjà une 'Poolisation attachée. L'allié attaché engage son contrôleur. Sinon, cette carte gagne Renfort."
 	},
 	{
 		"code": "44042",
 		"name": "Tendances Métacidaires",
-		"text": "<b>Une fois révélée</b> : infligez 2 dégâts à chaque personnage [[DEADPOOL CORPS]] (3 dégâts si Dreadpool est en jeu). Si aucun dégât n'a été infligé par cet effet, placez 1 jeton Accélération sur la manigance principale."
+		"text": "<b>Une fois révélée</b> : infligez 2 dégâts à chaque personnage [[DEADPOOL CORPS]] (3 dégâts si Dreadpool est en jeu). Si aucun dégât n'a été infligé par cet effet, placez 1 pion Accélération sur la manigance principale."
 	}
 ]

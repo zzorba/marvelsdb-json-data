@@ -2,7 +2,7 @@
     {
         "code": "45025",
         "name": "Craindre l'Avenir",
-        "text": "<b><i>Donnez cette carte au joueur de Bishop.</i></b>\nVous pouvez passer sous forme d'alter ego. Choisissez :\n- Inclinez Lucas Bishop → retirez Craindre l'Avenir de la partie.\n- Défaussez cette obligation et chaque carte Ressource de votre main. Si aucune carte Ressource n'est défaussée par cet effet, cette obligation gagne Renfort."
+        "text": "<b><i>Donnez cette carte au joueur de Lucas Bishop.</i></b>\nVous pouvez passer sous forme d'alter ego. Choisissez :\n- Inclinez Lucas Bishop → retirez Craindre l'Avenir de la partie.\n- Défaussez cette obligation et chaque carte Ressource de votre main. Si aucune carte Ressource n'a été défaussée par cet effet, cette obligation gagne Renfort."
     },
     {
         "code": "45026",
@@ -62,8 +62,8 @@
     },
     {
         "code": "45058",
-        "name": "Bataille des Limbes",
-        "text": "<b>Une fois révélée</b> : chaque sbire [[LES LIMBES]] en jeu s'active contre le joueur avec lequel il est engagé. Si aucune sbire [[LES LIMBES]] n'est activé par cete effet, cette carte gagne Renfort.\n<hr />\n[star] <b>Boost</b> : si Maître des Limbes est en jeu, placez 2 menaces dessus."
+        "name": "Batailles des Limbes",
+        "text": "<b>Une fois révélée</b> : chaque sbire [[LES LIMBES]] en jeu s'active contre le joueur avec lequel il est engagé. Si aucun sbire [[LES LIMBES]] n'est activé par cet effet, cette carte gagne Renfort.\n<hr />\n[star] <b>Boost</b> : si Maître des Limbes est en jeu, placez 2 menaces dessus."
     },
     {
         "code": "45059",
@@ -92,12 +92,12 @@
         "code": "45062b",
         "flavor": "Le Prélat Unus et son escouade d'Infinis ont envahi les ruines du Manoir X à la recherche des ennemis d'Apocalypse.",
         "name": "Traquer les Traîtres Génétiques",
-        "text": "[star] <b>Réponse forcée</b> : après avoir résolu l'étape 1 de la phase du Méchant, placez 1 menace sur Réserve de Gènes.\n<b>Si ce stade est achevé, les joueurs perdent la partie.</b>"
+        "text": "[star] <b>Réponse forcée</b> : après avoir résolu l'étape 1 de la phase du Méchant, placez 1 menace sur la Réserve de Gènes.\n<b>Si ce stade est achevé, les joueurs perdent la partie.</b>"
     },
     {
         "code": "45063",
         "name": "Arme de Poing de Prélat",
-        "text": "Attachez cette carte à Unus.\n[star] <b>Réponse forcée</b> : après qu'Unus a attaqué et vaincu un allié, placez 1 menace sur Réserve de Gènes.\n<b>Réponse de héros</b> : après que vous avez effectué une attaque de base contre Unus, dépensez les ressources suivantes : [energy] [physical] → défaussez cette carte.",
+        "text": "Attachez cette carte à Unus.\n[star] <b>Réponse forcée</b> : après qu'Unus a attaqué et vaincu un allié, placez 1 menace sur la Réserve de Gènes.\n<b>Réponse de héros</b> : après que vous avez effectué une attaque de base contre Unus, dépensez les ressources suivantes : [energy] [physical] → défaussez cette carte.",
         "traits": "Arme."
     },
     {
@@ -127,19 +127,19 @@
         "code": "45068",
         "flavor": "Les Infinis sont fidèles à leur nom : plus vous en détruisez et plus il y en a.",
         "name": "Renforts Illimités",
-        "text": "<b>Une fois déjouée</b> : placez 3 menaces sur Réserve de Gènes."
+        "text": "<b>Une fois déjouée</b> : placez 3 menaces sur la Réserve de Gènes."
     },
     {
         "code": "45069",
-        "name": "Soldat de l'Infini",
-        "text": "Garde.\nSi la quantité de menaces sur Réserve de Gènes est au moins égale à :\n- 3 — Ce sbire gagne Coup Rapide.\n- 6 — Ce sbire gagne également Renfort.\n- 9 — Ce sbire gagne également +3 points de vie.",
+        "name": "Soldat Infini",
+        "text": "Garde.\nSi la quantité de menaces sur la Réserve de Gènes est au moins égale à :\n- 3 — Ce sbire gagne Coup Rapide.\n- 6 — Ce sbire gagne également Renfort.\n- 9 — Ce sbire gagne également +3 points de vie.",
         "traits": "Infini."
     },
     {
         "flavor": "Les Infinis ont été créés pour réaliser la volonté d'Apocalypse : les faibles doivent périr.",
         "code": "45070",
         "name": "Abattre les Faibles",
-        "text": "<b>Une fois révélée</b> : placez 4 menaces sur Réserve de Gènes.\n<hr />\n[star] <b>Boost</b> : Placez 2 menaces sur Réserve de Gènes."
+        "text": "<b>Une fois révélée</b> : placez 4 menaces sur la Réserve de Gènes.\n<hr />\n[star] <b>Boost</b> : Placez 2 menaces sur la Réserve de Gènes."
     },
     {
         "code": "45071",
@@ -165,38 +165,38 @@
     },
     {
         "code": "45075a",
-        "name": "Poursuivi par le passé",
-        "text": "Permanent. Mise en Place.\n<b>Réponse forcée</b> : après avoir placé un jeton Poursuite sur cet environnement, si le nombre de jetons Poursuite qui est dessus est au moins égal à 3 plus le nombre de joueurs, retirez chaque jeton de cette carte → si votre sbire Némésis est en jeu, il s'active contre vous. Sinon, retournez cet environnement."
+        "name": "Poursuivi par le Passé",
+        "text": "Permanent. Mise en place.\n<b>Réponse forcée</b> : après avoir placé un jeton Poursuite sur cet environnement, si le nombre de jetons Poursuite qui est dessus est au moins égal à 3 plus le nombre de joueurs, retirez chaque jeton de cette carte → si votre sbire Némésis est en jeu, il s'active contre vous. Sinon, retournez cet environnement."
     },
     {
         "code": "45075b",
-        "name": "Poursuivi par le passé",
+        "name": "Poursuivi par le Passé",
         "text": "Permanent.\n<b>Réponse forcée</b> : après avoir retourné cet environnement sur cette face, trouvez votre sbire Némésis et révélez-le. Cherchez votre manigance annexe Némésis dans la zone \"mis de côté\" et révélez-la. Mélangez dans le deck Rencontre les cartes restantes de votre set de rencontre Némésis mis de côté. Retournez cet environnement."
     },
     {
         "code": "45076",
         "name": "Sombres Desseins",
-        "text": "<b>Une fois révélée</b> : placez 1 jeton Poursuite sur Poursuivi par le passé. Ensuite, s'il y a au moins un jeton dessus, le méchant manigance.\n<hr />\n[star] <b>Boost</b> : après la résolution de cette activation, placez 1 jeton Poursuite sur Poursuivi par le passé."
+        "text": "<b>Une fois révélée</b> : placez 1 jeton Poursuite sur Poursuivi par le Passé. Ensuite, s'il y a au moins un jeton dessus, le méchant manigance.\n<hr />\n[star] <b>Boost</b> : après la résolution de cette activation, placez 1 jeton Poursuite sur Poursuivi par le Passé."
     },
     {
         "code": "45077",
         "name": "Sinistre Frappe",
-        "text": "<b>Une fois révélée (alter ego)</b> : placez 1 jeton Poursuite sur Poursuivi par le passé. Ensuite, s'il y a au moins un jeton dessus, cette carte gagne Renfort.\n<b>Une fois révélée (héros)</b> : placez 1 jeton Poursuite sur Poursuivi par le passé. Ensuite, s'il y a au moins un jeton dessus, le méchant vous attaque."
+        "text": "<b>Une fois révélée (alter ego)</b> : placez 1 jeton Poursuite sur Poursuivi par le Passé. Ensuite, s'il y a au moins un jeton dessus, cette carte gagne Renfort.\n<b>Une fois révélée (héros)</b> : placez 1 jeton Poursuite sur Poursuivi par le Passé. Ensuite, s'il y a au moins un jeton dessus, le méchant vous attaque."
     },
     {
         "code": "45078",
         "name": "Alliance Maléfique",
-        "text": "<b>Une fois révélée</b> : chaque sbire Némésis en jeu s'active contre vous. Si aucun sbire n'a été activé par cet effet, placez 3 jetons Poursuite sur Poursuivi par le passé.\n<hr />\n[star] <b>Boost</b> : après la résolution de cette activation, placez 1 jeton Poursuite sur Poursuivi par le passé."
+        "text": "<b>Une fois révélée</b> : chaque sbire Némésis en jeu s'active contre vous. Si aucun sbire n'a été activé par cet effet, placez 3 jetons Poursuite sur Poursuivi par le Passé.\n<hr />\n[star] <b>Boost</b> : après la résolution de cette activation, placez 1 jeton Poursuite sur Poursuivi par le Passé."
     },
     {
         "code": "45079",
         "name": "Nul n'est à l'Abri",
-        "text": "<b>Une fois révélée</b> : placez 1 jeton Poursuite sur Poursuivi par le passé. Ensuite, s'il y a au moins un jeton dessus, défaussez une amélioration ou un soutien que vous contrôlez.\n<hr />\n[star] <b>Boost</b> : après la résolution de cette activation, placez 1 jeton Poursuite sur Poursuivi par le passé."
+        "text": "<b>Une fois révélée</b> : placez 1 jeton Poursuite sur Poursuivi par le Passé. Ensuite, s'il y a au moins un jeton dessus, défaussez une amélioration ou un soutien que vous contrôlez.\n<hr />\n[star] <b>Boost</b> : après la résolution de cette activation, placez 1 jeton Poursuite sur Poursuivi par le Passé."
     },
     {
         "code": "45080",
         "name": "Se Rapprocher",
-        "text": "<b>Réponse forcée</b> : après le début de votre tour, défaussez la carte du dessus de votre deck. Placez 1 jeton Poursuite sur Poursuivi par le passé pour chaque icône de ressource imprimée ainsi défaussée.\n<b>Action d'alter ego</b> : défaussez de votre main une carte spécifique à l'identité → défaussez cette obligation."
+        "text": "<b>Réponse forcée</b> : après le début de votre tour, défaussez la carte du dessus de votre deck. Placez 1 jeton Poursuite sur Poursuivi par le Passé pour chaque icône de ressource imprimée ainsi défaussée.\n<b>Action d'alter ego</b> : défaussez de votre main une carte spécifique à l'identité → défaussez cette obligation."
     },
     {
         "code": "45081a",
@@ -290,7 +290,7 @@
     {
         "code": "45091",
         "name": "Ailes Métalliques",
-        "text": "Attachez cette carte à Mort et déplacez le jeton Actif sur lui.\nMort gagne Riposte 1 et est considéré comme ayant au moins 1 point de vie.\n<b>Réponse de héros</b> : après que vous avez attaqué Mort, résolvez sa \"<b>Réponse forcée</b>\" comme s'il venait de vous attaquer → défaussez cette carte.",
+        "text": "Attachez cette carte à Mort et déplacez le jeton Actif vers ce méchant.\nMort gagne Riposte 1 et est considéré comme ayant au moins 1 point de vie.\n<b>Réponse de héros</b> : après que vous avez attaqué Mort, résolvez sa \"<b>Réponse forcée</b>\" comme s'il venait de vous attaquer → défaussez cette carte.",
         "traits": "Objet. Tech."
     },
     {
@@ -329,7 +329,7 @@
         "code": "45098",
         "flavor": "Les limiers d'Ahab sont des mutants privés de libre arbitre et contraints à traquer leur propre espèce.",
         "name": "Limier",
-        "text": "Garde.\n<b>Une fois révélée</b> : sous vous êtes sous forme de héros, le Limier vous attaque. Sinon, votre identité passe sous forme de héros.",
+        "text": "Garde.\n<b>Une fois révélée</b> : si vous êtes sous forme de héros, le Limier vous attaque. Sinon, votre identité passe sous forme de héros.",
         "traits": "Traqueur."
     },
     {
@@ -342,8 +342,7 @@
         "code": "45100",
         "flavor": "Ahab prend beaucoup de plaisir à traquer les mutants à l'aide de ses limiers.",
         "name": "Lâcher les Chiens",
-        "text": "Le premier exemplaire de Limier révélé à chaque phase gagne Renfort.\n<b>Une fois déjouée</b> : le joueur qui a déjoué cette manigance cherche 1 exemplaire de Limier dans le deck Rencontre ou la pile de défausse Rencontre et se l'attribue en tant que carte Rencontre face cachée.",
-        "traits": "Traqueur."
+        "text": "Le premier exemplaire de Limier révélé à chaque phase gagne Renfort.\n<b>Une fois déjouée</b> : le joueur qui a déjoué cette manigance cherche 1 exemplaire de Limier dans le deck Rencontre ou la pile de défausse Rencontre et se l'attribue en tant que carte Rencontre face cachée."
     },
     {
         "code": "45101a",
@@ -370,7 +369,7 @@
         "code": "45102b",
         "flavor": "\"Je purifierai ce monde par le feu. Seuls les forts survivront.\"",
         "name": "Apocalypse",
-        "text": "Robuste. Ténacité.\n[star] L'attaque d'Apocalypse gagne Déferlement.\n<b>Interruption forcée</b> : quand la manigance principale est achevée, les joueurs perdent la partie.",
+        "text": "Robuste. Ténacité.\n[star] Les attaques d'Apocalypse gagnent Déferlement.\n<b>Interruption forcée</b> : quand la manigance principale est achevée, les joueurs perdent la partie.",
         "traits": "Mutant."
     },
     {
@@ -398,12 +397,12 @@
     {
         "code": "45105a",
         "name": "Le Trône du Tyran",
-        "text": "Aucune menace ne peut être retirée de cette manigance tant qu'un sbire [[PRÉLAT]] est en jeu.\n<b>Une fois déjouée</b> : le premier joueur révèle aléatoirement un sbire [[PRÉLAT]] mis de côté. Attribuez une carte Rencontre à chaque autre joueur. Retournez cette manigance pour révéler Devenu Digne."
+        "text": "Aucune menace ne peut être retirée de cette manigance tant qu'un sbire [[PRÉLAT]] est en jeu.\n<b>Une fois déjouée</b> : le premier joueur révèle aléatoirement un sbire [[PRÉLAT]] mis de côté. Attribuez une carte Rencontre à chaque autre joueur. Retournez cette manigance pour révéler Devenu Indigne."
     },
     {
         "code": "45105b",
-        "name": "Devenu Digne",
-        "text": "Attachez cette carte à Apocalypse et soignez-le de 5[per_hero] points de vie. Il ne peut pas subir de dégâts tant qu'un sbire [[PRÉLAT]] est en jeu.\nIgnorez l'effet \"<b>Interruption forcée</b>\" de la manigance principale.\n<b>Interruption forcée</b> : quand Apocalypse est vaincu, les joueurs gagnent la partie.",
+        "name": "Devenu Indigne",
+        "text": "Attachez cette carte à Apocalypse et soignez-le de 5[per_hero] points de vie. Il ne peut pas subir de dégâts tant qu'un sbire [[PRÉLAT]] est en jeu.\nIgnorez l'effet \"<b>Interruption forcée</b>\" de la manigance principale.\n<b>Interruption forcée</b> : quand Apocalypse est vaincu, les joueurs remportent la partie.",
         "traits": "Condition."
     },
     {
@@ -435,11 +434,11 @@
     {
         "code": "45110",
         "name": "Un Loup Dans la Bergerie",
-        "text": "<b>Une fois révélée</b> : le sbire [[PRÉLAT]] s'active contre vous. Sinon, Apocalypse s'active contre vous.\n<hr />\n[star] <b>Boost</b> : donnez une carte d'état Tenace au sbire [[PRÉLAT]]. Sinon, donnez une carte d'état tenace à Apocalypse."    
+        "text": "<b>Une fois révélée</b> : le sbire [[PRÉLAT]] s'active contre vous. Sinon, Apocalypse s'active contre vous.\n<hr />\n[star] <b>Boost</b> : donnez une carte d'état Tenace au sbire [[PRÉLAT]]. Sinon, donnez une carte d'état Tenace à Apocalypse."    
     },
     {
         "code": "45111",
-        "flavor": "Apocalypse préfèrerait détruire son royaume de ses propres mains plutôt que d'abandonner son trône.",
+        "flavor": "Apocalypse préférerait détruire son royaume de ses propres mains plutôt que d'abandonner son trône.",
         "name": "La Solution Apocalypse",
         "text": "<b>Une fois déjouée</b> : défaussez les X cartes du dessus du deck Rencontre, X étant la valeur numérique imprimée des points de vie d'Apocalypse."    
     },
@@ -452,7 +451,7 @@
     },
     {
         "code": "45113",
-        "flavor": "\"Quand quelqu'un s'appelle Barrage, on peut s'attendre à ce qu'il ne soit pas très regardant sur le choix de ses cibles\" — Cyclope",
+        "flavor": "\"Quand quelqu'un s'appelle Barrage, on peut s'attendre à ce qu'il ne soit pas très regardant sur le choix de ses cibles.\" — Cyclope",
         "name": "Barrage",
         "text": "Collaboration ([[DARK RIDERS]]).\n[star] <b>Réponse forcée</b> : après que Barrage vous a attaqué, infligez 1 dégât à chaque personnage que vous contrôlez.",
         "traits": "Dark Riders."  
@@ -472,45 +471,44 @@
     },
     {
         "code": "45116",
-        "name": "Synapse",
-        "text": "Collaboration ([[DARK RIDERS]]).\n[star] <b>Réponse forcée</b> : après que Tusk vous a attaqué, vous êtes désorienté.\n<hr />\n[star] <b>Boost</b> : vous êtes désorienté.",
+        "name": "Psynapse",
+        "text": "Collaboration ([[DARK RIDERS]]).\n[star] <b>Réponse forcée</b> : après que Psynapse vous a attaqué, vous êtes désorienté.\n<hr />\n[star] <b>Boost</b> : vous êtes désorienté.",
         "traits": "Dark Riders."  
     },
     {
         "code": "45117",
-        "flavor": "\"Je viens de terminer mon scan. Prêt pour le saut.\"",
-        "name": "Les Darks Riders",
-        "text": "Entrave 1[per_hero].\nChaque sbire [[DARK RIDERS]] gagne Ténacité.\n<b>Une fois révélée</b> : défaussez des cartes du deck Rencontre jusqu'à ce qu'un sbire [[DARK RIDERS]] soit défaussé et révélez-le.",
-        "traits": "Dark Riders."  
+        "flavor": "Les Dark Riders vivent selon un seul principe : les faibles doivent périr.",
+        "name": "Les Dark Riders",
+        "text": "Entrave 1[per_hero].\nChaque sbire [[DARK RIDERS]] gagne Ténacité.\n<b>Une fois révélée</b> : défaussez des cartes du deck Rencontre jusqu'à ce qu'un sbire [[DARK RIDERS]] soit défaussé et révélez-le."
     },
     {
         "code": "45118",
-        "flavor": "Un génie ne dort jamais !",
+        "flavor": "\"Un génie du mal ne dort jamais !\"",
         "name": "Le Fauve Noir",
-        "text": "[star] <b>Interruption forcée</b> : quand le Fauve Noir vous attaque, résolvez la capacité <b>\"Spécial\"</b> de l'environnement [[SITUATION]].\n<b>Une fois révélée</b> : révélez aléatoirement un environnement mis de côté et mélangez le reste de son set de rencontre dans le deck Rencontre.",
+        "text": "[star] <b>Interruption forcée</b> : quand le Fauve Noir vous attaque, résolvez la capacité \"<b>Spécial</b>\" de l'environnement [[SITUATION]].\n<b>Une fois révélée</b> : révélez aléatoirement un environnement mis de côté et mélangez le reste de son set de rencontre dans le deck Rencontre.",
         "traits": "Brute. Génie."   
     },
     {
         "code": "45119",
         "name": "Le Fauve Noir",
-        "text": "[star] <b>Interruption forcée</b> : quand le Fauve Noir vous attaque, résolvez la capacité <b>\"Spécial\"</b> de l'environnement [[SITUATION]].\n<b>Une fois révélée</b> : révélez aléatoirement un environnement mis de côté et mélangez le reste de son set de rencontre dans le deck Rencontre. Attribuez une carte Rencontre à chaque joueur.",
+        "text": "[star] <b>Interruption forcée</b> : quand le Fauve Noir vous attaque, résolvez la capacité \"<b>Spécial</b>\" de l'environnement [[SITUATION]].\n<b>Une fois révélée</b> : révélez aléatoirement un environnement mis de côté et mélangez le reste de son set de rencontre dans le deck Rencontre. Attribuez une carte Rencontre à chaque joueur.",
         "traits": "Brute. Génie."   
     },
     {
         "code": "45120",
         "name": "Le Fauve Noir",
-        "text": "[star] <b>Interruption forcée</b> : quand le Fauve Noir vous attaque, résolvez la capacité <b>\"Spécial\"</b> de l'environnement [[SITUATION]].\n<b>Une fois révélée</b> : révélez aléatoirement un environnement mis de côté et mélangez le reste de son set de rencontre dans le deck Rencontre. Attribuez une carte Rencontre à chaque joueur.",
+        "text": "[star] <b>Interruption forcée</b> : quand le Fauve Noir vous attaque, résolvez la capacité \"<b>Spécial</b>\" de l'environnement [[SITUATION]].\n<b>Une fois révélée</b> : révélez aléatoirement un environnement mis de côté et mélangez le reste de son set de rencontre dans le deck Rencontre. Attribuez une carte Rencontre à chaque joueur.",
         "traits": "Brute. Génie."   
     },
     {
         "code": "45121a",
-        "name": "L'Ère d'Apocalypse",
-        "text": "<b>Contenu</b> : Le Fauve Noir (I) et Le Fauve Noir (II). <i>(Le Fauve Noir (II) et Le Fauve Noir (III) en mode expert.)</i> Les sets Fauve Noir, Lune Bleue, Génosha, Terre Sauvage et Standard. Un set modulaire <i>(Cauchemar Dystopique.)</i>\n<b>Mise en place</b> : mettez de côté les sets Lune Bleue, Génosha et Terre Sauvage <i>(y compris chaque carte Environnement de ces sets)</i>. En mode expert, révélez l'attachement Lunettes High-Tech."
+        "name": "Les Folles Aventures du Fauve Noir",
+        "text": "<b>Contenu</b> : Le Fauve Noir (I) et Le Fauve Noir (II). <i>(Le Fauve Noir (II) et Le Fauve Noir (III) en mode expert.)</i> Les sets Fauve Noir, Lune Bleue, Génosha, Terre Sauvage et Standard. Un set modulaire <i>(Cauchemar Dystopique)</i>.\n<b>Mise en place</b> : mettez de côté les sets Lune Bleue, Génosha et Terre Sauvage <i>(y compris chaque carte Environnement de ces sets)</i>. En mode expert, révélez l'attachement Lunettes High-Tech."
     },
     {
         "code": "45121b",
         "flavor": "Le Fauve Noir active sa machine à voyager dans le temps pour garantir le retour d'Apocalypse, mais votre initiative a ruiné ses plans. Vous luttez pour prendre le contrôle de l'appareil pendant qu'il vous transporte en d'autres temps et en d'autres lieux !",
-        "name": "L'Ère d'Apocalypse",
+        "name": "Les Folles Aventures du Fauve Noir",
         "text": "<b>Si ce stade est achevé, les joueurs perdent la partie.</b>"
     },
     {
@@ -545,7 +543,7 @@
     {
         "code": "45127",
         "name": "La Terre Sauvage",
-        "text": "Mise en place.\nLe Méchant gagne Riposte 1.\n<b>Spécial</b> : défaussez les 3 cartes du dessus de votre deck.\n<b>Une fois révélée</b> : défaussez chaque autre environnement [[SITUATION]] en jeu.",
+        "text": "Mise en place.\nLe méchant gagne Riposte 1.\n<b>Spécial</b> : défaussez les 3 cartes du dessus de votre deck.\n<b>Une fois révélée</b> : défaussez chaque autre environnement [[SITUATION]] en jeu.",
         "traits": "Lieu. Situation."
     },
     {
@@ -577,12 +575,12 @@
         "code": "45132",
         "flavor": "\"Nous devons protéger le village contre ces dinosaures ! (Jamais je n'aurais pensé dire ça un jour.)\" — Malicia",
         "name": "Village Attaqué",
-        "text": "Entrave 1[per_hero].\n<b>Une fois révélée</b> : chaque joueur résout la capacité <b>\"Spécial\"</b> de l'environnement [[SITUATION]]."
+        "text": "Entrave 1[per_hero].\n<b>Une fois déjouée</b> : chaque joueur résout la capacité <b>\"Spécial\"</b> de l'environnement [[SITUATION]]."
     },
     {
         "code": "45133",
         "name": "Génosha",
-        "text": "Mise en place.\nLe Méchant gagne Solide.\n<b>Spécial</b> : placez 1 menace sur la manigance principale.\n<b>Une fois révélée</b> : défaussez chaque autre environnement [[SITUATION]] en jeu.",
+        "text": "Mise en Place.\nLe méchant gagne Solide.\n<b>Spécial</b> : placez 1 menace sur la manigance principale.\n<b>Une fois révélée</b> : défaussez chaque autre environnement [[SITUATION]] en jeu.",
         "traits": "Lieu. Situation."
     },
     {
@@ -600,7 +598,7 @@
     },
     {
         "code": "45136",
-        "flavor": "\"Leurs armures sont conçues pour contrer nos pouvoirs\" — Tornade",
+        "flavor": "\"Leurs armures sont conçues pour contrer nos pouvoirs.\" — Tornade",
         "name": "Méca Génoshéen",
         "text": "Garde. Ténacité.\n[star] <b>Réponse forcée</b> : après que le Méca Génoshéen a attaqué et vaincu un de vos alliés, résolvez deux fois la capacité <b>\"Spécial\"</b> de l'environnement [[SITUATION]].",
         "traits": "Génosha. Véhicule."
@@ -620,7 +618,7 @@
     {
         "code": "45139",
         "name": "Zone Bleue de la Lune",
-        "text": "Mise en place.\nChaque sbire gagne Garde.\n<b>Spécial</b> : infligez 1 dégât à votre identité.\n<b>Une fois révélée</b> : défaussez chaque autre environnement [[SITUATION]] en jeu.",
+        "text": "Mise en Place.\nChaque sbire gagne Garde.\n<b>Spécial</b> : infligez 1 dégât à votre identité.\n<b>Une fois révélée</b> : défaussez chaque autre environnement [[SITUATION]] en jeu.",
         "traits": "Lieu. Situation."
     },
     {
@@ -647,24 +645,24 @@
         "code": "45143",
         "flavor": "\"Je vais vous faire trembler !\"",
         "name": "Earthquake",
-        "text": "Collaboration ([[GARDE IMPÉRIALE]]).\n<b>Une fois révélée</b> : inclinez votre identité. Si vous êtes déjà incliné, résolvez la capacité <b>\"Spécial\"</b> de l'environnement [[SITUATION]].",
+        "text": "Collaboration ([[GARDE IMPÉRIALE]]).\n<b>Une fois révélée</b> : inclinez votre identité. Si vous êtes déjà incliné, résolvez la capacité \"<b>Spécial</b>\" de l'environnement [[SITUATION]].",
         "traits": "Garde Impériale."
     },
     {
         "code": "45144",
         "name": "Warstar",
-        "text": "Collaboration ([[GARDE IMPÉRIALE]]).\n<b>Une fois révélée</b> : défaussez la carte du dessus du deck Rencontre. Si cette carte est un sbire [[GARDE IMPÉRIALE]], révélez-le. Sinon, résolvez la capacité <b>\"Spécial\"</b> de l'environnement [[SITUATION]].",
+        "text": "Collaboration ([[GARDE IMPÉRIALE]]).\n<b>Une fois révélée</b> : défaussez la carte du dessus du deck Rencontre. Si cette carte est un sbire [[GARDE IMPÉRIALE]], révélez-le. Sinon, résolvez la capacité \"<b>Spécial</b>\" de l'environnement [[SITUATION]].",
         "traits": "Garde Impériale."
     },
     {
         "code": "45145",
-        "name": "Garde Impérial",
-        "text": "Attachez cette carte à un sbire. Sinon, cette carte gagne Renfort.\n Le sbire attaché gagne +4 points de vie et le trait [[GARDE IMPÉRIALE]].\n<b>Interruption forcée</b> : quand le sbire attaché est vaincu, résolvez la capacité <b>\"Spécial\"</b> de l'environnement [[SITUATION]].",
+        "name": "Gardien Impérial",
+        "text": "Attachez cette carte à un sbire. Sinon, cette carte gagne Renfort.\nLe sbire attaché gagne +4 points de vie et le trait [[GARDE IMPÉRIALE]].\n<b>Interruption forcée</b> : quand le sbire attaché est vaincu, résolvez la capacité \"<b>Spécial</b>\" de l'environnement [[SITUATION]].",
         "traits": "Titre."
     },
     {
         "code": "45146",
-        "flavor": "La loi de Shi'ar donne aux accusés l'opportunité de se défendre, mais por cela, ils doivent battre la Garde Impériale.",
+        "flavor": "La loi de Shi'ar donne aux accusés l'opportunité de se défendre, mais pour cela, ils doivent battre la Garde Impériale.",
         "name": "Jugement par les Armes",
         "text": "Entrave 1[per_hero].\n<b>Une fois déjouée</b> : mélangez dans le deck Rencontre chaque sbire [[GARDE IMPÉRIALE]] de la pile de défausse Rencontre."
     },
@@ -698,7 +696,7 @@
     },
     {
         "code": "45150",
-        "name": "Rayon Biomorphe",
+        "name": "Rayon Biomorphique",
         "text": "<b>Une fois révélée</b> : si Apocalypse est sous forme de [[BIOMORPHE]], il s'active contre vous. Sinon, faites-le passer sous forme de [[BIOMORPHE]] et placez 1 jeton Pouvoir sur la manigance principale.\n<hr />\n[star] <b>Boost</b> : après cette activation, faites passer Apocalypse sous forme de [[BIOMORPHE]].",
         "traits": "Super-pouvoir."
     },
@@ -769,7 +767,7 @@
     },
     {
         "code": "45162",
-        "flavor": "Le clan Akkaba a voué toute son existence à la doctrine de son impitoyable seigneur.",
+        "flavor": "Le Clan Akkaba a voué toute son existence à la doctrine de son impitoyable seigneur.",
         "name": "Adoration du Tyran",
         "text": "<b>Une fois révélée</b> : placez 5 menaces sur le Rituel Antique.\n<hr />\n[star] <b>Boost</b> : choisissez : soit vous placez 3 menaces sur le Rituel Antique, soit cette traîtrise gagne [boost][boost][boost]."
     },
@@ -854,12 +852,12 @@
         "code": "45177",
         "flavor": "Le mur high-tech qu'Apocalypse a érigé face à la mer protège la frontière orientale de son royaume.",
         "name": "Digue Nord-Américaine",
-        "text": "Entrave 2[per_hero]. Renfort. Victoire 2.\nLe méchant ne peut pas subir de dégât.\n<hr />\n[star] <b>Boost</b> : attribuez-vous cette carte en tant que carte Rencontre face cachée."
+        "text": "Entrave 2[per_hero]. Renfort. Victoire 2.\nLe méchant ne peut pas subir de dégâts.\n<hr />\n[star] <b>Boost</b> : attribuez-vous cette carte en tant que carte Rencontre face cachée."
     },
     {
         "code": "45178",
         "name": "Réfugiés en Détresse",
-        "text": "<b>Réponse forcée</b> : après que cette carte est entrée dans votre main, révélez-la. Ensuite, piochez 1 carte.\n<b>Action d'alter ego</b> : inclinez votre identité → défaussez cette obligation de la partie."
+        "text": "<b>Réponse forcée</b> : après que cette carte est entrée dans votre main, révélez-la. Ensuite, piochez 1 carte.\n<b>Action d'alter ego</b> : inclinez votre identité → retirez cette obligation de la partie."
     },
     {
         "code": "45179a",
@@ -882,7 +880,7 @@
     {
         "code": "45180b",
         "name": "Le Roi d'Ombre",
-        "text": "Ténacité. Victoire 3.\nLe Roi d'Ombre engage le premier joueur.\n[star] <b>Réponse forcée</b> : après que le Roi d'Ombre vous a attaqué, choisissez un allié que vous contrôlez ayant la CTR la plus élevée. Soit vous défaussez cet allié, soit vous placez sur la manigance principale un nombre de menaces égal à sa CTR.",
+        "text": "Ténacité. Victoire 3.\nLe Roi d'Ombre engage le premier joueur.\n[star] <b>Réponse forcée</b> : après que Le Roi d'Ombre vous a attaqué, choisissez un allié que vous contrôlez ayant la CTR la plus élevée. Soit vous défaussez cet allié, soit vous placez sur la manigance principale un nombre de menaces égal à sa CTR.",
         "traits": "Élite. Prélat."   
     },
     {
@@ -900,19 +898,19 @@
     {
         "code": "45182a",
         "name": "Le Confiseur",
-        "text": "Victoire 5.\nNe peut pas subir de dégâts tant qu'un autre sbire est en mission.\n<b>Réponse de mission</b> : après que vous avez défaussé des cartes, soignez 3 dégâts du Confiseur pour chaque ressource physique ([physical]) défaussée.</i>",
+        "text": "Victoire 5.\nNe peut pas subir de dégâts tant qu'un autre sbire est en mission.\n<b>Réponse de mission</b> : après que vous avez défaussé des cartes, soignez 3 dégâts du Confiseur pour chaque ressource physique ([physical]) défaussée.",
         "traits": "Élite. Hiérarque."   
     },
     {
         "code": "45182b",
         "name": "Le Confiseur",
-        "text": "Ténacité. Victoire 3.\nLe Confiseur engage le premier joueur.\n[star] <b>Interruption forcée</b> : quand le Confiseur attaque, cette attaque gagne Perçant. Si un personnage est vaincu par cette attaque, soignez 5 dégâts du Confiseur.",
+        "text": "Ténacité. Victoire 3.\nLe Confiseur engage le premier joueur.\n[star] <b>Interruption forcée</b> : quand Le Confiseur attaque, cette attaque gagne Perçant. Si un personnage est vaincu par cette attaque, soignez 5 dégâts du Confiseur.",
         "traits": "Élite. Prélat."   
     },
     {
         "code": "45183a",
         "name": "Mikhail Rasputin",
-        "text": "Victoire 5.\nNe peut pas subir de dégâts tant qu'un autre sbire est en mission.\n<b>Réponse de mission</b> : après que vous avez défaussé des cartes, infligez 1 dégât à un allié en mission pour chaque ressource énergie ([energy]) défaussée.</i>",
+        "text": "Victoire 5.\nNe peut pas subir de dégâts tant qu'un autre sbire est en mission.\n<b>Réponse de mission</b> : après que vous avez défaussé des cartes, infligez 1 dégât à un allié en mission pour chaque ressource énergie ([energy]) défaussée.",
         "traits": "Élite. Hiérarque."   
     },
     {
@@ -932,7 +930,7 @@
         "code": "45184b",
         "flavor": "\"Je vous ai jugé et vous déclare imparfait !\"",
         "name": "Apocalypse",
-        "text": "Riposte 1.\n<b>Réponse forcée</b> : après qu'Apocalypse est passé sous cette forme, infligez 1 menace sur chaque manigance en jeu.",
+        "text": "Riposte 1.\n<b>Réponse forcée</b> : après qu'Apocalypse est passé sous cette forme, placez 1 menace sur chaque manigance en jeu.",
         "traits": "Mutant. Cyberpathe."   
     },
     {
@@ -953,7 +951,7 @@
         "code": "45185b",
 	"flavor": "\"Je vous ai jugé et vous déclare imparfait !\"",
         "name": "Apocalypse",
-        "text": "Riposte 1.\n<b>Réponse forcée</b> : après qu'Apocalypse est passé sous cette forme, infligez 2 menaces sur chaque manigance en jeu.",
+        "text": "Riposte 1.\n<b>Réponse forcée</b> : après qu'Apocalypse est passé sous cette forme, placez 2 menaces sur chaque manigance en jeu.",
         "traits": "Mutant. Cyberpathe."   
     },
     {
@@ -974,12 +972,12 @@
         "code": "45186b",
         "flavor": "\"Je vous ai jugé et vous déclare imparfait !\"",
         "name": "Apocalypse",
-        "text": "Riposte 1.\n<b>Réponse forcée</b> : après qu'Apocalypse est passé sous cette forme, infligez 3 menaces sur chaque manigance en jeu.",
+        "text": "Riposte 1.\n<b>Réponse forcée</b> : après qu'Apocalypse est passé sous cette forme, placez 3 menaces sur chaque manigance en jeu.",
         "traits": "Mutant. Cyberpathe."   
     },
     {
         "code": "45186c",
-        "flavor": "\"Sur l'échelle de l'évolution, je suis aux mutants ce que les mutants sont aux humains.\"",
+        "flavor": "\"Sur l'échelle de l'évolution, je suis aux mutants, ce que les mutants sont aux humains.\"",
         "name": "Apocalypse",
         "text": "Robuste.\n<b>Réponse forcée</b> : après qu'Apocalypse est passé sous cette forme, soignez-le de 3 dégâts.",
         "traits": "Mutant. Géant."   
